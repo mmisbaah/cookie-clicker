@@ -154,10 +154,13 @@ def build_building(bid, tier, mode='tile'):
         hill = ico(hill_r, mat('stone', '#8a7a68'), loc=(hx, 0.25, 0.0), scale=(1.2, 0.8, 0.9), sub=3)
         displace(hill, strength=0.18, scale=0.4)
         fx = hx
-        box((0.5, 0.1, 0.55), mat('emit', '#1a0f08', strength=0.0), loc=(fx, -0.32, 0.28), bev=0.02)
+        # the entrance stands at the foot of the hill, wherever the hill reaches
+        ey = 0.25 - hill_r * 0.8 - 0.08
+        # a dark tunnel running back from the portal into the rock
+        box((0.5, 0.7, 0.55), mat('plastic', '#140b06', rough=0.9), loc=(fx, ey + 0.36, 0.28), bev=0.02)
         for sx in (-1, 1):
-            box((0.08, 0.1, 0.62), mat('wood', '#7a4a22'), loc=(fx + sx * 0.27, -0.36, 0.31), bev=0.01)
-        box((0.66, 0.12, 0.08), mat('wood', '#7a4a22'), loc=(fx, -0.36, 0.64), bev=0.01)
+            box((0.08, 0.1, 0.62), mat('wood', '#7a4a22'), loc=(fx + sx * 0.27, ey, 0.31), bev=0.01)
+        box((0.66, 0.12, 0.08), mat('wood', '#7a4a22'), loc=(fx, ey, 0.64), bev=0.01)
         rail = mat('metal', '#5a5f66')
         for sy in (-0.08, 0.08):
             tube([Vector((fx, -0.4 + sy, 0.03)), Vector((fx + 0.8, -0.45 + sy, 0.03)), Vector((fx + 1.8, -0.4 + sy, 0.03))], 0.012, rail)

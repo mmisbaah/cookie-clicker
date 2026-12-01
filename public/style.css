@@ -1943,7 +1943,8 @@ svg.art {
   background-size: 800% 100%;
   background-repeat: no-repeat;
   pointer-events: none;
-  animation: glint 2.4s steps(7, jump-none) infinite;
+  /* jump-none takes one step per frame: 8 frames, 8 steps */
+  animation: glint 2.4s steps(8, jump-none) infinite;
 }
 @keyframes glint {
   0% { background-position: 0% 0; opacity: 1; }
@@ -2002,6 +2003,11 @@ svg.art {
   100% { scale: 1; }
 }
 #play-area > .cookie, #play-area > .ability-bar, #play-area > .hint { position: relative; z-index: 1; }
+/* Once the strip is there the player has bought buildings and no longer needs
+   the first-run hint, and the play area makes room so the ability bar stands
+   above the street rather than on it. */
+#bakery-strip:not([hidden]) ~ #play-hint { display: none; }
+#play-area:has(> #bakery-strip:not([hidden])) { padding-bottom: calc(clamp(4.5rem, 16dvh, 8rem) - 0.6rem); }
 
 /* ---- garden: crops stand on a rendered bed of soil ---- */
 .garden-grid.has-soil .plot,

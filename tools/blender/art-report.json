@@ -1,5 +1,1017 @@
 {
  "files": {
+  "backdrops/candy-tall.webp": {
+   "bytes": 14608,
+   "sha1": "2e9b6aac388a7cdceaa5f57230dab6a5b93f5cc7",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/candy-wide.webp": {
+   "bytes": 16960,
+   "sha1": "89e0bc2ea57b006511768c036d49b720b361b5ec",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/classic-tall.webp": {
+   "bytes": 15824,
+   "sha1": "758e312fa908bee6f087e64f6e49c11fbe264311",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/classic-wide.webp": {
+   "bytes": 20644,
+   "sha1": "2a55466397ae60dd6070b1b4394d4933aaf42a70",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/daylight-tall.webp": {
+   "bytes": 15450,
+   "sha1": "c67aa59ce1db6395f9db1041c028d62f4042c8a4",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/daylight-wide.webp": {
+   "bytes": 11134,
+   "sha1": "0685b337c7a64e46ed0c2b4bb039cd2f55dd4f28",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/ember-tall.webp": {
+   "bytes": 46380,
+   "sha1": "ce19b3c8a044f328f18664330bbe2243836552c7",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/ember-wide.webp": {
+   "bytes": 53896,
+   "sha1": "4f3f83d55f8968a97c5035131cf0070bf177cf63",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/forest-tall.webp": {
+   "bytes": 6984,
+   "sha1": "c988df38b63e9756623d72252a64d22e046da423",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/forest-wide.webp": {
+   "bytes": 9814,
+   "sha1": "e6f73ead499cd1476e92f426cb7c27da5f9e6e0a",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/lagoon-tall.webp": {
+   "bytes": 19760,
+   "sha1": "0e4e04a12400ed74cb43dd8f6f02fd12377b2448",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/lagoon-wide.webp": {
+   "bytes": 25222,
+   "sha1": "7c5dffc7ed190e1fb3afa94cdc1f312736700541",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/midnight-tall.webp": {
+   "bytes": 14444,
+   "sha1": "92c50fc5461c20477fcb0f119901f5e7e942219b",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/midnight-wide.webp": {
+   "bytes": 17466,
+   "sha1": "2a467274e113010993be9914ab4495c2f80e3781",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/sakura-tall.webp": {
+   "bytes": 11818,
+   "sha1": "84432facd3edcdc4c08f4e31d4ab0ca28e62f5b9",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/sakura-wide.webp": {
+   "bytes": 13410,
+   "sha1": "6a1863555b083e428558871783f0e58837a1eeeb",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "backdrops/void-tall.webp": {
+   "bytes": 48678,
+   "sha1": "a16382ecbe9e272c9523a4fd48e68baf59decb29",
+   "group": "backdrops",
+   "size": [
+    900,
+    1600
+   ]
+  },
+  "backdrops/void-wide.webp": {
+   "bytes": 36462,
+   "sha1": "2b02e3501d941a08e2ee8118cac754e78cc33aa0",
+   "group": "backdrops",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "crumbs/chocolate.webp": {
+   "bytes": 21000,
+   "sha1": "440c5fc9f0f90f9401602b0b091066f6515b739e",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/classic.webp": {
+   "bytes": 23266,
+   "sha1": "d0a2728f6661bf9f1c9e0a69c307e57c4daaa06c",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/cosmic.webp": {
+   "bytes": 19996,
+   "sha1": "3b0691f68b26883bcb3abde88fe4862f6ba70d7e",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/diamond.webp": {
+   "bytes": 23058,
+   "sha1": "654e305abb4cbf583fe63af750977cfade08245d",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/donut.webp": {
+   "bytes": 24582,
+   "sha1": "922c2c5d8bfcd3f8ba27b04cd17fe6466de23062",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/flaming.webp": {
+   "bytes": 23058,
+   "sha1": "547c92f7a7b41187ee4b57d37728314805f3d6d9",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/frosted.webp": {
+   "bytes": 23090,
+   "sha1": "c36701c9a3187271337b6caaaad23f54d9f18b7d",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/peanutButter.webp": {
+   "bytes": 22996,
+   "sha1": "f94e29a4a174cca80ce64ca121ba35250d4a5bd0",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/rainbow.webp": {
+   "bytes": 21400,
+   "sha1": "570d5daf635d65f21f20773eac5cf332a36998a0",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "crumbs/star.webp": {
+   "bytes": 23506,
+   "sha1": "e15b939e934ebfa688cc626dc6b517873c8d59f3",
+   "group": "crumbs",
+   "size": [
+    1920,
+    192
+   ]
+  },
+  "garden/carrot-0-128.webp": {
+   "bytes": 4658,
+   "sha1": "6412460d6e7e6613ae39e553a499b3baa22fca71",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/carrot-0-256.webp": {
+   "bytes": 11522,
+   "sha1": "a59a973ef5fe61131b0494891689a89a6466cd10",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/carrot-1-128.webp": {
+   "bytes": 4940,
+   "sha1": "849e95b4ca3f3f4a7553bde0c2280f13795ebfbc",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0088
+  },
+  "garden/carrot-1-256.webp": {
+   "bytes": 12294,
+   "sha1": "1745d06a494b5c728fdaa1476e4ad0adcd3e1b22",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/carrot-2-128.webp": {
+   "bytes": 6218,
+   "sha1": "b8fae5f015a800ef69bc795d218d46fa16a2ac92",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0262
+  },
+  "garden/carrot-2-256.webp": {
+   "bytes": 15006,
+   "sha1": "71335cd2e255d5e6fef34542bd9ad5849626b76d",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/carrot-3-128.webp": {
+   "bytes": 6746,
+   "sha1": "cd828190954732a9fe79fce2ebc3d6ce754bbfc0",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0497
+  },
+  "garden/carrot-3-256.webp": {
+   "bytes": 16396,
+   "sha1": "d176c5034773b45afcc9bb08bd03ba83f1f0e139",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/corn-0-128.webp": {
+   "bytes": 4658,
+   "sha1": "0f6c1a1c4c483d0a31f7ebf22245a148dd422a13",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/corn-0-256.webp": {
+   "bytes": 11520,
+   "sha1": "cc61bc31fd0258cf7dc4039301d7f72353a28849",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/corn-1-128.webp": {
+   "bytes": 4906,
+   "sha1": "08f086b463459429a6d813612f68c14a70c55138",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0452
+  },
+  "garden/corn-1-256.webp": {
+   "bytes": 11532,
+   "sha1": "8a6208f6429774e1260db5fba4e8639e3124ab35",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/corn-2-128.webp": {
+   "bytes": 5490,
+   "sha1": "1e35512de095df55d261300696e7801c5ff71774",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.015
+  },
+  "garden/corn-2-256.webp": {
+   "bytes": 13202,
+   "sha1": "6d2008ce4b4e7bd31e50329f419a999edf5ce56a",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/corn-3-128.webp": {
+   "bytes": 5790,
+   "sha1": "8c878a2e111e9a0c9666db018d0b1b3c4ec4f33a",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0138
+  },
+  "garden/corn-3-256.webp": {
+   "bytes": 14244,
+   "sha1": "e176004213063b47b1e36d832ee9b3aba0a413bd",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/grape-0-128.webp": {
+   "bytes": 4658,
+   "sha1": "6412460d6e7e6613ae39e553a499b3baa22fca71",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/grape-0-256.webp": {
+   "bytes": 11522,
+   "sha1": "a59a973ef5fe61131b0494891689a89a6466cd10",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/grape-1-128.webp": {
+   "bytes": 4564,
+   "sha1": "2f70254036b313e0525e6b6cdfebffa24ac0f3a0",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/grape-1-256.webp": {
+   "bytes": 11500,
+   "sha1": "e27d97210fc2cfed46d36f8d7c9b7d96b1770de0",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/grape-2-128.webp": {
+   "bytes": 5270,
+   "sha1": "52cac64d66988c25b2ebec04e994457076fab0c9",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0188
+  },
+  "garden/grape-2-256.webp": {
+   "bytes": 13012,
+   "sha1": "164b6ab55bcd9910f349e4ca9b2902b56d0190ea",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/grape-3-128.webp": {
+   "bytes": 5804,
+   "sha1": "d5d68ec712b2fe1d1a130d97d8a41e2ac23db804",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/grape-3-256.webp": {
+   "bytes": 14044,
+   "sha1": "9831313e48bde568db270b13b32117df7785aa15",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/plot-128.webp": {
+   "bytes": 4090,
+   "sha1": "3e7b53d53027787797aa657dc59ab6eea49417f4",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ]
+  },
+  "garden/plot-256.webp": {
+   "bytes": 10752,
+   "sha1": "a923f356920cb00d2bca13b98bff609dfd6eff1a",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/pumpkin-0-128.webp": {
+   "bytes": 4658,
+   "sha1": "0f6c1a1c4c483d0a31f7ebf22245a148dd422a13",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/pumpkin-0-256.webp": {
+   "bytes": 11520,
+   "sha1": "cc61bc31fd0258cf7dc4039301d7f72353a28849",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/pumpkin-1-128.webp": {
+   "bytes": 4454,
+   "sha1": "7734a269400dfac91d7dbfde697c80e3918ed117",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/pumpkin-1-256.webp": {
+   "bytes": 11130,
+   "sha1": "39c9b1b5a53a0bcd59dae2a020d795475a45f4de",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/pumpkin-2-128.webp": {
+   "bytes": 4830,
+   "sha1": "91bfc79e58aecc98d6558856b06943226ed1bd85",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0222
+  },
+  "garden/pumpkin-2-256.webp": {
+   "bytes": 11516,
+   "sha1": "cce9ccaa4fc1e6c8337be334c00fbf690c3768d3",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/pumpkin-3-128.webp": {
+   "bytes": 4918,
+   "sha1": "621c9d147f14dddecb3c31e0d65d560b7bfb8480",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0039
+  },
+  "garden/pumpkin-3-256.webp": {
+   "bytes": 11412,
+   "sha1": "ea0e8d9790ced214786e6325754a75e25d09fa4e",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/starFruit-0-128.webp": {
+   "bytes": 4658,
+   "sha1": "6412460d6e7e6613ae39e553a499b3baa22fca71",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "garden/starFruit-0-256.webp": {
+   "bytes": 11526,
+   "sha1": "45c4bacdde641c10672dc24b16e7bf97aeb6873f",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/starFruit-1-128.webp": {
+   "bytes": 4872,
+   "sha1": "c6026f104ada2315308cb38c7599c0c19ce4b38d",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0033
+  },
+  "garden/starFruit-1-256.webp": {
+   "bytes": 11528,
+   "sha1": "70e7113d3d1e707fdc061eb8bf608f985b67297d",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/starFruit-2-128.webp": {
+   "bytes": 5236,
+   "sha1": "31db38902499f800e465875990967d5ad6dc48f9",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0065
+  },
+  "garden/starFruit-2-256.webp": {
+   "bytes": 12628,
+   "sha1": "72151bb943a37c60ebbfca6db21adb3ba2c6441b",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "garden/starFruit-3-128.webp": {
+   "bytes": 5342,
+   "sha1": "7b09f61582aa7d42937c00cf83b1d0f05e695566",
+   "group": "garden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0101
+  },
+  "garden/starFruit-3-256.webp": {
+   "bytes": 12610,
+   "sha1": "2d164093f443e8862bfd60c07c93a6118491184a",
+   "group": "garden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "golden/blessing-128.webp": {
+   "bytes": 5322,
+   "sha1": "3ffe6451551e1d46657496aa515ff51790e17cf4",
+   "group": "golden",
+   "size": [
+    128,
+    128
+   ]
+  },
+  "golden/clickStorm-128.webp": {
+   "bytes": 5562,
+   "sha1": "197f773e5b477cee8bd26c8d24c0f9326c423bbe",
+   "group": "golden",
+   "size": [
+    128,
+    128
+   ]
+  },
+  "golden/frenzy-128.webp": {
+   "bytes": 5720,
+   "sha1": "7fae105c14c90af08e0feb32335edd67a66607ea",
+   "group": "golden",
+   "size": [
+    128,
+    128
+   ]
+  },
+  "golden/glint.webp": {
+   "bytes": 27288,
+   "sha1": "45080fe18f3f446107a9747b8abb951ac50da991",
+   "group": "golden",
+   "size": [
+    1024,
+    128
+   ]
+  },
+  "golden/golden-128.png": {
+   "bytes": 5042,
+   "sha1": "b63acf1c35252393340fc2405b3ef68781ca1b52",
+   "group": "fallback-png",
+   "size": [
+    128,
+    128
+   ]
+  },
+  "golden/golden-128.webp": {
+   "bytes": 5604,
+   "sha1": "24288e6b306a206c91cf547244d3d1046a46ad08",
+   "group": "golden",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.2335
+  },
+  "golden/golden-256.webp": {
+   "bytes": 13546,
+   "sha1": "2cb153d8236b325ae94776bd64d4506e313cfdf3",
+   "group": "golden",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "golden/jackpot-128.webp": {
+   "bytes": 5402,
+   "sha1": "2855b014667f19fcd6a86e5ed2f6da04b2af154f",
+   "group": "golden",
+   "size": [
+    128,
+    128
+   ]
+  },
+  "golden/lucky-128.webp": {
+   "bytes": 5422,
+   "sha1": "4a19b5faddaf1bcb156fdec7b8bde751d2edb27f",
+   "group": "golden",
+   "size": [
+    128,
+    128
+   ]
+  },
+  "hero/chocolate-pressed.webp": {
+   "bytes": 36358,
+   "sha1": "3dd8645702e6f928dfd63b0361dd9bd29d51324e",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/chocolate.png": {
+   "bytes": 39719,
+   "sha1": "e2a403e4a8b98da90dc0d0921c5a6e3b7323b23e",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/chocolate.webp": {
+   "bytes": 36838,
+   "sha1": "bf40a99adc7ae07e7039c242b8fa566dffc174aa",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/classic-pressed.webp": {
+   "bytes": 28700,
+   "sha1": "378adb5246dad479c415337d149f295a2dd043ac",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/classic.png": {
+   "bytes": 29962,
+   "sha1": "15d4950eb67ff0c9b7a335371d753bf2e00d208b",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/classic.webp": {
+   "bytes": 29044,
+   "sha1": "459e9870c28c1d42a61c508067cd78116296a929",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/cosmic-pressed.webp": {
+   "bytes": 34430,
+   "sha1": "8f41b2d34372e922a83d1fbd2c2d89061ee5604f",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/cosmic.png": {
+   "bytes": 34114,
+   "sha1": "5931960c823d2872cc9f099c1b0de8b2d0c77b4b",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/cosmic.webp": {
+   "bytes": 35928,
+   "sha1": "1684f6b162dd169a456833a9ded3ab4e096e3067",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/diamond-pressed.webp": {
+   "bytes": 25724,
+   "sha1": "ed3df766881259682639c199507528591bf22f3c",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/diamond.png": {
+   "bytes": 20000,
+   "sha1": "7a3a2f8770338437c320975ba7ca6dfabb0f61d2",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/diamond.webp": {
+   "bytes": 26982,
+   "sha1": "6d0b62b2a2a1ddb0e247c4f8a44f608b0c187010",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/donut-pressed.webp": {
+   "bytes": 29260,
+   "sha1": "3e3e1fd7315df664713c882fedf028a5ab3c5829",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/donut.png": {
+   "bytes": 24345,
+   "sha1": "fcaff1209967ac77eb98f9c8ed14c484f763f792",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/donut.webp": {
+   "bytes": 29254,
+   "sha1": "7707916171b34f473a307fdfa8d35066110d854d",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/flaming-pressed.webp": {
+   "bytes": 38012,
+   "sha1": "f60e4c303012194d539d96b08c8d05fc23d2eac4",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/flaming.png": {
+   "bytes": 41736,
+   "sha1": "6182b5a0dc1a15b0df95bd27db0060ea2213fdb6",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/flaming.webp": {
+   "bytes": 38404,
+   "sha1": "9adeae5cc1189f43d25a8b37dabebb60db189bfe",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": -0.0109
+  },
+  "hero/frosted-pressed.webp": {
+   "bytes": 23632,
+   "sha1": "c1cab2c7ea825349366a9c26f18d51dfac868c03",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/frosted.png": {
+   "bytes": 19696,
+   "sha1": "cc1cbbeba62fbfab8f516e7d560d88bb5fe73054",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/frosted.webp": {
+   "bytes": 24404,
+   "sha1": "c78943b7b48b5fdd15c5b2612c1ae0c7ae99412e",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/peanutButter-pressed.webp": {
+   "bytes": 34152,
+   "sha1": "a8381e4239a203a52ea0a665b3747d5b050855a9",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/peanutButter.png": {
+   "bytes": 38817,
+   "sha1": "d0e7834452ac968158ee9134a4aa5f20b472903b",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/peanutButter.webp": {
+   "bytes": 34686,
+   "sha1": "1dc07f0befc6f7cea8e0ae30152db75fb7d72a32",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/rainbow-pressed.webp": {
+   "bytes": 26324,
+   "sha1": "0cd0135adbba928c79ecdc8d38a3e79d2720636e",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/rainbow.png": {
+   "bytes": 28368,
+   "sha1": "17522d9df2f8e916dfc8035136df4340b7e3f389",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/rainbow.webp": {
+   "bytes": 26904,
+   "sha1": "14c23e1ff5a13089badb48bb7c03421d764db0e0",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
+  "hero/star-pressed.webp": {
+   "bytes": 26982,
+   "sha1": "a1254fda367dcb3efa08ab7755c5841e135581c0",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/star.png": {
+   "bytes": 28534,
+   "sha1": "39af6c43b8843342d2571cebdbce3e6ee7b4e58a",
+   "group": "fallback-png",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "hero/star.webp": {
+   "bytes": 27862,
+   "sha1": "a9726d1ac416e5481b4e8af0d0cae022b82d7596",
+   "group": "hero",
+   "size": [
+    512,
+    512
+   ],
+   "halo": 0.0
+  },
   "icons/u1f300-128.png": {
    "bytes": 5383,
    "sha1": "3b19a5e91ad08bddbe5241a7fa2c5519b04fe5c8",
@@ -10,8 +1022,8 @@
    ]
   },
   "icons/u1f300-128.webp": {
-   "bytes": 5690,
-   "sha1": "09a72414e2677448897594eeaecedca6c79cdaaf",
+   "bytes": 5798,
+   "sha1": "e611e329f587bf1e4ad371fa29c5b8186d2e2f66",
    "group": "icons",
    "size": [
     128,
@@ -20,8 +1032,8 @@
    "halo": 0.0
   },
   "icons/u1f300-256.webp": {
-   "bytes": 11622,
-   "sha1": "33aee8aa3f74c089c02df7eb0cbeb0e018dcf645",
+   "bytes": 11810,
+   "sha1": "c897e8590e495ca683af4298dc947b52df9006ad",
    "group": "icons",
    "size": [
     256,
@@ -29,8 +1041,8 @@
    ]
   },
   "icons/u1f300-64.webp": {
-   "bytes": 2458,
-   "sha1": "3948795a40b88cef89b73cb985dda085742bd37d",
+   "bytes": 2560,
+   "sha1": "bf3fbaff1b5a815514a1591cc59e58ab014360bc",
    "group": "icons",
    "size": [
     64,
@@ -47,8 +1059,8 @@
    ]
   },
   "icons/u1f308-128.webp": {
-   "bytes": 4658,
-   "sha1": "082db1ed6272650b2a5d6b34370e03838023d852",
+   "bytes": 4690,
+   "sha1": "14176a435ce27b121897a05dd287b712ffad09dd",
    "group": "icons",
    "size": [
     128,
@@ -57,8 +1069,8 @@
    "halo": 0.0
   },
   "icons/u1f308-256.webp": {
-   "bytes": 9202,
-   "sha1": "2ee049ca63e2996523ec59e61601935bf83a6224",
+   "bytes": 9416,
+   "sha1": "3fda039d5520d9fa9f51da50e0bdd45ac5e8cb7d",
    "group": "icons",
    "size": [
     256,
@@ -66,8 +1078,8 @@
    ]
   },
   "icons/u1f308-64.webp": {
-   "bytes": 2178,
-   "sha1": "ab296d20da7059fbdf641bf2f103e1d8ade01f36",
+   "bytes": 2230,
+   "sha1": "a176cc1588f543240e31ac367c30cfaa4938b58a",
    "group": "icons",
    "size": [
     64,
@@ -84,8 +1096,8 @@
    ]
   },
   "icons/u1f30c-128.webp": {
-   "bytes": 4706,
-   "sha1": "43165529a9c61cba672e250705dbbcbb06c3016a",
+   "bytes": 4718,
+   "sha1": "d607fcc0240046657728efe1f3510abce3d7c8c2",
    "group": "icons",
    "size": [
     128,
@@ -94,8 +1106,8 @@
    "halo": 0.0
   },
   "icons/u1f30c-256.webp": {
-   "bytes": 11522,
-   "sha1": "cf4f28cfeb8926dc2656caa5a377d08992777317",
+   "bytes": 11524,
+   "sha1": "ed5dabae1fd662e4801d5c5507e32f022cf0c326",
    "group": "icons",
    "size": [
     256,
@@ -103,8 +1115,8 @@
    ]
   },
   "icons/u1f30c-64.webp": {
-   "bytes": 1920,
-   "sha1": "ab542ab07d408fb473fc5ca5b40251e78d7edb0c",
+   "bytes": 1922,
+   "sha1": "cd0c1be20b9679bc301a496a0ba9a9694e9afc8b",
    "group": "icons",
    "size": [
     64,
@@ -121,18 +1133,18 @@
    ]
   },
   "icons/u1f31f-128.webp": {
-   "bytes": 5602,
-   "sha1": "7cd48f196c9b48c6d7ef5b72d6b1a683a6249293",
+   "bytes": 5954,
+   "sha1": "affae2c550c3170f7d2c7e6f4d1fe6d55f431378",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.038
   },
   "icons/u1f31f-256.webp": {
-   "bytes": 11536,
-   "sha1": "eca1eadd54d1b7aefad48c0374ecabfb8dcdb5a5",
+   "bytes": 12116,
+   "sha1": "b569dad9bcae27694107e4da5d8b28856c112a3f",
    "group": "icons",
    "size": [
     256,
@@ -140,8 +1152,8 @@
    ]
   },
   "icons/u1f31f-64.webp": {
-   "bytes": 2720,
-   "sha1": "fd0e089a65f9b84b77c3c7b9a7741d034f894d0d",
+   "bytes": 2822,
+   "sha1": "ddabb47da2cf67595617e21d00fcbc5b258b9f02",
    "group": "icons",
    "size": [
     64,
@@ -158,18 +1170,18 @@
    ]
   },
   "icons/u1f327-fe0f-128.webp": {
-   "bytes": 4852,
-   "sha1": "557b8acca9dc38f837bf7dd99fde74d803d065c5",
+   "bytes": 5386,
+   "sha1": "74406266a40707d28925ea13d5e0c0d2a56d92a4",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0005
+   "halo": -0.0073
   },
   "icons/u1f327-fe0f-256.webp": {
-   "bytes": 9704,
-   "sha1": "62482d4724572ef0d7335bcf5552d143c289ca60",
+   "bytes": 10614,
+   "sha1": "1f2ab2cb364b1698df68b378d0a24ffcb29825d4",
    "group": "icons",
    "size": [
     256,
@@ -177,8 +1189,8 @@
    ]
   },
   "icons/u1f327-fe0f-64.webp": {
-   "bytes": 2292,
-   "sha1": "5eba9ac0e4d0a304821a2ed90d9c49f7c1beb509",
+   "bytes": 2578,
+   "sha1": "6726189f6d117e077daac1ff7f42aa349d6565e3",
    "group": "icons",
    "size": [
     64,
@@ -195,18 +1207,18 @@
    ]
   },
   "icons/u1f330-128.webp": {
-   "bytes": 4554,
-   "sha1": "b0ff902cd6af652eb56c6297786010f2624a539d",
+   "bytes": 4684,
+   "sha1": "7c7b2e67bfd38be8d8a7c914f384316d87a535a7",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": 0.0144
   },
   "icons/u1f330-256.webp": {
-   "bytes": 9708,
-   "sha1": "f07cb659b9f264d5ad7d8b85ef6dad0c6bf028c0",
+   "bytes": 9890,
+   "sha1": "4c0b2d1c8a28b74b2ebb51d328f6dc8e4261938a",
    "group": "icons",
    "size": [
     256,
@@ -214,8 +1226,8 @@
    ]
   },
   "icons/u1f330-64.webp": {
-   "bytes": 2128,
-   "sha1": "6fd863796a8d46bc97d252f509cabdd06f05efed",
+   "bytes": 2186,
+   "sha1": "b0420dabc21a4c3de779e70acadeb733368a1bb4",
    "group": "icons",
    "size": [
     64,
@@ -232,18 +1244,18 @@
    ]
   },
   "icons/u1f331-128.webp": {
-   "bytes": 4544,
-   "sha1": "0ec30a3663ed066a20fd7d06abe49f36ad56dfbf",
+   "bytes": 4604,
+   "sha1": "21744eb7f4365ecf8ea02d51aadb8a7fb926428e",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0068
   },
   "icons/u1f331-256.webp": {
-   "bytes": 10498,
-   "sha1": "b441f4b24f869abee379f8af574cada47b603350",
+   "bytes": 10552,
+   "sha1": "08a8ffccd2ae31cdbc6a8cac7d06d33de819e1ff",
    "group": "icons",
    "size": [
     256,
@@ -251,8 +1263,8 @@
    ]
   },
   "icons/u1f331-64.webp": {
-   "bytes": 1924,
-   "sha1": "0ef4f4c35edfe90e82a6f9a8116b3ce1afee4196",
+   "bytes": 1998,
+   "sha1": "8875b7aa49454d52c4550ac62749c7904768f9bb",
    "group": "icons",
    "size": [
     64,
@@ -269,18 +1281,18 @@
    ]
   },
   "icons/u1f33b-128.webp": {
-   "bytes": 6846,
-   "sha1": "5e160c4bcf30a2129cc74d00eee5d265ce85a3c6",
+   "bytes": 7504,
+   "sha1": "1988d1af419bd73dc32396d090291fc3546b0cdf",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0005
+   "halo": -0.0175
   },
   "icons/u1f33b-256.webp": {
-   "bytes": 15088,
-   "sha1": "e790e49ab1df1f42c4d2e1b25991eaab9a15788d",
+   "bytes": 16392,
+   "sha1": "1daac70464f82fb1ba8b49b7bb62047881492637",
    "group": "icons",
    "size": [
     256,
@@ -288,8 +1300,8 @@
    ]
   },
   "icons/u1f33b-64.webp": {
-   "bytes": 2872,
-   "sha1": "6219085b04e43aebeb538d46eef2d7ccd8a2d397",
+   "bytes": 3114,
+   "sha1": "cc278d3a21794e753cc553e93d557f0e884aa9a1",
    "group": "icons",
    "size": [
     64,
@@ -306,8 +1318,8 @@
    ]
   },
   "icons/u1f33d-128.webp": {
-   "bytes": 5270,
-   "sha1": "a224f3dd06d24cf36195b8c129d8f80e916fd271",
+   "bytes": 5652,
+   "sha1": "3707f5d362a753c82bf3fa3a1ef6241e44cf11cb",
    "group": "icons",
    "size": [
     128,
@@ -316,8 +1328,8 @@
    "halo": 0.0
   },
   "icons/u1f33d-256.webp": {
-   "bytes": 10938,
-   "sha1": "72ac735159d6b36b0f52e7c581533936941ae4a5",
+   "bytes": 11630,
+   "sha1": "12a20874a96da9f63cdc0dd62d26fdfe5e7834c1",
    "group": "icons",
    "size": [
     256,
@@ -325,8 +1337,8 @@
    ]
   },
   "icons/u1f33d-64.webp": {
-   "bytes": 2404,
-   "sha1": "c43598efa92e699b1979c5d8b1ed98fcfe6fd4df",
+   "bytes": 2542,
+   "sha1": "dfae19f4405290d7ca181de03fd0302e5f6d3e5b",
    "group": "icons",
    "size": [
     64,
@@ -343,8 +1355,8 @@
    ]
   },
   "icons/u1f33e-128.webp": {
-   "bytes": 5088,
-   "sha1": "3e5321dc5ab4ad164d3778aa71a9bb2dc775f564",
+   "bytes": 5082,
+   "sha1": "817e37f569c43d000d0b7c6fb915988cf0e6261b",
    "group": "icons",
    "size": [
     128,
@@ -353,8 +1365,8 @@
    "halo": 0.0
   },
   "icons/u1f33e-256.webp": {
-   "bytes": 11410,
-   "sha1": "d3e46bed79f6d95f645c9dc113e284e31fe1ae41",
+   "bytes": 11362,
+   "sha1": "cc0e239dc5a19853e23ef18d629a03fb1e536524",
    "group": "icons",
    "size": [
     256,
@@ -362,8 +1374,8 @@
    ]
   },
   "icons/u1f33e-64.webp": {
-   "bytes": 2196,
-   "sha1": "9835d139a3c9b35b0b749a57d1f8a9297069fc6e",
+   "bytes": 2220,
+   "sha1": "374f17c774281680b3dfd3a0e100453f06f693f3",
    "group": "icons",
    "size": [
     64,
@@ -380,18 +1392,18 @@
    ]
   },
   "icons/u1f340-128.webp": {
-   "bytes": 5436,
-   "sha1": "59d9cdfa960cf9ccf48fdfcb49c0e01c0c1839d5",
+   "bytes": 5538,
+   "sha1": "2ecbc4310657a7c812012a18ce2df026e77720fa",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0225
   },
   "icons/u1f340-256.webp": {
-   "bytes": 11744,
-   "sha1": "fe68c6044335fe7f0c4bd143bd5e9296775c5c6f",
+   "bytes": 11812,
+   "sha1": "4753d08dadf022ae3bfd6e510123a0267b89a857",
    "group": "icons",
    "size": [
     256,
@@ -399,8 +1411,8 @@
    ]
   },
   "icons/u1f340-64.webp": {
-   "bytes": 2496,
-   "sha1": "f2edad05bcccba468c8ee05378aa6461c50e8f23",
+   "bytes": 2542,
+   "sha1": "603babba0b36562afa8bf2f0fa2dca846b77a31d",
    "group": "icons",
    "size": [
     64,
@@ -417,18 +1429,18 @@
    ]
   },
   "icons/u1f347-128.webp": {
-   "bytes": 5162,
-   "sha1": "0d9fc451b42569b049bdc07c2f4d3d34138c8ccf",
+   "bytes": 5430,
+   "sha1": "ae709cefd5a472060de1c3851b5d9e476b26aff5",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0076
+   "halo": 0.0333
   },
   "icons/u1f347-256.webp": {
-   "bytes": 10706,
-   "sha1": "c897923118ba535052cf673b0335f7e7e942cf81",
+   "bytes": 11206,
+   "sha1": "a4fa4de44e16f38fc1acb8271d1f4f56c4bbcf3f",
    "group": "icons",
    "size": [
     256,
@@ -436,8 +1448,8 @@
    ]
   },
   "icons/u1f347-64.webp": {
-   "bytes": 2298,
-   "sha1": "a8e1b04a9a711384bb608724a43b88c8236c1658",
+   "bytes": 2382,
+   "sha1": "f6d2211320a7ea2305869bd2ab98432e1466a8dd",
    "group": "icons",
    "size": [
     64,
@@ -454,8 +1466,8 @@
    ]
   },
   "icons/u1f369-128.webp": {
-   "bytes": 5144,
-   "sha1": "a052ec333b8f8313c5ef9fed28747f2267bf7598",
+   "bytes": 5228,
+   "sha1": "17042c8d9fe8731fe8241eee6b6a107bdedc9c59",
    "group": "icons",
    "size": [
     128,
@@ -464,8 +1476,8 @@
    "halo": 0.0
   },
   "icons/u1f369-256.webp": {
-   "bytes": 11022,
-   "sha1": "190ae2af51198f804b141267af84f7bcd7c220d5",
+   "bytes": 11122,
+   "sha1": "93109232595a353aafbb575684006fdf15d69e6d",
    "group": "icons",
    "size": [
     256,
@@ -473,8 +1485,8 @@
    ]
   },
   "icons/u1f369-64.webp": {
-   "bytes": 2276,
-   "sha1": "f865ca642f6571558c6f951cf8cb7e2f8c695c4f",
+   "bytes": 2316,
+   "sha1": "d70034093c00881772898805e525e99968a1d96e",
    "group": "icons",
    "size": [
     64,
@@ -491,8 +1503,8 @@
    ]
   },
   "icons/u1f36a-128.webp": {
-   "bytes": 4834,
-   "sha1": "f71382c2c12c50f3983abf8cd4de233c716564e0",
+   "bytes": 4862,
+   "sha1": "7854d9d7ef52d7e9cb6a9c8e5532397f5a3cd4fd",
    "group": "icons",
    "size": [
     128,
@@ -501,8 +1513,8 @@
    "halo": 0.0
   },
   "icons/u1f36a-256.webp": {
-   "bytes": 10004,
-   "sha1": "361650e42704c66347ea08625103d2eca2fca20a",
+   "bytes": 10038,
+   "sha1": "a8ecd59e32f163c715ef743b79eb67cea899e7ea",
    "group": "icons",
    "size": [
     256,
@@ -510,8 +1522,8 @@
    ]
   },
   "icons/u1f36a-64.webp": {
-   "bytes": 2294,
-   "sha1": "1aea52c569a49648ee359c3026e70a566b669b07",
+   "bytes": 2306,
+   "sha1": "e83604c7b523c13c4f68bea9321a042202efc242",
    "group": "icons",
    "size": [
     64,
@@ -528,8 +1540,8 @@
    ]
   },
   "icons/u1f36b-128.webp": {
-   "bytes": 5686,
-   "sha1": "1290af234652b1cd5d82db12e9a87013c364e302",
+   "bytes": 5680,
+   "sha1": "0a706b0da60861cf45827033280f3cfcd8c11db1",
    "group": "icons",
    "size": [
     128,
@@ -538,8 +1550,8 @@
    "halo": 0.0
   },
   "icons/u1f36b-256.webp": {
-   "bytes": 12370,
-   "sha1": "5c69091eaba786dcf1d21535ead05068d4063874",
+   "bytes": 12372,
+   "sha1": "47a3510b3885e82124c0f80299bd4ebdffafd7ed",
    "group": "icons",
    "size": [
     256,
@@ -547,8 +1559,8 @@
    ]
   },
   "icons/u1f36b-64.webp": {
-   "bytes": 2404,
-   "sha1": "dfc6d1f494a0a122823f8f294affdcb74541e30c",
+   "bytes": 2408,
+   "sha1": "9d7fea35e260552ffe7a02d07b3306105da30169",
    "group": "icons",
    "size": [
     64,
@@ -565,18 +1577,18 @@
    ]
   },
   "icons/u1f36c-128.webp": {
-   "bytes": 5334,
-   "sha1": "165069163d9f933c281dfdde4b9ca9fdf0f657e0",
+   "bytes": 5538,
+   "sha1": "aa03e80accc2521fd4d1c2502ea5cb01450365fb",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": 0.0183
   },
   "icons/u1f36c-256.webp": {
-   "bytes": 14034,
-   "sha1": "db003e0ee2d1af35e3618284ee083f8f03fd8439",
+   "bytes": 14324,
+   "sha1": "be87d18b067f343431db9ff454bd2beb65ba348c",
    "group": "icons",
    "size": [
     256,
@@ -584,8 +1596,8 @@
    ]
   },
   "icons/u1f36c-64.webp": {
-   "bytes": 2280,
-   "sha1": "2dc52a9f2b195e74525f3be4ea0ab99a01e7c3e9",
+   "bytes": 2348,
+   "sha1": "5416d277fb6b3db80288d694bbe0671d470d22ce",
    "group": "icons",
    "size": [
     64,
@@ -602,18 +1614,18 @@
    ]
   },
   "icons/u1f36d-128.webp": {
-   "bytes": 4100,
-   "sha1": "6627ed59fc6afcd4b3d31178553650a8b77eaa3a",
+   "bytes": 4380,
+   "sha1": "c41e3558b82f868fec56e7eff4c1aeac50ff4360",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": 0.0109
   },
   "icons/u1f36d-256.webp": {
-   "bytes": 7874,
-   "sha1": "97d701ca8d2736a6219492f1106140049d2353b4",
+   "bytes": 8442,
+   "sha1": "e20398d7b490390c99bd2a78bc70d3e26193754b",
    "group": "icons",
    "size": [
     256,
@@ -621,8 +1633,8 @@
    ]
   },
   "icons/u1f36d-64.webp": {
-   "bytes": 1878,
-   "sha1": "aea97e074eb655f4e08df95f61eb4e13a4178091",
+   "bytes": 1966,
+   "sha1": "a7f2e7db8e2e11258f1fd8cbcebe06fad30bb711",
    "group": "icons",
    "size": [
     64,
@@ -639,18 +1651,18 @@
    ]
   },
   "icons/u1f36f-128.webp": {
-   "bytes": 4350,
-   "sha1": "7dd5d12b43224c92d75c3d03ec6ec2331e41f817",
+   "bytes": 4520,
+   "sha1": "51031a789aa46e32effedd176eada4bb3186eb24",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0108
   },
   "icons/u1f36f-256.webp": {
-   "bytes": 9450,
-   "sha1": "f2f84a508ec8d93586f41d93e4ebd6d7bac2f5d4",
+   "bytes": 9814,
+   "sha1": "af5ea62e7e810cb251077f519c70e75c21a584ef",
    "group": "icons",
    "size": [
     256,
@@ -658,8 +1670,8 @@
    ]
   },
   "icons/u1f36f-64.webp": {
-   "bytes": 1936,
-   "sha1": "168f2d464d678335c844baa49e79759cf9daa49d",
+   "bytes": 2014,
+   "sha1": "252961eb1d3756e18df4e8e1aad8f2b5844ceea5",
    "group": "icons",
    "size": [
     64,
@@ -676,18 +1688,18 @@
    ]
   },
   "icons/u1f382-128.webp": {
-   "bytes": 4742,
-   "sha1": "424e7a2663b528f94fbe82dc0a0f59641ff4b20f",
+   "bytes": 5042,
+   "sha1": "878adcfcd740b851630d2a542f6568a840c62f84",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.001
+   "halo": -0.01
   },
   "icons/u1f382-256.webp": {
-   "bytes": 9436,
-   "sha1": "70c785dcdd9bf3576775045bc3483fbcac735389",
+   "bytes": 10038,
+   "sha1": "0cdd9d63da55d3d8eea07e2f4f09e5b96b9433d1",
    "group": "icons",
    "size": [
     256,
@@ -695,8 +1707,8 @@
    ]
   },
   "icons/u1f382-64.webp": {
-   "bytes": 2262,
-   "sha1": "3b681dbb1c43120dc63dba749458e2bb4ae77020",
+   "bytes": 2404,
+   "sha1": "c1fed0d849317dc4bd446a04b36e4cff6c19dcdc",
    "group": "icons",
    "size": [
     64,
@@ -713,18 +1725,18 @@
    ]
   },
   "icons/u1f383-128.webp": {
-   "bytes": 4792,
-   "sha1": "a4640ed662aed0623e1278d6bb6cf8860a695733",
+   "bytes": 5040,
+   "sha1": "64ff6f4ea624e4e220c62a4f9cd95d6737bd4e2e",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.011
   },
   "icons/u1f383-256.webp": {
-   "bytes": 9932,
-   "sha1": "fef511f4f591d3ad3da08578ca98cb5957d1300e",
+   "bytes": 10392,
+   "sha1": "f4997a1779168fb7462a9554a55eade596389590",
    "group": "icons",
    "size": [
     256,
@@ -732,8 +1744,8 @@
    ]
   },
   "icons/u1f383-64.webp": {
-   "bytes": 2220,
-   "sha1": "7ebd3b1317bfaaf45cd533670929e1f26545f365",
+   "bytes": 2308,
+   "sha1": "2679c4ec96c4324133d86271eff8ab8237da18ee",
    "group": "icons",
    "size": [
     64,
@@ -750,18 +1762,18 @@
    ]
   },
   "icons/u1f3a8-128.webp": {
-   "bytes": 4574,
-   "sha1": "e25fee2fb52459beb52fb043c4cc3b5caaefe68a",
+   "bytes": 4666,
+   "sha1": "188f854335db0b09d2ed7a518dd0f996c32201ce",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0105
   },
   "icons/u1f3a8-256.webp": {
-   "bytes": 10180,
-   "sha1": "f8526284c4023b24c06112f69c204cdd9060587a",
+   "bytes": 10208,
+   "sha1": "48d925f5f175eb6d715d89ddd2dbb166207bf0b5",
    "group": "icons",
    "size": [
     256,
@@ -769,8 +1781,8 @@
    ]
   },
   "icons/u1f3a8-64.webp": {
-   "bytes": 1930,
-   "sha1": "44977364509c54bd22d911336721bd3e6326f712",
+   "bytes": 2000,
+   "sha1": "ef0386c1ea88152ee7e456133f901a487e410b8d",
    "group": "icons",
    "size": [
     64,
@@ -787,18 +1799,18 @@
    ]
   },
   "icons/u1f3af-128.webp": {
-   "bytes": 5558,
-   "sha1": "638b1b656fc64cdd03c17f64f64ada5c458c221f",
+   "bytes": 5958,
+   "sha1": "fc9082227dfd1a069b694b8ee42122a26190dd60",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0043
   },
   "icons/u1f3af-256.webp": {
-   "bytes": 11002,
-   "sha1": "d1231c3f2f238692e009cf1a9ccf1791b156afa6",
+   "bytes": 11502,
+   "sha1": "8c8c1ed37a81132378b366c8296b5bec61391862",
    "group": "icons",
    "size": [
     256,
@@ -806,8 +1818,8 @@
    ]
   },
   "icons/u1f3af-64.webp": {
-   "bytes": 2700,
-   "sha1": "79f5cf988896ad67ca64a6da0c6f47bd1effde0a",
+   "bytes": 2802,
+   "sha1": "a9c2e462f034312ebc4a0de6ef51ce6973d7e127",
    "group": "icons",
    "size": [
     64,
@@ -824,18 +1836,18 @@
    ]
   },
   "icons/u1f3c6-128.webp": {
-   "bytes": 5704,
-   "sha1": "5b7e001ebf6ff1af744dce10f1fe2efb7f956343",
+   "bytes": 5946,
+   "sha1": "fb76afca535957efae556294777ac6f2680c2a9e",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0086
+   "halo": -0.1423
   },
   "icons/u1f3c6-256.webp": {
-   "bytes": 12204,
-   "sha1": "dd7263df20b9fcd9e873d6699ac4fe8bdf94ed4a",
+   "bytes": 12774,
+   "sha1": "3e89cce652385b8759068f819893f89433e4c4bf",
    "group": "icons",
    "size": [
     256,
@@ -843,8 +1855,8 @@
    ]
   },
   "icons/u1f3c6-64.webp": {
-   "bytes": 2596,
-   "sha1": "2eff3866fdd80438410bcf4906b628c429d9885d",
+   "bytes": 2702,
+   "sha1": "1fa012d8d28cbd7ad7e25fdb450b6314936a2248",
    "group": "icons",
    "size": [
     64,
@@ -861,18 +1873,18 @@
    ]
   },
   "icons/u1f3d7-fe0f-128.webp": {
-   "bytes": 5790,
-   "sha1": "2b23b936c3e303e01c5f1ba8fca9f7454488bd70",
+   "bytes": 6198,
+   "sha1": "8390d55fb422e6b37d4468fabb87f9a277c8ba2b",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0022
+   "halo": -0.018
   },
   "icons/u1f3d7-fe0f-256.webp": {
-   "bytes": 13096,
-   "sha1": "93a6b8bde8f5a43537491b1cc6fd2e5283e8f040",
+   "bytes": 13810,
+   "sha1": "b70e8f86e48f92dd432f964feb92d6462041ba81",
    "group": "icons",
    "size": [
     256,
@@ -880,8 +1892,8 @@
    ]
   },
   "icons/u1f3d7-fe0f-64.webp": {
-   "bytes": 2506,
-   "sha1": "b3cff7bc2ce57b39a26b7c94b983c860abb97772",
+   "bytes": 2670,
+   "sha1": "ee5c3747d7a856e5b71edb56645e7abf59f50536",
    "group": "icons",
    "size": [
     64,
@@ -898,18 +1910,18 @@
    ]
   },
   "icons/u1f3db-fe0f-128.webp": {
-   "bytes": 4496,
-   "sha1": "ca32d6b3eb7cb84ceabe0c8e87ed8e156f5de069",
+   "bytes": 4622,
+   "sha1": "c52525b7ed01de47282ca8525ea2324ae0ad7db6",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0009
+   "halo": -0.0282
   },
   "icons/u1f3db-fe0f-256.webp": {
-   "bytes": 9856,
-   "sha1": "db469c403aad08bcbec73f30be185b7983aaf89f",
+   "bytes": 10042,
+   "sha1": "d888f9b9bae6061ab9c6ceaa359d3b21bcb71a66",
    "group": "icons",
    "size": [
     256,
@@ -917,8 +1929,8 @@
    ]
   },
   "icons/u1f3db-fe0f-64.webp": {
-   "bytes": 2028,
-   "sha1": "24a8ce5769d61d958d6fa503bf5927757b6c2e2c",
+   "bytes": 2076,
+   "sha1": "dad70f0434df408fc84045a3ee499745e98b29e4",
    "group": "icons",
    "size": [
     64,
@@ -935,18 +1947,18 @@
    ]
   },
   "icons/u1f3e6-128.webp": {
-   "bytes": 4042,
-   "sha1": "7816ed3e1af1c118f855a910d9907716e8dd48c6",
+   "bytes": 4348,
+   "sha1": "f4dbe623f936097580c7063b254058f9f559279f",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.012
   },
   "icons/u1f3e6-256.webp": {
-   "bytes": 8522,
-   "sha1": "7f1a4fe70cca6463c6843f5a30fd22eae21f9c25",
+   "bytes": 8942,
+   "sha1": "daf245a91bf20ac00c31ad2dd224b7846a1ba224",
    "group": "icons",
    "size": [
     256,
@@ -954,8 +1966,8 @@
    ]
   },
   "icons/u1f3e6-64.webp": {
-   "bytes": 1822,
-   "sha1": "e2862423d46e3af8d99c78f10f41aa170df48c33",
+   "bytes": 2044,
+   "sha1": "55c48a19372461ebfb0dac05b6208be42aad6767",
    "group": "icons",
    "size": [
     64,
@@ -972,18 +1984,18 @@
    ]
   },
   "icons/u1f3ed-128.webp": {
-   "bytes": 4864,
-   "sha1": "4c12425b82b8375acd06d61be2f30d39cfa966d3",
+   "bytes": 5094,
+   "sha1": "e7414bf0b90bd60652837b3c712c72174e94a157",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0014
+   "halo": -0.0079
   },
   "icons/u1f3ed-256.webp": {
-   "bytes": 10498,
-   "sha1": "4f926a1abf676f1bcdaa3863634b65180a19f3c9",
+   "bytes": 10764,
+   "sha1": "d09a1f1b78de61eab63ad0675cde04f4f93dd96f",
    "group": "icons",
    "size": [
     256,
@@ -991,8 +2003,8 @@
    ]
   },
   "icons/u1f3ed-64.webp": {
-   "bytes": 2204,
-   "sha1": "da6db7e51f44c2ca93a71be8189cb5808444a694",
+   "bytes": 2268,
+   "sha1": "ec3756f2b9e28467859cecbd67c7b342d502c6ab",
    "group": "icons",
    "size": [
     64,
@@ -1009,18 +2021,18 @@
    ]
   },
   "icons/u1f3f7-fe0f-128.webp": {
-   "bytes": 4272,
-   "sha1": "bbf52bc51ea1195f456b7ce1563e278c3c897e1c",
+   "bytes": 4496,
+   "sha1": "18351845d172c1b5224046a5ccb3dd9e9f9067a9",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0187
   },
   "icons/u1f3f7-fe0f-256.webp": {
-   "bytes": 8610,
-   "sha1": "4d3e839fb11840509e5ebec1f19b13abd2bf9e73",
+   "bytes": 9040,
+   "sha1": "5b6a54eee70faf4ce9d521099594ef9bda282966",
    "group": "icons",
    "size": [
     256,
@@ -1028,8 +2040,8 @@
    ]
   },
   "icons/u1f3f7-fe0f-64.webp": {
-   "bytes": 1982,
-   "sha1": "92f524a3a5bd422810147182ebd1cf1582dc5be3",
+   "bytes": 2070,
+   "sha1": "37f339995bb91f544c5bb45e5576f7c648938ef8",
    "group": "icons",
    "size": [
     64,
@@ -1046,18 +2058,18 @@
    ]
   },
   "icons/u1f431-128.webp": {
-   "bytes": 5018,
-   "sha1": "93074509141bb1713d582fc397e9e034872d4e8f",
+   "bytes": 5252,
+   "sha1": "a17ca993d4634796ccb38a9dcc1c519ffa4d4313",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.01
   },
   "icons/u1f431-256.webp": {
-   "bytes": 10722,
-   "sha1": "e868083444669fe7c469760cff50300046013d78",
+   "bytes": 11192,
+   "sha1": "ed3b4a1991ae8238e158c4d0ecf83cec68cbc2c2",
    "group": "icons",
    "size": [
     256,
@@ -1065,8 +2077,8 @@
    ]
   },
   "icons/u1f431-64.webp": {
-   "bytes": 2270,
-   "sha1": "83e71aa81c9b408869243f1d5f899f04bd700e5b",
+   "bytes": 2432,
+   "sha1": "d82347d648666275fe77fb440b5ba86ad7ae0517",
    "group": "icons",
    "size": [
     64,
@@ -1083,18 +2095,18 @@
    ]
   },
   "icons/u1f446-128.webp": {
-   "bytes": 5170,
-   "sha1": "040e267458523a9701c47d0e220f6f89605360cd",
+   "bytes": 5542,
+   "sha1": "2594065b1d507a5b7987532352de4a176ac2b5a7",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0099
   },
   "icons/u1f446-256.webp": {
-   "bytes": 10920,
-   "sha1": "40b51cfa239b8727086829bdb4dbc89d54d4b90d",
+   "bytes": 11574,
+   "sha1": "798e81b5bcf7b9f743d536b908874208d051b221",
    "group": "icons",
    "size": [
     256,
@@ -1102,8 +2114,8 @@
    ]
   },
   "icons/u1f446-64.webp": {
-   "bytes": 2262,
-   "sha1": "489be802e85928acececa811672a46a55a45ee86",
+   "bytes": 2434,
+   "sha1": "ccb5f9b241c7c9afb7170b42e4c40e7cb4730348",
    "group": "icons",
    "size": [
     64,
@@ -1120,8 +2132,8 @@
    ]
   },
   "icons/u1f44d-128.webp": {
-   "bytes": 3780,
-   "sha1": "43ba8c31fa9354a0df43648bfca2c540de108ff9",
+   "bytes": 4148,
+   "sha1": "e999084d307a74bcd9b388cde5fb94da06c1c389",
    "group": "icons",
    "size": [
     128,
@@ -1130,8 +2142,8 @@
    "halo": 0.0
   },
   "icons/u1f44d-256.webp": {
-   "bytes": 7530,
-   "sha1": "4535344ff46629792b2f1cf96204b94b404fd378",
+   "bytes": 8084,
+   "sha1": "b54d754b21cee8a41533ccf7e3ac14251e35c36d",
    "group": "icons",
    "size": [
     256,
@@ -1139,8 +2151,8 @@
    ]
   },
   "icons/u1f44d-64.webp": {
-   "bytes": 1822,
-   "sha1": "4b9c3a6d842b0a2786ac495f71d0eb32a78760bf",
+   "bytes": 2042,
+   "sha1": "157b94729a26872029021e5719f01c6a31e356c1",
    "group": "icons",
    "size": [
     64,
@@ -1157,18 +2169,18 @@
    ]
   },
   "icons/u1f450-128.webp": {
-   "bytes": 7144,
-   "sha1": "5ff3ade2e947af93b398d1edb01384ad58694091",
+   "bytes": 7370,
+   "sha1": "1df0275ccd0c0d20b8245542a2b61051955ad2d3",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.006
+   "halo": -0.1627
   },
   "icons/u1f450-256.webp": {
-   "bytes": 15714,
-   "sha1": "a425d0a6f91425a44b0fe774469eac4da0d64273",
+   "bytes": 16232,
+   "sha1": "1b2a379b35ef28252eb54c2601865ae2e393ff98",
    "group": "icons",
    "size": [
     256,
@@ -1176,8 +2188,8 @@
    ]
   },
   "icons/u1f450-64.webp": {
-   "bytes": 2984,
-   "sha1": "7cbbb5e680f1d208db18496779312dd3954494df",
+   "bytes": 3048,
+   "sha1": "0dfe071c6a07d6136087d07e8476f4a6d2a0fb3e",
    "group": "icons",
    "size": [
     64,
@@ -1194,18 +2206,18 @@
    ]
   },
   "icons/u1f451-128.webp": {
-   "bytes": 7324,
-   "sha1": "562295fb9bb2c03154db6c07e307741ae66e747b",
+   "bytes": 7506,
+   "sha1": "fe63526219973f5262dcea577245a5fa1f3ed54f",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0077
+   "halo": -0.126
   },
   "icons/u1f451-256.webp": {
-   "bytes": 15382,
-   "sha1": "7f458841b96efec2a3c16148059385fde74d8860",
+   "bytes": 15772,
+   "sha1": "e0807258e10933e8ee0d4e0fba40b13d6316069a",
    "group": "icons",
    "size": [
     256,
@@ -1213,8 +2225,8 @@
    ]
   },
   "icons/u1f451-64.webp": {
-   "bytes": 3174,
-   "sha1": "4c4101ceb2737e73c232c85879e257560d6e39b6",
+   "bytes": 3288,
+   "sha1": "8d07683071f37db24d997982cc1b5f7a66a341c2",
    "group": "icons",
    "size": [
     64,
@@ -1231,18 +2243,18 @@
    ]
   },
   "icons/u1f475-128.webp": {
-   "bytes": 5116,
-   "sha1": "9db0c61553835c15f27b40ce50dacb320ab76b4f",
+   "bytes": 5248,
+   "sha1": "ec6bd84eb989e95168cbb0e61867d4b61a9d7f84",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0004
+   "halo": -0.0227
   },
   "icons/u1f475-256.webp": {
-   "bytes": 10722,
-   "sha1": "c5cb857ac84599dfb8af990ff7ddb23ee4a0d412",
+   "bytes": 10980,
+   "sha1": "ab075544d855931c08567e21e1216963b6b1ec12",
    "group": "icons",
    "size": [
     256,
@@ -1250,8 +2262,8 @@
    ]
   },
   "icons/u1f475-64.webp": {
-   "bytes": 2314,
-   "sha1": "1e0620f5557561f79217c1d74ebfc5fb5db8dccc",
+   "bytes": 2388,
+   "sha1": "c9ca63a59b253ac1317530b439441e5c47532a69",
    "group": "icons",
    "size": [
     64,
@@ -1268,8 +2280,8 @@
    ]
   },
   "icons/u1f48e-128.webp": {
-   "bytes": 4648,
-   "sha1": "ce68fdc84e95b0599544129662a2aba32074d480",
+   "bytes": 4700,
+   "sha1": "7238edb6908363965b17241a6519aa417f18ec91",
    "group": "icons",
    "size": [
     128,
@@ -1278,8 +2290,8 @@
    "halo": 0.0
   },
   "icons/u1f48e-256.webp": {
-   "bytes": 9848,
-   "sha1": "670c09f0312b5f1401a8ead62b83ecf16ce14454",
+   "bytes": 9804,
+   "sha1": "2d4c22d1e15688fa1d1418c747d032bbc6a1f8b3",
    "group": "icons",
    "size": [
     256,
@@ -1287,8 +2299,8 @@
    ]
   },
   "icons/u1f48e-64.webp": {
-   "bytes": 2166,
-   "sha1": "9dfbe29185f9be5519d2d437c97ca8e68eba24e5",
+   "bytes": 2178,
+   "sha1": "f75d6a8e9af7760a8c715fbe02b6d31a5d8ac820",
    "group": "icons",
    "size": [
     64,
@@ -1305,8 +2317,8 @@
    ]
   },
   "icons/u1f4a0-128.webp": {
-   "bytes": 4168,
-   "sha1": "54b2a58c89d48367a0756d06b62309ea9ff62d1f",
+   "bytes": 4346,
+   "sha1": "3371e3b2e4f9e8bf48f66fb473a68c90b115df21",
    "group": "icons",
    "size": [
     128,
@@ -1315,8 +2327,8 @@
    "halo": 0.0
   },
   "icons/u1f4a0-256.webp": {
-   "bytes": 8996,
-   "sha1": "c911d0a872042d19b070b399e361adfe0d680e5e",
+   "bytes": 9402,
+   "sha1": "6c11fe0615356561eb463c21ef9a9ad68206da2a",
    "group": "icons",
    "size": [
     256,
@@ -1324,8 +2336,8 @@
    ]
   },
   "icons/u1f4a0-64.webp": {
-   "bytes": 1972,
-   "sha1": "5342cd21844d4680c090b1f8f5c8b3eea9c94901",
+   "bytes": 2072,
+   "sha1": "a8cb8894a58eafa76d5f70abd0f2cf11cc2e5c74",
    "group": "icons",
    "size": [
     64,
@@ -1342,18 +2354,18 @@
    ]
   },
   "icons/u1f4a4-128.webp": {
-   "bytes": 4478,
-   "sha1": "027c916fc89cb52a0a58a9a48c4f7e7f5623456f",
+   "bytes": 5252,
+   "sha1": "21289013230188bccf2bd8ba7bc1a7218af1e8a8",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": 0.0042
   },
   "icons/u1f4a4-256.webp": {
-   "bytes": 9162,
-   "sha1": "7e55bf0baf1f83b412c0c96ff04ad73974887819",
+   "bytes": 10522,
+   "sha1": "4ea2d3b261c41e0e2a36f01bd991f0e30b3f63d6",
    "group": "icons",
    "size": [
     256,
@@ -1361,8 +2373,8 @@
    ]
   },
   "icons/u1f4a4-64.webp": {
-   "bytes": 2076,
-   "sha1": "447462f6c895c2dee62196e5d3a11918cb2df942",
+   "bytes": 2486,
+   "sha1": "be26b912c6646d24e2d1e2e43422bd446ea7d3ca",
    "group": "icons",
    "size": [
     64,
@@ -1379,18 +2391,18 @@
    ]
   },
   "icons/u1f4aa-128.webp": {
-   "bytes": 5540,
-   "sha1": "75a28cc54a0e6b751a2775f65f4ba99509140087",
+   "bytes": 5502,
+   "sha1": "955ce6717147536ba26296b799b6e266a14a43b9",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.001
+   "halo": -0.0545
   },
   "icons/u1f4aa-256.webp": {
-   "bytes": 13826,
-   "sha1": "ef9d959e55097b5c34c71c8df97b5421b5939732",
+   "bytes": 13764,
+   "sha1": "b597db7b0649983e1e6ffbc225fb1e2aa4cd2dfe",
    "group": "icons",
    "size": [
     256,
@@ -1398,8 +2410,8 @@
    ]
   },
   "icons/u1f4aa-64.webp": {
-   "bytes": 2314,
-   "sha1": "a02c45d8ab2ba3a8f4e19bb52517ea3ce168df6e",
+   "bytes": 2316,
+   "sha1": "9fbd333154afc3cf50f6f6085fa0c3f06bc0faed",
    "group": "icons",
    "size": [
     64,
@@ -1416,18 +2428,18 @@
    ]
   },
   "icons/u1f4ab-128.webp": {
-   "bytes": 7574,
-   "sha1": "de3d5cb53fbd883807dbae0ee0701a4ad552aa40",
+   "bytes": 8978,
+   "sha1": "2f49287e03f5d16bc92c3698a3bbc33fd103840a",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0012
+   "halo": -0.0227
   },
   "icons/u1f4ab-256.webp": {
-   "bytes": 15274,
-   "sha1": "b0ece46bfb405833ccb6cb277c1cbdfc3166506e",
+   "bytes": 18224,
+   "sha1": "d05bec1388dc3fc414a47717d4c36b39ea902687",
    "group": "icons",
    "size": [
     256,
@@ -1435,8 +2447,8 @@
    ]
   },
   "icons/u1f4ab-64.webp": {
-   "bytes": 3290,
-   "sha1": "341d3ad8d69a509cac136b226b97f34a966ff25b",
+   "bytes": 3934,
+   "sha1": "412e77425f1d7728828239f01be168e1da94427c",
    "group": "icons",
    "size": [
     64,
@@ -1453,18 +2465,18 @@
    ]
   },
   "icons/u1f4b0-128.webp": {
-   "bytes": 4524,
-   "sha1": "0dac10f7156b980f242201d6158551ebd3aa51c0",
+   "bytes": 4746,
+   "sha1": "ec5ec3965221878682cdb0bf7d8817358d34bb15",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0058
   },
   "icons/u1f4b0-256.webp": {
-   "bytes": 9500,
-   "sha1": "94ce6f4a7e8fee6d2f69f1a1a55aa63d6ad39e4f",
+   "bytes": 9858,
+   "sha1": "9b3d86139adcc12fdd3a05d8570d79dd9fa645b8",
    "group": "icons",
    "size": [
     256,
@@ -1472,8 +2484,8 @@
    ]
   },
   "icons/u1f4b0-64.webp": {
-   "bytes": 2126,
-   "sha1": "1f83d87c16b90a238fc760a6726df28fa3dd4698",
+   "bytes": 2210,
+   "sha1": "0d0c10c5bd1c6396f605183772db5d5039b8f80d",
    "group": "icons",
    "size": [
     64,
@@ -1490,18 +2502,18 @@
    ]
   },
   "icons/u1f4b1-128.webp": {
-   "bytes": 6322,
-   "sha1": "ccbac5d4ad261272f24fb526d40a1e9848715d62",
+   "bytes": 6804,
+   "sha1": "fee1b5827fd5480b94fffbde50c1b1df16cd7854",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0024
+   "halo": -0.0579
   },
   "icons/u1f4b1-256.webp": {
-   "bytes": 13138,
-   "sha1": "2442ace91b16cfc96697225c3876625bad53bed1",
+   "bytes": 14014,
+   "sha1": "916de42efa6c308f850b63451f6786b42b44e5b0",
    "group": "icons",
    "size": [
     256,
@@ -1509,8 +2521,8 @@
    ]
   },
   "icons/u1f4b1-64.webp": {
-   "bytes": 2784,
-   "sha1": "09ae12c3ad831903df614869f075d0c91d31ecfe",
+   "bytes": 3048,
+   "sha1": "93e3fe71efea948c021291324759819846f8d259",
    "group": "icons",
    "size": [
     64,
@@ -1527,18 +2539,18 @@
    ]
   },
   "icons/u1f4c8-128.webp": {
-   "bytes": 4122,
-   "sha1": "99fe00fa7afe2850d47577039da30062ee071006",
+   "bytes": 4438,
+   "sha1": "3a9025a88beb390d24522a0462d1ce07aa687ddf",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0011
+   "halo": -0.018
   },
   "icons/u1f4c8-256.webp": {
-   "bytes": 8942,
-   "sha1": "f1f7bfb34ce16b8921895f7a00ffe821fb4db46a",
+   "bytes": 9342,
+   "sha1": "b5f6766d4ddd41d87e23d9f75e0b66852804fe92",
    "group": "icons",
    "size": [
     256,
@@ -1546,8 +2558,8 @@
    ]
   },
   "icons/u1f4c8-64.webp": {
-   "bytes": 1842,
-   "sha1": "c5b278ced6c6bf641f869690be82aa6a36c33938",
+   "bytes": 1944,
+   "sha1": "f107c4e9eea1c4d6203b5feb198be635677dbcd2",
    "group": "icons",
    "size": [
     64,
@@ -1564,18 +2576,18 @@
    ]
   },
   "icons/u1f4ca-128.webp": {
-   "bytes": 4496,
-   "sha1": "af6261870d64c2d2c98c71424bda92baaba2f943",
+   "bytes": 4580,
+   "sha1": "91a71421529144131983dd467bc0a86dcf088ec6",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.2117
   },
   "icons/u1f4ca-256.webp": {
-   "bytes": 9724,
-   "sha1": "ee521a658aa929d07e68a4919e7f4f4dfaf69709",
+   "bytes": 9938,
+   "sha1": "4874956f0c55b3d2ab131fc03fe4b64beac5a670",
    "group": "icons",
    "size": [
     256,
@@ -1583,8 +2595,8 @@
    ]
   },
   "icons/u1f4ca-64.webp": {
-   "bytes": 2050,
-   "sha1": "8ff666baf4d175a60f5bc664af3196d1ce3d982a",
+   "bytes": 2154,
+   "sha1": "aae400c7ae3b169b8a18c96c80e2dab448eaf76b",
    "group": "icons",
    "size": [
     64,
@@ -1601,8 +2613,8 @@
    ]
   },
   "icons/u1f4e6-128.webp": {
-   "bytes": 4500,
-   "sha1": "805dd2f6ee647cccbffadea9054e1c952e82f344",
+   "bytes": 4720,
+   "sha1": "0caf9d4aad69f6e0b84e80fc386102c6e7b132d5",
    "group": "icons",
    "size": [
     128,
@@ -1611,8 +2623,8 @@
    "halo": 0.0
   },
   "icons/u1f4e6-256.webp": {
-   "bytes": 10228,
-   "sha1": "f92329e0ac46a90c0f7e0f0a758a63a00e945122",
+   "bytes": 10586,
+   "sha1": "06ee49a7bb9b3d0f96868d1ef512404b68532668",
    "group": "icons",
    "size": [
     256,
@@ -1620,8 +2632,8 @@
    ]
   },
   "icons/u1f4e6-64.webp": {
-   "bytes": 2052,
-   "sha1": "195c4cf4a273774c4805cab33948f440e05b5f72",
+   "bytes": 2144,
+   "sha1": "c3d949aad4b5e979981823183d75c1d31cf56953",
    "group": "icons",
    "size": [
     64,
@@ -1638,18 +2650,18 @@
    ]
   },
   "icons/u1f525-128.webp": {
-   "bytes": 6760,
-   "sha1": "bddec9d8e4e8954e7c54848d34abd1ac22535af3",
+   "bytes": 6730,
+   "sha1": "7d6327daf056e49abf243fda2edded4770676519",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0139
+   "halo": -0.0209
   },
   "icons/u1f525-256.webp": {
-   "bytes": 13436,
-   "sha1": "915e852b40832a6c3047145fd452fe7d76eed8b5",
+   "bytes": 13528,
+   "sha1": "aad995ad97134cffdcbbc8af47893dd758d062dd",
    "group": "icons",
    "size": [
     256,
@@ -1657,8 +2669,8 @@
    ]
   },
   "icons/u1f525-64.webp": {
-   "bytes": 2886,
-   "sha1": "3c1b748dbab488c316675731b44802cb919f0b58",
+   "bytes": 2852,
+   "sha1": "791385157ea1d2c8b9a1f80e8dca0114469cb448",
    "group": "icons",
    "size": [
     64,
@@ -1675,18 +2687,18 @@
    ]
   },
   "icons/u1f52c-128.webp": {
-   "bytes": 4720,
-   "sha1": "9a0ed04bd06825378177fa3bd5305fd1cbf4bec5",
+   "bytes": 4998,
+   "sha1": "6b9cfa3e5e60c3fe85b5cd2e684db9ff17346644",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0008
+   "halo": -0.038
   },
   "icons/u1f52c-256.webp": {
-   "bytes": 10604,
-   "sha1": "cf1a2baa74c88923bd1f0d7b07eea7cb0c3d990d",
+   "bytes": 11072,
+   "sha1": "34ba66656139db0ffc496b33018cb5a9541815a0",
    "group": "icons",
    "size": [
     256,
@@ -1694,8 +2706,8 @@
    ]
   },
   "icons/u1f52c-64.webp": {
-   "bytes": 2150,
-   "sha1": "6c4a22efe7f8a882315524dad2355f7ff45011fe",
+   "bytes": 2308,
+   "sha1": "682c4d77257e4d04ebc9b831881b775afce83bf6",
    "group": "icons",
    "size": [
     64,
@@ -1712,8 +2724,8 @@
    ]
   },
   "icons/u1f52e-128.webp": {
-   "bytes": 5162,
-   "sha1": "817c62aaa6bf53f6ae2d492b96d097b7aaf9e62c",
+   "bytes": 5374,
+   "sha1": "7d57954299ccb8c7c79942cd2688ef54f03087b9",
    "group": "icons",
    "size": [
     128,
@@ -1722,8 +2734,8 @@
    "halo": 0.0
   },
   "icons/u1f52e-256.webp": {
-   "bytes": 13378,
-   "sha1": "dba8a2d733ff53139446d4791c81300f39d1e46c",
+   "bytes": 13840,
+   "sha1": "dfc633db210722938df3395f42da9f58ffa1e5c1",
    "group": "icons",
    "size": [
     256,
@@ -1731,8 +2743,8 @@
    ]
   },
   "icons/u1f52e-64.webp": {
-   "bytes": 2218,
-   "sha1": "7274fad0f6d598ef1f78af3b879ab23a2a967cb6",
+   "bytes": 2356,
+   "sha1": "b5797f1c4998a3645eb90d6201151acc3778871a",
    "group": "icons",
    "size": [
     64,
@@ -1749,18 +2761,18 @@
    ]
   },
   "icons/u1f549-fe0f-128.webp": {
-   "bytes": 6524,
-   "sha1": "5656fb604a84eaa271d10aac48d4fbf2f638c519",
+   "bytes": 6690,
+   "sha1": "c4f510acd28acd2d2c3e612a354953ee37384e6c",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0202
+   "halo": -0.1389
   },
   "icons/u1f549-fe0f-256.webp": {
-   "bytes": 13984,
-   "sha1": "e1adb70bb52b56de8b9e1641957185f421d5e9e7",
+   "bytes": 14256,
+   "sha1": "27a8662785203c64528888cc1419bcc4c34a3cb9",
    "group": "icons",
    "size": [
     256,
@@ -1768,8 +2780,8 @@
    ]
   },
   "icons/u1f549-fe0f-64.webp": {
-   "bytes": 2564,
-   "sha1": "3cd7341f6e35c8d561c40c7988ba530c3018d778",
+   "bytes": 2640,
+   "sha1": "9f414cbe0426657a29360ac7130b6311cf28d3f1",
    "group": "icons",
    "size": [
     64,
@@ -1786,18 +2798,18 @@
    ]
   },
   "icons/u1f573-fe0f-128.webp": {
-   "bytes": 5942,
-   "sha1": "c9116d053ff6ff7040548519602d0ac3dcafa341",
+   "bytes": 6244,
+   "sha1": "57db95490cb79c4ab218ba2c6ecff4f3e8da93c5",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0052
   },
   "icons/u1f573-fe0f-256.webp": {
-   "bytes": 12692,
-   "sha1": "9cc04d9c3b9ab63d73501a9c1bd811e9f7a5a724",
+   "bytes": 13316,
+   "sha1": "0b569272af222714cded5e5f594b38bf361b2f6f",
    "group": "icons",
    "size": [
     256,
@@ -1805,8 +2817,8 @@
    ]
   },
   "icons/u1f573-fe0f-64.webp": {
-   "bytes": 2552,
-   "sha1": "135a0d1dfcf47ef02ed6544e0272ca25ce4977b1",
+   "bytes": 2676,
+   "sha1": "c4d83c56d0118815829e7d98707a5658b61c68cc",
    "group": "icons",
    "size": [
     64,
@@ -1823,8 +2835,8 @@
    ]
   },
   "icons/u1f590-fe0f-128.webp": {
-   "bytes": 4038,
-   "sha1": "b984b6ebae4d08b7c540f5d39fc5b27866b6e922",
+   "bytes": 4434,
+   "sha1": "a20ded4e877fcef8ed2451af2c39091250434224",
    "group": "icons",
    "size": [
     128,
@@ -1833,8 +2845,8 @@
    "halo": 0.0
   },
   "icons/u1f590-fe0f-256.webp": {
-   "bytes": 8334,
-   "sha1": "5db37061ef9c4d8570c83060707f18f5583d3447",
+   "bytes": 9160,
+   "sha1": "1b63be54897852a43cc6f0ccbd5747bc2cd33a39",
    "group": "icons",
    "size": [
     256,
@@ -1842,8 +2854,8 @@
    ]
   },
   "icons/u1f590-fe0f-64.webp": {
-   "bytes": 1872,
-   "sha1": "d1931b8161e94e10e4330a91df66e4d9dd74a3fc",
+   "bytes": 2106,
+   "sha1": "ba5a318a3d3a4b6a482d369b2c365db7b542b306",
    "group": "icons",
    "size": [
     64,
@@ -1860,8 +2872,8 @@
    ]
   },
   "icons/u1f5b1-fe0f-128.webp": {
-   "bytes": 3656,
-   "sha1": "066f6fdf6a4aad3832f174a99e82d23ff7a3f1fc",
+   "bytes": 3846,
+   "sha1": "6686124dfdebc2df448dfe3e2ce095a4f010495b",
    "group": "icons",
    "size": [
     128,
@@ -1870,8 +2882,8 @@
    "halo": 0.0
   },
   "icons/u1f5b1-fe0f-256.webp": {
-   "bytes": 7956,
-   "sha1": "e62ed70cdcd9f7fef9c0c8018c82e774053f8754",
+   "bytes": 8352,
+   "sha1": "698fbf28e9114b5d4985be77a819fe2eee2d8e62",
    "group": "icons",
    "size": [
     256,
@@ -1879,8 +2891,8 @@
    ]
   },
   "icons/u1f5b1-fe0f-64.webp": {
-   "bytes": 1712,
-   "sha1": "adef01d3dfade84bc157c9d5da6f15047077b89a",
+   "bytes": 1794,
+   "sha1": "90ece750a6329a0557fe9646b6ba0e7f8f951f13",
    "group": "icons",
    "size": [
     64,
@@ -1897,8 +2909,8 @@
    ]
   },
   "icons/u1f5ff-128.webp": {
-   "bytes": 3512,
-   "sha1": "c45f847324c31de4be84f57336ae89bc670e3b59",
+   "bytes": 3634,
+   "sha1": "23eed0ee0e19ee3a98bdd311eb0b5a1ef6d03b1c",
    "group": "icons",
    "size": [
     128,
@@ -1907,8 +2919,8 @@
    "halo": 0.0
   },
   "icons/u1f5ff-256.webp": {
-   "bytes": 7952,
-   "sha1": "6c8c6e458327b11475a1bb32ccaefc4d1e064913",
+   "bytes": 8120,
+   "sha1": "d6417272b7301dd2f7c69ae5dfb5c96d49efde44",
    "group": "icons",
    "size": [
     256,
@@ -1916,8 +2928,8 @@
    ]
   },
   "icons/u1f5ff-64.webp": {
-   "bytes": 1620,
-   "sha1": "21cb9db6c7bf514e4376c0cb4dc96e58bc9cbbed",
+   "bytes": 1696,
+   "sha1": "91e249eee053a65c0a7e4aaaec87156de39e9488",
    "group": "icons",
    "size": [
     64,
@@ -1934,18 +2946,18 @@
    ]
   },
   "icons/u1f63a-128.webp": {
-   "bytes": 5244,
-   "sha1": "46f3c657063f231bf45e23830eeaafdb7adf54e7",
+   "bytes": 5484,
+   "sha1": "665fda8fd2e44e360d1cc959059825345bc3fbd7",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0171
   },
   "icons/u1f63a-256.webp": {
-   "bytes": 10876,
-   "sha1": "e39fad622ec391ac89a9a01986d03fa0960f42ee",
+   "bytes": 11328,
+   "sha1": "ab16171a9d5a9a1a27ce3f2a1aec571f8d0e4476",
    "group": "icons",
    "size": [
     256,
@@ -1953,8 +2965,8 @@
    ]
   },
   "icons/u1f63a-64.webp": {
-   "bytes": 2412,
-   "sha1": "0ed0ecc5d1e63d22f61a8ad6cb705bd8ab78f0e8",
+   "bytes": 2560,
+   "sha1": "0761829381f4ab38a581b962ef7f505c356d08f4",
    "group": "icons",
    "size": [
     64,
@@ -1971,18 +2983,18 @@
    ]
   },
   "icons/u1f63b-128.webp": {
-   "bytes": 4818,
-   "sha1": "e3e8b2245681fc2d136d8fc9287b990c5b004fc4",
+   "bytes": 5258,
+   "sha1": "6c48fa1265d83c2562be2f8c73b1d8f0685fef34",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0003
+   "halo": -0.0105
   },
   "icons/u1f63b-256.webp": {
-   "bytes": 10318,
-   "sha1": "77b2591c9760a3c1f841de96409ea3b03e91d95f",
+   "bytes": 11162,
+   "sha1": "97ed0dfebffb45b86eb0e88142437c4e5170378e",
    "group": "icons",
    "size": [
     256,
@@ -1990,8 +3002,8 @@
    ]
   },
   "icons/u1f63b-64.webp": {
-   "bytes": 2232,
-   "sha1": "915a613d2a1b58cf85ac2223670a470fc6b227e7",
+   "bytes": 2384,
+   "sha1": "1d454f55c521740ed9e70291a0f41193f7681045",
    "group": "icons",
    "size": [
     64,
@@ -2008,8 +3020,8 @@
    ]
   },
   "icons/u1f64c-128.webp": {
-   "bytes": 5630,
-   "sha1": "327778ee3cb23684ffae596626f01ad0a411dc30",
+   "bytes": 6156,
+   "sha1": "77c24e486567ad74f2b3a15bf8bd4b4640030402",
    "group": "icons",
    "size": [
     128,
@@ -2018,8 +3030,8 @@
    "halo": 0.0
   },
   "icons/u1f64c-256.webp": {
-   "bytes": 12178,
-   "sha1": "72a91ab41803b8a4f631d5461e81a3876d44f031",
+   "bytes": 13212,
+   "sha1": "194b0d80ffb67ee47c4cbbc4ae86cc3c2d42110b",
    "group": "icons",
    "size": [
     256,
@@ -2027,8 +3039,8 @@
    ]
   },
   "icons/u1f64c-64.webp": {
-   "bytes": 2456,
-   "sha1": "1836faea359b3db5cf5483b039fcf8a71543e6e0",
+   "bytes": 2726,
+   "sha1": "26ebee4a1da3210642d926496212e9a6c776cab2",
    "group": "icons",
    "size": [
     64,
@@ -2045,18 +3057,18 @@
    ]
   },
   "icons/u1f947-128.webp": {
-   "bytes": 4984,
-   "sha1": "76cac37a7bdfacb14dfb048dd499cca30da3df0d",
+   "bytes": 5210,
+   "sha1": "d7f6da7e55d2dc5595ecaa71b77a3030ccad95ed",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0072
+   "halo": -0.1097
   },
   "icons/u1f947-256.webp": {
-   "bytes": 10594,
-   "sha1": "87d2551e06bd35bfadad5a5a09e318843dc8bac5",
+   "bytes": 10950,
+   "sha1": "e08fadabad1070f3059605ca15a7ca3af0f2db38",
    "group": "icons",
    "size": [
     256,
@@ -2064,8 +3076,8 @@
    ]
   },
   "icons/u1f947-64.webp": {
-   "bytes": 2246,
-   "sha1": "ed1c220f50f3e4863bb8da03c0751cd319e9f363",
+   "bytes": 2340,
+   "sha1": "5b79650b95cf1261fd09b71f10e6539b338fd6dd",
    "group": "icons",
    "size": [
     64,
@@ -2082,18 +3094,18 @@
    ]
   },
   "icons/u1f948-128.webp": {
-   "bytes": 4566,
-   "sha1": "5006c4debb095d5f1091a48fe1a0c4a1b34eaea2",
+   "bytes": 4812,
+   "sha1": "d037fe02f558b811c41efb6f5ea5a040c14cd498",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0109
+   "halo": -0.0996
   },
   "icons/u1f948-256.webp": {
-   "bytes": 9648,
-   "sha1": "bdaed200cf62cc4a7bd19f83d010f1a6f5a9c9ce",
+   "bytes": 10016,
+   "sha1": "3bd90db253d903081780deddf05c40dd8cd6dd75",
    "group": "icons",
    "size": [
     256,
@@ -2101,8 +3113,8 @@
    ]
   },
   "icons/u1f948-64.webp": {
-   "bytes": 2102,
-   "sha1": "e5cc2f2204487a1e915aec47189aedf043a2a654",
+   "bytes": 2206,
+   "sha1": "d02b69d36d86ac7c6e906f0da83e47fae6e1389a",
    "group": "icons",
    "size": [
     64,
@@ -2119,18 +3131,18 @@
    ]
   },
   "icons/u1f949-128.webp": {
-   "bytes": 5212,
-   "sha1": "cd95bb0ba966b08ade33b60c4bf3971667ec7a6a",
+   "bytes": 5372,
+   "sha1": "f85f39225824dbcfabe2fafa524f14a671aab4ba",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.013
+   "halo": -0.0954
   },
   "icons/u1f949-256.webp": {
-   "bytes": 11158,
-   "sha1": "0d1fd8bf1726ae24b6e4acdf28268dd0be078005",
+   "bytes": 11388,
+   "sha1": "ded0f80618566c7099df355252ba4d8b4dbfbddb",
    "group": "icons",
    "size": [
     256,
@@ -2138,8 +3150,8 @@
    ]
   },
   "icons/u1f949-64.webp": {
-   "bytes": 2304,
-   "sha1": "8097770b0a884b721afc441dc635bcd7d8b774b4",
+   "bytes": 2362,
+   "sha1": "13b4a927b0c2833acc3de9ee9069700d40f549ae",
    "group": "icons",
    "size": [
     64,
@@ -2156,18 +3168,18 @@
    ]
   },
   "icons/u1f955-128.webp": {
-   "bytes": 5836,
-   "sha1": "eb691e0a1125e4cf74cd19ea02970686b0d741f1",
+   "bytes": 6038,
+   "sha1": "86bf7c89319adf04ee15f5ea40c56b267f91de5b",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0329
   },
   "icons/u1f955-256.webp": {
-   "bytes": 13902,
-   "sha1": "ed5cc4d667b92f4b693ed5a5fc06dee0957dca09",
+   "bytes": 14472,
+   "sha1": "4961b435d50319a6baa45031db57f681d61c2fae",
    "group": "icons",
    "size": [
     256,
@@ -2175,8 +3187,8 @@
    ]
   },
   "icons/u1f955-64.webp": {
-   "bytes": 2332,
-   "sha1": "bdfcb72f4b59f73ee774ff204d17dc35a88a1a95",
+   "bytes": 2386,
+   "sha1": "4908a257866b0c338c2e0f653ecba65faa9ae485",
    "group": "icons",
    "size": [
     64,
@@ -2193,18 +3205,18 @@
    ]
   },
   "icons/u1f95b-128.webp": {
-   "bytes": 4762,
-   "sha1": "c1aa921d0d314fdaaf98e7a46b891a9be5a8c520",
+   "bytes": 4920,
+   "sha1": "dd3304a3a34e2efa12d9cf512073b53fb7c66f0f",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0047
   },
   "icons/u1f95b-256.webp": {
-   "bytes": 11906,
-   "sha1": "fb5ac3757c89a9eb4b4739a2e84512dd57de2eeb",
+   "bytes": 12304,
+   "sha1": "cc94d8f979055530af8a13e3ec7e567274f91aa6",
    "group": "icons",
    "size": [
     256,
@@ -2212,8 +3224,8 @@
    ]
   },
   "icons/u1f95b-64.webp": {
-   "bytes": 2042,
-   "sha1": "e09b2a1b63d1584f724dc052b3e4338e2369e6b1",
+   "bytes": 2140,
+   "sha1": "2d391e5623d1befd7afed5c8ecb4bc931e9516dc",
    "group": "icons",
    "size": [
     64,
@@ -2230,8 +3242,8 @@
    ]
   },
   "icons/u1f95c-128.webp": {
-   "bytes": 5648,
-   "sha1": "d2d26425f6cea36ffa8ca322de8809d2f74a3f19",
+   "bytes": 5654,
+   "sha1": "30b704f484b478f9ad73507bac029c212269aa5d",
    "group": "icons",
    "size": [
     128,
@@ -2240,8 +3252,8 @@
    "halo": 0.0
   },
   "icons/u1f95c-256.webp": {
-   "bytes": 11990,
-   "sha1": "8d090ce7750e5d0f9a883fd00b2c079987f4a10a",
+   "bytes": 12028,
+   "sha1": "891dbf191aba6dff9854f19fcd29bb5fd454ace3",
    "group": "icons",
    "size": [
     256,
@@ -2249,8 +3261,8 @@
    ]
   },
   "icons/u1f95c-64.webp": {
-   "bytes": 2450,
-   "sha1": "53c67104f38c6e98d084f29ab1750f29dbc17076",
+   "bytes": 2432,
+   "sha1": "c0d2b851cf39d593bd70ca19074d97e390230664",
    "group": "icons",
    "size": [
     64,
@@ -2267,18 +3279,18 @@
    ]
   },
   "icons/u1f96b-128.webp": {
-   "bytes": 4260,
-   "sha1": "ac0896c703428c115c5b49d697e821fff4246612",
+   "bytes": 4344,
+   "sha1": "7c5387ebfd886c14fc4436a2130fb25f2230d424",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0008
+   "halo": -0.0476
   },
   "icons/u1f96b-256.webp": {
-   "bytes": 8956,
-   "sha1": "d73115a07c9cecea75c035f1b72c0a34c7ee2c7f",
+   "bytes": 9094,
+   "sha1": "5603f42f249da1fc80a82aac2d7ac607dc1967fa",
    "group": "icons",
    "size": [
     256,
@@ -2286,8 +3298,8 @@
    ]
   },
   "icons/u1f96b-64.webp": {
-   "bytes": 1908,
-   "sha1": "94dcf10901b3ec0f6b2ff77fd69071e82f51ad06",
+   "bytes": 1942,
+   "sha1": "ff6578d772d8f8b26efdb9ee23f05d4bb3e5404e",
    "group": "icons",
    "size": [
     64,
@@ -2304,8 +3316,8 @@
    ]
   },
   "icons/u1f96e-128.webp": {
-   "bytes": 4812,
-   "sha1": "a52eafc0238fac5c81eede8b473ea9522753e803",
+   "bytes": 4956,
+   "sha1": "ca8e110a2cb549e55b1280fae676eff9f100a2d4",
    "group": "icons",
    "size": [
     128,
@@ -2314,8 +3326,8 @@
    "halo": 0.0
   },
   "icons/u1f96e-256.webp": {
-   "bytes": 10570,
-   "sha1": "4bb5de375589384c51995d4909ad968f46d73570",
+   "bytes": 10682,
+   "sha1": "3d30cf6e13506ccc60fa53a19d3fc16c9f9a44d9",
    "group": "icons",
    "size": [
     256,
@@ -2323,8 +3335,8 @@
    ]
   },
   "icons/u1f96e-64.webp": {
-   "bytes": 2220,
-   "sha1": "7dbbefcac79fb9258d46b3d74358a83e360e9756",
+   "bytes": 2300,
+   "sha1": "20716741c86e5d1d7cdf179a11d079b5b10b1e5d",
    "group": "icons",
    "size": [
     64,
@@ -2341,18 +3353,18 @@
    ]
   },
   "icons/u1f97c-128.webp": {
-   "bytes": 5496,
-   "sha1": "10a092d24147003c97295e142cde85c347694b60",
+   "bytes": 5756,
+   "sha1": "0210e083c181ac1fc699424d04827e628b42e553",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0004
+   "halo": -0.0132
   },
   "icons/u1f97c-256.webp": {
-   "bytes": 11762,
-   "sha1": "cb9f1e17bedb6a91c1ed3f4d15ac0609e887f70c",
+   "bytes": 12344,
+   "sha1": "6ea6eff1e69a4b31bb57cdc76e0cc3c1fb918d96",
    "group": "icons",
    "size": [
     256,
@@ -2360,8 +3372,8 @@
    ]
   },
   "icons/u1f97c-64.webp": {
-   "bytes": 2492,
-   "sha1": "aaee6c6c8b418e7cb01511c370f7879224b6860d",
+   "bytes": 2668,
+   "sha1": "3e00e5c649dcf737f3d3a659695712335a104546",
    "group": "icons",
    "size": [
     64,
@@ -2378,18 +3390,18 @@
    ]
   },
   "icons/u1f9be-128.webp": {
-   "bytes": 5154,
-   "sha1": "43bfb9f2f853159f7f9fd752fd6159e22224e0f8",
+   "bytes": 5340,
+   "sha1": "36ee208655b2731a72db5c83022e911b19960c47",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0035
+   "halo": -0.0513
   },
   "icons/u1f9be-256.webp": {
-   "bytes": 10642,
-   "sha1": "3bc094733176cd363f70d6c3475b8aba0d5733ce",
+   "bytes": 10924,
+   "sha1": "1389521d95c14024b1d46f5b0b5c8a9f6b697371",
    "group": "icons",
    "size": [
     256,
@@ -2397,8 +3409,8 @@
    ]
   },
   "icons/u1f9be-64.webp": {
-   "bytes": 2296,
-   "sha1": "ca2f1cac6cb66c6bff664f6d2696521747e3e945",
+   "bytes": 2410,
+   "sha1": "5dfd26fa545581c281e0d469b1d770d5fcb9dea1",
    "group": "icons",
    "size": [
     64,
@@ -2415,18 +3427,18 @@
    ]
   },
   "icons/u1f9c1-128.webp": {
-   "bytes": 4204,
-   "sha1": "0af1bde3b7f659a3db65fa0e2bc76ca619472b3d",
+   "bytes": 4490,
+   "sha1": "24d64bcb8a1447af25e0c3b567f3bf581575e3c0",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0018
+   "halo": -0.022
   },
   "icons/u1f9c1-256.webp": {
-   "bytes": 8782,
-   "sha1": "2cf2d16a4fa4d7e2564cee4e03d66d48432ca78f",
+   "bytes": 9266,
+   "sha1": "bfc909491dcc106908d60e68313d77a26251fc99",
    "group": "icons",
    "size": [
     256,
@@ -2434,8 +3446,8 @@
    ]
   },
   "icons/u1f9c1-64.webp": {
-   "bytes": 2028,
-   "sha1": "e7d6c4b0423a0c33b6e5f0543024de26a22f70e6",
+   "bytes": 2180,
+   "sha1": "af831b5d53604e4f873e913a4c25ee8a7be50778",
    "group": "icons",
    "size": [
     64,
@@ -2452,8 +3464,8 @@
    ]
   },
   "icons/u1f9c8-128.webp": {
-   "bytes": 4338,
-   "sha1": "50b48cc9224ad78316821933aa9c67c0498ee791",
+   "bytes": 4506,
+   "sha1": "990fdfd32d8fe49c5aec13ebcef6f12f35d26c24",
    "group": "icons",
    "size": [
     128,
@@ -2462,8 +3474,8 @@
    "halo": 0.0
   },
   "icons/u1f9c8-256.webp": {
-   "bytes": 9958,
-   "sha1": "2fa10c864a6cc9e9e076e2ec9a7b004551d56bdc",
+   "bytes": 10254,
+   "sha1": "2c61e7693cb03832cdc1c3c3920d00e3476c8d60",
    "group": "icons",
    "size": [
     256,
@@ -2471,8 +3483,8 @@
    ]
   },
   "icons/u1f9c8-64.webp": {
-   "bytes": 2014,
-   "sha1": "a65f71700787405abeba8dbb27efd539f503e7dc",
+   "bytes": 2060,
+   "sha1": "4d99eff6557c4cc17db467a794d82535c910395c",
    "group": "icons",
    "size": [
     64,
@@ -2489,8 +3501,8 @@
    ]
   },
   "icons/u1f9ea-128.webp": {
-   "bytes": 3896,
-   "sha1": "5390883b5ee43bac2b4c2291f2bad7b475294270",
+   "bytes": 4154,
+   "sha1": "7b6e5efe3810332c35c9e1d9eae79496877c039d",
    "group": "icons",
    "size": [
     128,
@@ -2499,8 +3511,8 @@
    "halo": 0.0
   },
   "icons/u1f9ea-256.webp": {
-   "bytes": 9606,
-   "sha1": "29dcb192c791acbbc79d8a11691efaca4f59b447",
+   "bytes": 10080,
+   "sha1": "cfd2186a5502f681f29ee1015def183a49447d98",
    "group": "icons",
    "size": [
     256,
@@ -2508,8 +3520,8 @@
    ]
   },
   "icons/u1f9ea-64.webp": {
-   "bytes": 1842,
-   "sha1": "de1617bd444db1d204b0c89cb3c9c570fe3ab060",
+   "bytes": 1974,
+   "sha1": "dbb2b274f8eee52536f8bbfdfeb167bf5599b3f7",
    "group": "icons",
    "size": [
     64,
@@ -2526,18 +3538,18 @@
    ]
   },
   "icons/u1f9ec-128.webp": {
-   "bytes": 7212,
-   "sha1": "c24aa31fbafeb68b14b98cb8f5aea8b8d36975cf",
+   "bytes": 7742,
+   "sha1": "ce1bf09661f342b2e39f144db428c3e5579d03bc",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0004
+   "halo": -0.0308
   },
   "icons/u1f9ec-256.webp": {
-   "bytes": 16088,
-   "sha1": "ba46316bf5cb8a4d1025d4f5e2ed2137807d9455",
+   "bytes": 17030,
+   "sha1": "1110920c5427bb9fd7a9015027508edae656ce1a",
    "group": "icons",
    "size": [
     256,
@@ -2545,8 +3557,8 @@
    ]
   },
   "icons/u1f9ec-64.webp": {
-   "bytes": 2792,
-   "sha1": "91811a42bc4294ac8fd5dcd7b7f635ee092ccbe3",
+   "bytes": 3026,
+   "sha1": "a3ae6a856096e87becf6ad832b572014be461211",
    "group": "icons",
    "size": [
     64,
@@ -2563,18 +3575,18 @@
    ]
   },
   "icons/u1f9fa-128.webp": {
-   "bytes": 6072,
-   "sha1": "dce2e3bca3122921c78469c75170079221de9113",
+   "bytes": 6258,
+   "sha1": "c5143fcbfc442de3e538288efca8416f91893fa5",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0007
+   "halo": -0.0875
   },
   "icons/u1f9fa-256.webp": {
-   "bytes": 13028,
-   "sha1": "446dcc36e53c94c68de173745f8858661e6c140b",
+   "bytes": 13546,
+   "sha1": "77a8ea1ebe3c7f22f4afdb86d620507ac69dc965",
    "group": "icons",
    "size": [
     256,
@@ -2582,8 +3594,8 @@
    ]
   },
   "icons/u1f9fa-64.webp": {
-   "bytes": 2574,
-   "sha1": "b6e0e63b6e68465237bd30a95bc1abf1ef2f2f6a",
+   "bytes": 2672,
+   "sha1": "1eacd3f24d3d8d8d755eb5a01e5d7f418793c313",
    "group": "icons",
    "size": [
     64,
@@ -2600,18 +3612,18 @@
    ]
   },
   "icons/u1fa99-128.webp": {
-   "bytes": 5784,
-   "sha1": "d55cc027d774e20970274dc1b8e7fe5a8db45f82",
+   "bytes": 5946,
+   "sha1": "079dec4e26e7744d71dd72b40561f5a450dd0a43",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0145
+   "halo": -0.1857
   },
   "icons/u1fa99-256.webp": {
-   "bytes": 11818,
-   "sha1": "f8c769604d4c848b8cd1f8271038c0188037c557",
+   "bytes": 12170,
+   "sha1": "fe82f7d69990232a8f74986f63644957bf4502eb",
    "group": "icons",
    "size": [
     256,
@@ -2619,8 +3631,8 @@
    ]
   },
   "icons/u1fa99-64.webp": {
-   "bytes": 2518,
-   "sha1": "d80fb9f66c502672c497fa673b7f8dba938529fe",
+   "bytes": 2576,
+   "sha1": "94d2d73b49bf9b416f324179157753e7554a683d",
    "group": "icons",
    "size": [
     64,
@@ -2637,18 +3649,18 @@
    ]
   },
   "icons/u1fada-128.webp": {
-   "bytes": 5856,
-   "sha1": "08698e7eece7f2cc0284878d008e698598854737",
+   "bytes": 6042,
+   "sha1": "a8443e5cffdb84c1a066f3ac245047b2891f81f7",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0129
   },
   "icons/u1fada-256.webp": {
-   "bytes": 13308,
-   "sha1": "aa91f6834bf59a8e755f56f3453ee2106751a6ce",
+   "bytes": 13392,
+   "sha1": "70e2a9eb035ec6f3872b14c4a9b09040b2e059ce",
    "group": "icons",
    "size": [
     256,
@@ -2656,8 +3668,8 @@
    ]
   },
   "icons/u1fada-64.webp": {
-   "bytes": 2592,
-   "sha1": "680c2de1766a85b53163ed6936eba7834b4fac80",
+   "bytes": 2680,
+   "sha1": "b75c7eb6e0b4b413882562dbfafef5d521df2795",
    "group": "icons",
    "size": [
     64,
@@ -2674,18 +3686,18 @@
    ]
   },
   "icons/u231b-128.webp": {
-   "bytes": 5320,
-   "sha1": "e9a5278365d17847a0dc1bde9480e9372e40f772",
+   "bytes": 5496,
+   "sha1": "2a0f61803b016ffc377042fb5866860f6790f9fb",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0103
+   "halo": -0.1008
   },
   "icons/u231b-256.webp": {
-   "bytes": 12796,
-   "sha1": "64696e4c582d188724cc5e462db491c8ec031073",
+   "bytes": 13184,
+   "sha1": "9e6ebd8fddadb002873ceda2f83f37fd9b709eb5",
    "group": "icons",
    "size": [
     256,
@@ -2693,8 +3705,8 @@
    ]
   },
   "icons/u231b-64.webp": {
-   "bytes": 2258,
-   "sha1": "cb0dd990fcf2d04e837fd742f4552f1d96cfee47",
+   "bytes": 2348,
+   "sha1": "664c169f54dc5e84092eb464f2340149f2ac3440",
    "group": "icons",
    "size": [
     64,
@@ -2711,18 +3723,18 @@
    ]
   },
   "icons/u23f0-128.webp": {
-   "bytes": 6136,
-   "sha1": "3546a92ac1c3dd5410273e00a41e34b85ac95192",
+   "bytes": 6358,
+   "sha1": "6a8da06e2a48c79b590836acd7b20eb8c25035ab",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0064
+   "halo": -0.1412
   },
   "icons/u23f0-256.webp": {
-   "bytes": 12610,
-   "sha1": "df81932279cb3e91fa8cb0984d1dfd5b7fef4490",
+   "bytes": 13088,
+   "sha1": "b1c42bac5849896da3d9198faa76c4825d344c53",
    "group": "icons",
    "size": [
     256,
@@ -2730,8 +3742,8 @@
    ]
   },
   "icons/u23f0-64.webp": {
-   "bytes": 2746,
-   "sha1": "6c6412ff8dd314956d182bf69940a8011af78d8c",
+   "bytes": 2860,
+   "sha1": "6658597895aeeeaece30ba7ec64aafd4f05d7c54",
    "group": "icons",
    "size": [
     64,
@@ -2748,18 +3760,18 @@
    ]
   },
   "icons/u23f1-fe0f-128.webp": {
-   "bytes": 4370,
-   "sha1": "4074d22ee2e35af908b287d30eb3e92c3c64ed6a",
+   "bytes": 4666,
+   "sha1": "77e9cdbe56af10e6ac602f968f0cf7b63f0e0ae9",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0033
+   "halo": -0.1041
   },
   "icons/u23f1-fe0f-256.webp": {
-   "bytes": 9004,
-   "sha1": "99430a62ca046cb56266d06f201602e6c7c4c8d3",
+   "bytes": 9592,
+   "sha1": "5230509041c14c30cbbba30ed360f24a214b2933",
    "group": "icons",
    "size": [
     256,
@@ -2767,8 +3779,8 @@
    ]
   },
   "icons/u23f1-fe0f-64.webp": {
-   "bytes": 2140,
-   "sha1": "fdfb26cfeb09df95eeee6f012c160ca7404439f0",
+   "bytes": 2296,
+   "sha1": "7e3ac9d6370307fcd4566b14c684c8354aa56836",
    "group": "icons",
    "size": [
     64,
@@ -2785,18 +3797,18 @@
    ]
   },
   "icons/u26a1-128.webp": {
-   "bytes": 3738,
-   "sha1": "967a339ca08dc6d676c1e76e9d0c8b997d8d490b",
+   "bytes": 4084,
+   "sha1": "c7cafb7efcccf803b41ecb21b69e9340baeb1e0a",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0
+   "halo": -0.0355
   },
   "icons/u26a1-256.webp": {
-   "bytes": 7914,
-   "sha1": "e51089a91b42a8f18873b015fb82f63d53275d5f",
+   "bytes": 8570,
+   "sha1": "f7a7dc04f8112386e3e5419322d15c19d001a523",
    "group": "icons",
    "size": [
     256,
@@ -2804,8 +3816,8 @@
    ]
   },
   "icons/u26a1-64.webp": {
-   "bytes": 1756,
-   "sha1": "7c2dfd4c64b059a0ca2c4dc78ae3ebf176b5c51e",
+   "bytes": 1950,
+   "sha1": "28396ddd6bdd780688107ad3aac53bd4a7045bed",
    "group": "icons",
    "size": [
     64,
@@ -2822,18 +3834,18 @@
    ]
   },
   "icons/u26cf-fe0f-128.webp": {
-   "bytes": 4606,
-   "sha1": "f7e9593df969c3548621c60068fd7575035ebbc8",
+   "bytes": 4650,
+   "sha1": "d68dd84a7b3ecc2054bcc95c3e69cdfeacfa3cd6",
    "group": "icons",
    "size": [
     128,
     128
    ],
-   "halo": 0.0003
+   "halo": 0.0
   },
   "icons/u26cf-fe0f-256.webp": {
-   "bytes": 11362,
-   "sha1": "fb05cd588b5f93725e2ccb1b03b89c200eccc7c2",
+   "bytes": 11440,
+   "sha1": "c402fd34be34f9e22d552ca593b3c0478394061f",
    "group": "icons",
    "size": [
     256,
@@ -2841,8 +3853,8 @@
    ]
   },
   "icons/u26cf-fe0f-64.webp": {
-   "bytes": 1930,
-   "sha1": "8205b9f13869f21bed08452bba7e56fdea2eec3f",
+   "bytes": 1988,
+   "sha1": "17907e63f6e9f738ca1d12c9a551887b5dc18b08",
    "group": "icons",
    "size": [
     64,
@@ -2859,8 +3871,8 @@
    ]
   },
   "icons/u270c-fe0f-128.webp": {
-   "bytes": 3628,
-   "sha1": "6c1c9b56741594b1f47a7b8c26a6de39ea1ac31f",
+   "bytes": 4110,
+   "sha1": "7d4540e070b63d5b2e7a92b28c4adb7ca63e30f6",
    "group": "icons",
    "size": [
     128,
@@ -2869,8 +3881,8 @@
    "halo": 0.0
   },
   "icons/u270c-fe0f-256.webp": {
-   "bytes": 7568,
-   "sha1": "70fae6f51149d96ec1df636d8442a17620fa312f",
+   "bytes": 8280,
+   "sha1": "d04ac40eb2e295f7fed387565b6cedb89bdd1ae3",
    "group": "icons",
    "size": [
     256,
@@ -2878,8 +3890,8 @@
    ]
   },
   "icons/u270c-fe0f-64.webp": {
-   "bytes": 1746,
-   "sha1": "43023609c51afae3b514980486479c9480fb0ff5",
+   "bytes": 1912,
+   "sha1": "b267319839c42b54abc1e278a1d8cd7715cace4a",
    "group": "icons",
    "size": [
     64,
@@ -2896,8 +3908,8 @@
    ]
   },
   "icons/u2728-128.webp": {
-   "bytes": 4552,
-   "sha1": "fdf4f7b49cb456f5f904f2d237a4201877f1b1b8",
+   "bytes": 5480,
+   "sha1": "086067c6ba488167d516499261f6dbd2b65f2c4e",
    "group": "icons",
    "size": [
     128,
@@ -2906,8 +3918,8 @@
    "halo": 0.0
   },
   "icons/u2728-256.webp": {
-   "bytes": 9434,
-   "sha1": "9a2e42525ee46bd46ee3eefc3756808cc9541609",
+   "bytes": 11066,
+   "sha1": "bbc91aed2d95ccf815eba9d4b3ea03fc49e29757",
    "group": "icons",
    "size": [
     256,
@@ -2915,8 +3927,8 @@
    ]
   },
   "icons/u2728-64.webp": {
-   "bytes": 2134,
-   "sha1": "38f075c14dfcafeb862d186a242cbb62ec783a54",
+   "bytes": 2590,
+   "sha1": "0aaf8d25a0fe0bfb2e788f0de593233b5e606a9e",
    "group": "icons",
    "size": [
     64,
@@ -2933,8 +3945,8 @@
    ]
   },
   "icons/u2744-fe0f-128.webp": {
-   "bytes": 4218,
-   "sha1": "437678c650a5ab1dacd229b122148993c50d6451",
+   "bytes": 4246,
+   "sha1": "db11ae7878ce8f08e9971e86ee7781bff85d0767",
    "group": "icons",
    "size": [
     128,
@@ -2943,8 +3955,8 @@
    "halo": 0.0
   },
   "icons/u2744-fe0f-256.webp": {
-   "bytes": 8830,
-   "sha1": "4e006f0dc9965b18f6e8d03d3c54df70b98c3800",
+   "bytes": 8996,
+   "sha1": "533f85c3a9e542c3c218c1636df006099cef3a69",
    "group": "icons",
    "size": [
     256,
@@ -2952,8 +3964,8 @@
    ]
   },
   "icons/u2744-fe0f-64.webp": {
-   "bytes": 2042,
-   "sha1": "b042386d346d187b2b75624aa7f50bf3bc41cbbf",
+   "bytes": 2102,
+   "sha1": "34a2cd0bbe47de4b85602aef66c995b0ed796ce6",
    "group": "icons",
    "size": [
     64,
@@ -2970,8 +3982,8 @@
    ]
   },
   "icons/u2b50-128.webp": {
-   "bytes": 4554,
-   "sha1": "71299ec65ffe8da045f4e9e537e013f83d3d749f",
+   "bytes": 4632,
+   "sha1": "fa71677d87557a776c8361bbe878a534a7f500da",
    "group": "icons",
    "size": [
     128,
@@ -2980,8 +3992,8 @@
    "halo": 0.0
   },
   "icons/u2b50-256.webp": {
-   "bytes": 9394,
-   "sha1": "3b23ccbd89b745b59eef1aa942014210dd38beb2",
+   "bytes": 9528,
+   "sha1": "fd2b569e8eebbb3a1f23e465e44b8aee1fa8c8a3",
    "group": "icons",
    "size": [
     256,
@@ -2989,18 +4001,1620 @@
    ]
   },
   "icons/u2b50-64.webp": {
-   "bytes": 2166,
-   "sha1": "b4324f408dabb3069b02bf70de63562c7666e00d",
+   "bytes": 2168,
+   "sha1": "9b8d61085189a857c770d7f90958965b662605d2",
    "group": "icons",
    "size": [
     64,
     64
    ]
+  },
+  "market/CHOC-128.webp": {
+   "bytes": 4822,
+   "sha1": "e491bec9bcf90ea1a93ff884b051730e8c20245e",
+   "group": "market",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0511
+  },
+  "market/CHOC-256.webp": {
+   "bytes": 11290,
+   "sha1": "9de6a881bc06725571820039ca8baffa4054f4a8",
+   "group": "market",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "market/CHOC-64.webp": {
+   "bytes": 2040,
+   "sha1": "5ad412eebc2b9dde48b1639ff7eccb54fa437aa9",
+   "group": "market",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "market/COOK-128.webp": {
+   "bytes": 5564,
+   "sha1": "266a4b76a53c1e52a9df18c77d59fe576b287526",
+   "group": "market",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.082
+  },
+  "market/COOK-256.webp": {
+   "bytes": 14748,
+   "sha1": "b7451ed4a6a427c7f16da9edf646f5ac84b5de1d",
+   "group": "market",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "market/COOK-64.webp": {
+   "bytes": 2340,
+   "sha1": "12c7ce9bc1bd54af09842cad66dd342cc4db07f7",
+   "group": "market",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "market/DOUGH-128.webp": {
+   "bytes": 4506,
+   "sha1": "4e2b12e26940190e3fbd6664c78bcf1fe26905bc",
+   "group": "market",
+   "size": [
+    128,
+    128
+   ],
+   "halo": 0.0
+  },
+  "market/DOUGH-256.webp": {
+   "bytes": 10250,
+   "sha1": "d625d35d69ca2cb9d58839bd3316fac20f306349",
+   "group": "market",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "market/DOUGH-64.webp": {
+   "bytes": 2060,
+   "sha1": "4d99eff6557c4cc17db467a794d82535c910395c",
+   "group": "market",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "market/GOLD-128.webp": {
+   "bytes": 4960,
+   "sha1": "5f2c60795a7713c2507275e4c0c62cb41bd98d1f",
+   "group": "market",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0496
+  },
+  "market/GOLD-256.webp": {
+   "bytes": 10962,
+   "sha1": "7e9262d5b3af4e8793c3218261e3bf2d51337cf2",
+   "group": "market",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "market/GOLD-64.webp": {
+   "bytes": 2290,
+   "sha1": "b68bc70f21890fb20a91ea747cd4d311ac84d9ad",
+   "group": "market",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "market/MILK-128.webp": {
+   "bytes": 4052,
+   "sha1": "5b10e5d974d6ad9c8fe0161b123151c7c3f90379",
+   "group": "market",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0287
+  },
+  "market/MILK-256.webp": {
+   "bytes": 9126,
+   "sha1": "67fff528832486bf7017dfcf12e8755acccae4f8",
+   "group": "market",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "market/MILK-64.webp": {
+   "bytes": 1910,
+   "sha1": "05a91891669ca7c6cf92525b09c16796850b16c4",
+   "group": "market",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/ascend1-128.webp": {
+   "bytes": 6530,
+   "sha1": "278b073188c696787262898e2f19542700f34c7d",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1053
+  },
+  "medals/ascend1-256.webp": {
+   "bytes": 14396,
+   "sha1": "3c1fd96afc8439f9fd4989012b3065ee9ee3c79d",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/ascend1-64.webp": {
+   "bytes": 2612,
+   "sha1": "15f0e427d91d47e72363996a684f80b459ce4776",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/ascend20-128.webp": {
+   "bytes": 5444,
+   "sha1": "b70c6f2bf1d2fe4a366c8df0c09109b6a7cacee4",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.081
+  },
+  "medals/ascend20-256.webp": {
+   "bytes": 11616,
+   "sha1": "923134602803fe6e7c78e827d60b788c7babeb09",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/ascend20-64.webp": {
+   "bytes": 2202,
+   "sha1": "ff98914853db2571838de1f3ae449e20786aaf78",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/ascend5-128.webp": {
+   "bytes": 5118,
+   "sha1": "d1b3216e7ceafdb5177f49c58994a53f2030bbad",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0758
+  },
+  "medals/ascend5-256.webp": {
+   "bytes": 10702,
+   "sha1": "7b36ee223e3f387dc7c4876ac17aa066882a5f36",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/ascend5-64.webp": {
+   "bytes": 2208,
+   "sha1": "ad6b2cc60093dedc9d6a457a77fd88486f267835",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/billionaire-128.webp": {
+   "bytes": 5170,
+   "sha1": "fae896d98cf0a2cc560047040e9c611f09267055",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.066
+  },
+  "medals/billionaire-256.webp": {
+   "bytes": 10814,
+   "sha1": "2891dc1ee23e2de412b22cd71b249619b3d1f66b",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/billionaire-64.webp": {
+   "bytes": 2210,
+   "sha1": "a535172ff2686e2c639ce6b0d53ec116e9e6e49c",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/bulkBuyer-128.webp": {
+   "bytes": 6294,
+   "sha1": "4a6f2a6f15353b836233aa4c9429ef2f0042ba65",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1204
+  },
+  "medals/bulkBuyer-256.webp": {
+   "bytes": 13366,
+   "sha1": "9ec13c65b0da79214e6da3dcc2692f636d26de26",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/bulkBuyer-64.webp": {
+   "bytes": 2596,
+   "sha1": "e253a7e743a85dae2f7b78a669238ee429efb8d9",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/chips10-128.webp": {
+   "bytes": 6052,
+   "sha1": "6b0de0e14a8be06783ea8e972e4998c253d10007",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1187
+  },
+  "medals/chips10-256.webp": {
+   "bytes": 13122,
+   "sha1": "30bdbf4a2923a026646c4e74355956b136f3082e",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/chips10-64.webp": {
+   "bytes": 2486,
+   "sha1": "8b1506666a5748ccb843010955b22b5f8ec91786",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/chips100-128.webp": {
+   "bytes": 6636,
+   "sha1": "837a1650d8f850f2bcf61b5c624e3582f82b28af",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1157
+  },
+  "medals/chips100-256.webp": {
+   "bytes": 14364,
+   "sha1": "113a99b316ace3290ba363c1157ba8e84603813c",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/chips100-64.webp": {
+   "bytes": 2690,
+   "sha1": "0fa916784730fa8abdbc38a32ddf393994a05a61",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/click100-128.webp": {
+   "bytes": 5096,
+   "sha1": "1d3ef0c13b38ab5eb1fc9f1be328e6afac1f4ffb",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0616
+  },
+  "medals/click100-256.webp": {
+   "bytes": 10944,
+   "sha1": "1630c75b47a9bbaf3efc27a58c74401548d12cb0",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/click100-64.webp": {
+   "bytes": 2188,
+   "sha1": "3a3270d52d4b2b4a0a740ce751cb37a609868591",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/click10k-128.webp": {
+   "bytes": 6356,
+   "sha1": "93bbd380d4b25ae72ade22027b7523faaaaed218",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1187
+  },
+  "medals/click10k-256.webp": {
+   "bytes": 13720,
+   "sha1": "212cae551ceb9a352eb7b30adaf0c8b073b953b5",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/click10k-64.webp": {
+   "bytes": 2636,
+   "sha1": "a0e0eb5e3be74ff448f674d3c29f4b0d581ae7c4",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/click1k-128.webp": {
+   "bytes": 5178,
+   "sha1": "fc78a0136f12390819c7359cf5376ba8679fbce9",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0569
+  },
+  "medals/click1k-256.webp": {
+   "bytes": 11036,
+   "sha1": "7c101cf9457faf55d763355f96baeed94499e888",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/click1k-64.webp": {
+   "bytes": 2216,
+   "sha1": "75cf5e7b157045a76ed4fea69b822f8992af3d18",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/click1m-128.webp": {
+   "bytes": 6278,
+   "sha1": "4bbdb7b0b8046cdb5ead7fb658a05c9761d47371",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1233
+  },
+  "medals/click1m-256.webp": {
+   "bytes": 13518,
+   "sha1": "dd4d040f9ed2c78b3ff37fc6705e4dfbbfeab8ad",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/click1m-64.webp": {
+   "bytes": 2558,
+   "sha1": "e0242c35cd35abda0dac217f6e6281746629c691",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/cookieCollector-128.webp": {
+   "bytes": 6568,
+   "sha1": "0151df92d7ce338b4d40c398d23f618bdcb6984a",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0969
+  },
+  "medals/cookieCollector-256.webp": {
+   "bytes": 14582,
+   "sha1": "5a7a30166ac9bd7b8d563534b4acbefcb73420b6",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/cookieCollector-64.webp": {
+   "bytes": 2632,
+   "sha1": "647fbb3df30d982eeca55229e44071239d4a82ef",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/cps100-128.webp": {
+   "bytes": 5630,
+   "sha1": "a9f4c4ca82055554b2aa54f29cfd1d842a7b2ba9",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0619
+  },
+  "medals/cps100-256.webp": {
+   "bytes": 11920,
+   "sha1": "9c81a5dacb8b378393621cefb84a69f98dd0634b",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/cps100-64.webp": {
+   "bytes": 2358,
+   "sha1": "295ddf71471943cae88a9f5c188dba185fbd2e9d",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/cps10k-128.webp": {
+   "bytes": 6334,
+   "sha1": "f7173cd51dc48762d80d31fd99512141e5039aeb",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1204
+  },
+  "medals/cps10k-256.webp": {
+   "bytes": 13748,
+   "sha1": "d4cc4c148ed29b28a64cfc87b88fde038c4072a4",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/cps10k-64.webp": {
+   "bytes": 2616,
+   "sha1": "4ffff81ba1854caf48320eb6ab0c7e8ab8c95c0d",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/cps1m-128.webp": {
+   "bytes": 5988,
+   "sha1": "4fafaeb0c5840aefe74b8624f90a099e0bf01410",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1233
+  },
+  "medals/cps1m-256.webp": {
+   "bytes": 12526,
+   "sha1": "962fb896d0f549111a17eb19e9e7ad26afa5697b",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/cps1m-64.webp": {
+   "bytes": 2510,
+   "sha1": "43568eb54c1149ade06e74f3f7c01608417333da",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/dayTrader-128.webp": {
+   "bytes": 5446,
+   "sha1": "9cfb39155ae6e8c234b9139285d79f5a987e62d5",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0571
+  },
+  "medals/dayTrader-256.webp": {
+   "bytes": 11362,
+   "sha1": "02f9783810b1b04376ae27faf1ec1bbf52f43fa8",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/dayTrader-64.webp": {
+   "bytes": 2338,
+   "sha1": "f238f56e8df5f652a12b1424d19de5823924a6b1",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/diversified-128.webp": {
+   "bytes": 6268,
+   "sha1": "f746e477a850654b4679ddeccd0d09eff0bcb750",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1198
+  },
+  "medals/diversified-256.webp": {
+   "bytes": 13234,
+   "sha1": "40b290b9eaf4c87ba87580a34dbb62b7a1d4f241",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/diversified-64.webp": {
+   "bytes": 2566,
+   "sha1": "e14a2d092375a036b0621c8a77fb3b65b4b48b9f",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/firstClick-128.webp": {
+   "bytes": 6502,
+   "sha1": "c0042660af19f8abf6d2797c8f08b68324888496",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.125
+  },
+  "medals/firstClick-256.webp": {
+   "bytes": 14222,
+   "sha1": "c5c415e4cc55b54b1ebbcc9c4297ab06b59e5e61",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/firstClick-64.webp": {
+   "bytes": 2600,
+   "sha1": "8539a75de38e214a0435c8380631d99e79cf4218",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/firstHarvest-128.webp": {
+   "bytes": 6468,
+   "sha1": "1f19fa183673ec1145f977a48bfa24ed831f94fd",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1101
+  },
+  "medals/firstHarvest-256.webp": {
+   "bytes": 14308,
+   "sha1": "510246787341cc35856857c9af4f8fd32579c53c",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/firstHarvest-64.webp": {
+   "bytes": 2614,
+   "sha1": "883fad89f5cdd7a7cea632e98d347babf1f44739",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/firstSkin-128.webp": {
+   "bytes": 5440,
+   "sha1": "c3d42124c6504768503f26f78063115831e6f645",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0483
+  },
+  "medals/firstSkin-256.webp": {
+   "bytes": 11520,
+   "sha1": "d6260ccf20264367f5258a0117248f2dfe7b5927",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/firstSkin-64.webp": {
+   "bytes": 2318,
+   "sha1": "7a4b16f550559e7b1bd29f2d0eca7e64ffcf935b",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/firstTrade-128.webp": {
+   "bytes": 6432,
+   "sha1": "54f3e9dba69d51032c640c1036b920b9c629dd4e",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1092
+  },
+  "medals/firstTrade-256.webp": {
+   "bytes": 14364,
+   "sha1": "3c43b10ab6c53019102e83b4e787a050492c8207",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/firstTrade-64.webp": {
+   "bytes": 2632,
+   "sha1": "2379d43711b9d918d293fcc40bbefef04e3fc6b0",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/fullPlot-128.webp": {
+   "bytes": 5488,
+   "sha1": "8ee304a1ee0e1869f201095f1f8c7626f254832f",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0616
+  },
+  "medals/fullPlot-256.webp": {
+   "bytes": 11606,
+   "sha1": "9f648df3a60a92a995f30a0125708532ba444b1e",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/fullPlot-64.webp": {
+   "bytes": 2306,
+   "sha1": "d735795bfcf6d98baa8928421490865fa0563642",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/golden5-128.webp": {
+   "bytes": 6606,
+   "sha1": "d289dda4db2f0abc3f11715a88dfb26b1f5140e1",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1233
+  },
+  "medals/golden5-256.webp": {
+   "bytes": 14476,
+   "sha1": "5dfe096ec26926559fc0facf2e7f54a5a408533c",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/golden5-64.webp": {
+   "bytes": 2646,
+   "sha1": "17fbcbecd6bab531f02622bbba5743a20521a5d4",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/golden50-128.webp": {
+   "bytes": 6056,
+   "sha1": "c153030b76590d074d0be6636ec2886d07053ed4",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1239
+  },
+  "medals/golden50-256.webp": {
+   "bytes": 12686,
+   "sha1": "8d8bdec59b8c76841adac2db06f3b8da0360bfa2",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/golden50-64.webp": {
+   "bytes": 2542,
+   "sha1": "f6bd4ac0a9882283c371f6f7bcc50d9dd25fa756",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/goldenHolder-128.webp": {
+   "bytes": 5580,
+   "sha1": "7d24c238b42c34f8d084b08aeb351f385d9d7022",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0711
+  },
+  "medals/goldenHolder-256.webp": {
+   "bytes": 11892,
+   "sha1": "a69af14834a982a5997d680c4cb84a6f36732fa7",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/goldenHolder-64.webp": {
+   "bytes": 2306,
+   "sha1": "822422936f81f350c324651b46f22c4721baafc2",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/greenThumb-128.webp": {
+   "bytes": 5542,
+   "sha1": "ef6814789b5517a8f28f6fa12c8c1588586e05f9",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0762
+  },
+  "medals/greenThumb-256.webp": {
+   "bytes": 11806,
+   "sha1": "f31d028d0a70ea4030d56aa7645f52c3e14307be",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/greenThumb-64.webp": {
+   "bytes": 2284,
+   "sha1": "96c3dbd6032e040187c4cb1e14dcf9a0cb859331",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/industrialist-128.webp": {
+   "bytes": 6276,
+   "sha1": "73acb0252d66ca340fc20a8d96eb98da717c7f85",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1204
+  },
+  "medals/industrialist-256.webp": {
+   "bytes": 13938,
+   "sha1": "39858bd86a3ce6bd9843bfc1655997d6717123e4",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/industrialist-64.webp": {
+   "bytes": 2620,
+   "sha1": "f7c3d2c05cbfc4ba5c4bf58fa58f9a03f0243af9",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/jar-128.webp": {
+   "bytes": 6254,
+   "sha1": "4f83f55cd21d6b3085f1e440170990b3df5c408c",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1013
+  },
+  "medals/jar-256.webp": {
+   "bytes": 13434,
+   "sha1": "b39ccf55948a316fd4470559f339835854796eef",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/jar-64.webp": {
+   "bytes": 2576,
+   "sha1": "1e58e88f149ebcbc37c092f3963342ec16633cbc",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/madScientist-128.webp": {
+   "bytes": 5322,
+   "sha1": "a59ca73bbc7d7fc9afd98a82accd2aaeeb6a74f9",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0857
+  },
+  "medals/madScientist-256.webp": {
+   "bytes": 11422,
+   "sha1": "bb71f8a5e5f8b7f2796339858917697979784ffe",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/madScientist-64.webp": {
+   "bytes": 2186,
+   "sha1": "2d9818f4e164ca58cf880b5899a3c85420c9f8ec",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/marketGardener-128.webp": {
+   "bytes": 6564,
+   "sha1": "5d6cb9cda732c3e19cc23d1acc3f69f2c4597dbc",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1239
+  },
+  "medals/marketGardener-256.webp": {
+   "bytes": 14158,
+   "sha1": "2ae35f3109c847228be608118df1600c84929a0e",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/marketGardener-64.webp": {
+   "bytes": 2638,
+   "sha1": "0625bcc3e95e24b40f99fcf0ef953d1a7514a50f",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/masterOfMagic-128.webp": {
+   "bytes": 6126,
+   "sha1": "9d5972db603f605003419b4f539600dc0dd96d6d",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1142
+  },
+  "medals/masterOfMagic-256.webp": {
+   "bytes": 13012,
+   "sha1": "656a9f77454fad91bc8dc01f2b6fadf997ef4d52",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/masterOfMagic-64.webp": {
+   "bytes": 2546,
+   "sha1": "c2378b727a287a230833400a742f9ca637804c3e",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/millionaire-128.webp": {
+   "bytes": 5264,
+   "sha1": "8e90558909f1f54e992b10486218acd455c82680",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0798
+  },
+  "medals/millionaire-256.webp": {
+   "bytes": 11164,
+   "sha1": "f2f8b40e179f8b469ca535329ecdf4dd10d04394",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/millionaire-64.webp": {
+   "bytes": 2200,
+   "sha1": "97bd5941274d43e77eab3b486548c66186edfe08",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/pantry-128.webp": {
+   "bytes": 6664,
+   "sha1": "86fb617d8990f59a814e1ce4524e38a5c02531bc",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1067
+  },
+  "medals/pantry-256.webp": {
+   "bytes": 14476,
+   "sha1": "71f7381f98de201b3afa86965893d4d63c49b0c9",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/pantry-64.webp": {
+   "bytes": 2648,
+   "sha1": "495352d7c1ce03c6fb70adc248fbc267d05aa790",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/powerUnleashed-128.webp": {
+   "bytes": 6510,
+   "sha1": "9590b4c19f9d653f4a9cbabf5dc35a5d250619ad",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1048
+  },
+  "medals/powerUnleashed-256.webp": {
+   "bytes": 14308,
+   "sha1": "ee5f73e735b1050e0e8208d2a0b6ccb2da052152",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/powerUnleashed-64.webp": {
+   "bytes": 2606,
+   "sha1": "07a0817990ea003249753f1de709fafdac0bda88",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/quadrillionaire-128.webp": {
+   "bytes": 5264,
+   "sha1": "fcd4ab859d5f411e468cf53324e53a8aa0b1ff77",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0664
+  },
+  "medals/quadrillionaire-256.webp": {
+   "bytes": 11224,
+   "sha1": "31d9453a50f20a8ebbe000e51f89f8be25c2123a",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/quadrillionaire-64.webp": {
+   "bytes": 2200,
+   "sha1": "9e642109c11ac1035ca5633422aacf545e1ac83c",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/researcher-128.webp": {
+   "bytes": 5466,
+   "sha1": "4db78af159d91a2153f6d7dadd99574593fc7f32",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.081
+  },
+  "medals/researcher-256.webp": {
+   "bytes": 11550,
+   "sha1": "720bc23974cf3f1f594274e6ad1ba0c1ed90c5d7",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/researcher-64.webp": {
+   "bytes": 2262,
+   "sha1": "c7f23ba7d11c8ded8fb802c579d5f67560415731",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/skinCollector-128.webp": {
+   "bytes": 5240,
+   "sha1": "db7fa52e8e4bdacd3528dad3e32ca91ab6f20579",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.0892
+  },
+  "medals/skinCollector-256.webp": {
+   "bytes": 11186,
+   "sha1": "a87d2af437c20bc36e5ae1caab291bbacc477f8d",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/skinCollector-64.webp": {
+   "bytes": 2204,
+   "sha1": "129aefba1cb074943df23303c2625959ba67cc68",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/skinMaster-128.webp": {
+   "bytes": 6334,
+   "sha1": "f7173cd51dc48762d80d31fd99512141e5039aeb",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1204
+  },
+  "medals/skinMaster-256.webp": {
+   "bytes": 13748,
+   "sha1": "d4cc4c148ed29b28a64cfc87b88fde038c4072a4",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/skinMaster-64.webp": {
+   "bytes": 2616,
+   "sha1": "4ffff81ba1854caf48320eb6ab0c7e8ab8c95c0d",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "medals/themeExplorer-128.webp": {
+   "bytes": 6634,
+   "sha1": "4a3370226c71d12c9a65f8c0c5643f29f476e02d",
+   "group": "medals",
+   "size": [
+    128,
+    128
+   ],
+   "halo": -0.1004
+  },
+  "medals/themeExplorer-256.webp": {
+   "bytes": 14544,
+   "sha1": "ba247a453d3b870b2466e170ed88222123541170",
+   "group": "medals",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "medals/themeExplorer-64.webp": {
+   "bytes": 2680,
+   "sha1": "2dfb08e2069b2841691ee0036bd6f7614d5c557d",
+   "group": "medals",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "promo/icon-180.png": {
+   "bytes": 5668,
+   "sha1": "9d6cc83d598ac5c68ba15480690272e2f6c246a7",
+   "group": "promo",
+   "size": [
+    180,
+    180
+   ]
+  },
+  "promo/icon-192.png": {
+   "bytes": 6255,
+   "sha1": "7935882ab5b66ea27285600fa8fa6e6bff0f1614",
+   "group": "promo",
+   "size": [
+    192,
+    192
+   ]
+  },
+  "promo/icon-32.png": {
+   "bytes": 1468,
+   "sha1": "bcaa96e4006763b5d377f8e9f7c04a0c7cd1f467",
+   "group": "promo",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "promo/icon-512.png": {
+   "bytes": 23718,
+   "sha1": "c3a06c3edad6a5f86e1597db174bcc1fbc28c89e",
+   "group": "promo",
+   "size": [
+    512,
+    512
+   ]
+  },
+  "promo/icon-64.png": {
+   "bytes": 2118,
+   "sha1": "82c1779f7ddf8e1cd568e0e1948f57436dfaa469",
+   "group": "promo",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "promo/share.jpg": {
+   "bytes": 61518,
+   "sha1": "aeaf44de6b2d0cafd1e6694c716628d3b3ff38f6",
+   "group": "promo",
+   "size": [
+    1200,
+    630
+   ]
+  },
+  "tiles/bank-1.webp": {
+   "bytes": 10104,
+   "sha1": "1871842b225066a0f57ac775a1428f02eb282261",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/bank-2.webp": {
+   "bytes": 10620,
+   "sha1": "5ba96b0621d602356af21450bf27fc9eb3b4ca21",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/bank-3.webp": {
+   "bytes": 11600,
+   "sha1": "cb0efa5edae9e05e5f33c21e1a66093823d4ae57",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/cursor-1.webp": {
+   "bytes": 11172,
+   "sha1": "8f29c85b38657aefb1a97859599cd8240e8a62e5",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/cursor-2.webp": {
+   "bytes": 13982,
+   "sha1": "15820326b55c6ac35263073ef3dcb8722616c747",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/cursor-3.webp": {
+   "bytes": 16406,
+   "sha1": "24ee17803df7fecd3c17bf5a5f1e5be4b592d4fe",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/factory-1.webp": {
+   "bytes": 12650,
+   "sha1": "92bab10774ec83b4779e148153b3e179ec106622",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/factory-2.webp": {
+   "bytes": 14780,
+   "sha1": "8e2eae9d4b8a368caf9fdb783fe9abd484422d20",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/factory-3.webp": {
+   "bytes": 15990,
+   "sha1": "36580069643aa1f38ee5bb622435dc6b158b9fa4",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/farm-1.webp": {
+   "bytes": 15546,
+   "sha1": "b552011374f8ee6c2384f0e47d71dc8a530b3132",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/farm-2.webp": {
+   "bytes": 19222,
+   "sha1": "335b196421b5c325f5118c4f2225d872c1d40bef",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/farm-3.webp": {
+   "bytes": 19054,
+   "sha1": "82c56d594efffbb556297c5a2ab12f7c4093f9cc",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/grandma-1.webp": {
+   "bytes": 12768,
+   "sha1": "a96a1a676101011e053a975e047d5376bae9b4ee",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/grandma-2.webp": {
+   "bytes": 12524,
+   "sha1": "b380170c0af09a7191c5bef254e25891bcc22cf2",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/grandma-3.webp": {
+   "bytes": 13512,
+   "sha1": "9078b835eb3e67f489c7d1a045d6ab6c956b1a69",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/mine-1.webp": {
+   "bytes": 12152,
+   "sha1": "fb55dcda48ebe3c54e59bca49d97c45229c004cc",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/mine-2.webp": {
+   "bytes": 11894,
+   "sha1": "7695aab68fb4fb1414a733c9b8dee80c2973e289",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/mine-3.webp": {
+   "bytes": 13448,
+   "sha1": "776c355dfe8c3d82220280d661d2ed6d0e2ce13f",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/portal-1.webp": {
+   "bytes": 13182,
+   "sha1": "ad15c4c46de51098d6965b048e5a5dda85ee6d2e",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/portal-2.webp": {
+   "bytes": 14900,
+   "sha1": "2d541cc08776eece6caee1caa26f8a167ec692bc",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/portal-3.webp": {
+   "bytes": 19654,
+   "sha1": "a33bf84bd1ad7ef06d8f6d717f7b9952ca4a9540",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/temple-1.webp": {
+   "bytes": 10862,
+   "sha1": "9f78fb58e693273517ac2c0593145d5aee18f305",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/temple-2.webp": {
+   "bytes": 11742,
+   "sha1": "602ac387308b77bfba9a3c4a914e9bda7f4b23b3",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "tiles/temple-3.webp": {
+   "bytes": 12166,
+   "sha1": "fa5d57d415c061329c5c8eb0968fc6c3b9f75542",
+   "group": "tiles",
+   "size": [
+    512,
+    256
+   ]
+  },
+  "turntable/chocolate.webp": {
+   "bytes": 77052,
+   "sha1": "484ba63fd4d5d720ab422d850875c30a575157d9",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/classic.webp": {
+   "bytes": 74690,
+   "sha1": "13373909e254ffa56f08849ca93ab802f8d16b3c",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/cosmic.webp": {
+   "bytes": 72304,
+   "sha1": "f58df43e518d447fa78a880167b51e2e0b1d0f68",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/diamond.webp": {
+   "bytes": 74764,
+   "sha1": "29ec768c83f4c5b1ac33ca9ce5983af21fc1f284",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/donut.webp": {
+   "bytes": 81384,
+   "sha1": "158606b7970b1a76aa25554713a6c4f498e8a693",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/flaming.webp": {
+   "bytes": 97992,
+   "sha1": "d52fe41ba88e56fe05a7d93980a4718ea3f137d0",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/frosted.webp": {
+   "bytes": 74790,
+   "sha1": "338a9596f5e91dbeac7b78d4ea143bcf705b5ff6",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/peanutButter.webp": {
+   "bytes": 75852,
+   "sha1": "ef827cb3637e0e22fc8a72fd57471cf454d7c412",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/rainbow.webp": {
+   "bytes": 75760,
+   "sha1": "c783b23d4927dc710f55e7fa0b25560f6e5a2d7f",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
+  },
+  "turntable/star.webp": {
+   "bytes": 77008,
+   "sha1": "a7dfb1f22bb31c60d7213c649ab1ab624befaf70",
+   "group": "turntable",
+   "size": [
+    3072,
+    192
+   ]
   }
  },
  "groups": {
-  "icons": 1478612,
-  "fallback-png": 338099
+  "backdrops": 398954,
+  "crumbs": 225952,
+  "garden": 367176,
+  "hero": 613880,
+  "fallback-png": 648432,
+  "icons": 1544748,
+  "market": 90920,
+  "medals": 828284,
+  "promo": 100745,
+  "tiles": 329930,
+  "turntable": 781596,
+  "golden": 73866
  },
  "squint": {
   "\ud83c\udf6a": [

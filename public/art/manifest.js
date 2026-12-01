@@ -2,7 +2,7 @@
 // Lists the rendered art that exists; anything not listed falls back to the
 // hand-drawn SVG and then the emoji.
 export const ART_MANIFEST = {
- "version": "fcb04a433a",
+ "version": "d815c6d15e",
  "iconSizes": [
   64,
   128,
@@ -91,23 +91,133 @@ export const ART_MANIFEST = {
   "🍇": "u1f347",
   "🧈": "u1f9c8"
  },
- "skins": [],
- "crumbs": [],
+ "skins": [
+  "classic",
+  "chocolate",
+  "peanutButter",
+  "donut",
+  "rainbow",
+  "star",
+  "flaming",
+  "frosted",
+  "diamond",
+  "cosmic"
+ ],
+ "crumbs": [
+  "classic",
+  "chocolate",
+  "peanutButter",
+  "donut",
+  "rainbow",
+  "star",
+  "flaming",
+  "frosted",
+  "diamond",
+  "cosmic"
+ ],
  "crumbFrames": 10,
- "turntable": [],
+ "turntable": [
+  "classic",
+  "chocolate",
+  "peanutButter",
+  "donut",
+  "rainbow",
+  "star",
+  "flaming",
+  "frosted",
+  "diamond",
+  "cosmic"
+ ],
  "turntableFrames": 16,
- "golden": false,
- "goldenEffects": [],
+ "golden": true,
+ "goldenEffects": [
+  "frenzy",
+  "blessing",
+  "clickStorm",
+  "lucky",
+  "jackpot"
+ ],
  "glintFrames": 8,
- "tiles": [],
+ "tiles": [
+  "bank",
+  "cursor",
+  "factory",
+  "farm",
+  "grandma",
+  "mine",
+  "portal",
+  "temple"
+ ],
  "bakeryTiers": [
   1,
   25,
   100
  ],
- "medals": {},
- "garden": [],
+ "medals": {
+  "firstClick": "bronze",
+  "click100": "silver",
+  "click1k": "silver",
+  "click10k": "gold",
+  "click1m": "gold",
+  "jar": "bronze",
+  "pantry": "bronze",
+  "millionaire": "silver",
+  "billionaire": "silver",
+  "quadrillionaire": "silver",
+  "cps100": "silver",
+  "cps10k": "gold",
+  "cps1m": "gold",
+  "ascend1": "bronze",
+  "ascend5": "silver",
+  "ascend20": "silver",
+  "chips10": "gold",
+  "chips100": "gold",
+  "cookieCollector": "bronze",
+  "researcher": "silver",
+  "madScientist": "silver",
+  "bulkBuyer": "gold",
+  "industrialist": "gold",
+  "powerUnleashed": "bronze",
+  "masterOfMagic": "gold",
+  "firstHarvest": "bronze",
+  "greenThumb": "silver",
+  "fullPlot": "silver",
+  "marketGardener": "gold",
+  "firstTrade": "bronze",
+  "dayTrader": "silver",
+  "goldenHolder": "silver",
+  "diversified": "gold",
+  "golden5": "bronze",
+  "golden50": "gold",
+  "themeExplorer": "bronze",
+  "firstSkin": "silver",
+  "skinCollector": "silver",
+  "skinMaster": "gold"
+ },
+ "garden": [
+  "carrot",
+  "corn",
+  "grape",
+  "pumpkin",
+  "starFruit"
+ ],
  "gardenStages": 4,
- "market": [],
- "backdrops": []
+ "market": [
+  "COOK",
+  "MILK",
+  "CHOC",
+  "GOLD",
+  "DOUGH"
+ ],
+ "backdrops": [
+  "candy",
+  "classic",
+  "daylight",
+  "ember",
+  "forest",
+  "lagoon",
+  "midnight",
+  "sakura",
+  "void"
+ ]
 };

@@ -126,7 +126,9 @@ function verifyRenders() {
 
   // 2. clean edges
   const halos = Object.entries(report.files).filter(([, e]) => e.halo !== undefined);
-  for (const [rel, e] of halos) if (e.halo > 0.02) bad.push(`halo on ${rel}: ${(e.halo * 100).toFixed(1)}% of edge pixels too bright`);
+  // e.halo is the edge whitening the pipeline added over a correct shrink of
+  // the master render (finalize.py). A real halo adds 10-25 points.
+  for (const [rel, e] of halos) if (e.halo > 0.05) bad.push(`halo on ${rel}: edges washed toward white by ${(e.halo * 100).toFixed(1)} points`);
 
   // 3. budget. The browser fetches one size of each picture, and only the
   //    equipped skin's cookie and the current theme's backdrop. The 2 MB limit

@@ -153,6 +153,8 @@ def job_golden(args):
     import cookies
     classic = SKINS['classic']['colors']
     for name, tint in GOLDEN_TINTS.items():
+        if args.only and name not in args.only:
+            continue
         t0 = time.time()
         reset(samples=args.samples or 64, size=(512, 512))
         cookies.build_cookie('classic', classic, key='golden', golden=tint)
@@ -162,20 +164,24 @@ def job_golden(args):
         render(p)
         done(p, t0)
     for f in range(GLINT_FRAMES):
+        if args.only and 'glint' not in args.only:
+            break
         t0 = time.time()
         reset(samples=args.samples or 48, size=(256, 256))
         cookies.build_cookie('classic', classic, key='golden', golden=GOLDEN_TINTS['golden'])
         normalize()
         frame = core.fit_frame(margin=1.12, elev=HERO_ELEV)
-        rig(elev=HERO_ELEV, frame=frame)
+        # No shadow: these frames play over the resting golden image, which has
+        # its own, and the low glint light would throw a long dark one.
+        rig(elev=HERO_ELEV, frame=frame, shadow=0)
         # a narrow bright light sweeping across: its reflection is the glint
         ld = bpy.data.lights.new('glint', 'AREA')
-        ld.energy = 2600
-        ld.size = 0.25
+        ld.energy = 9000
+        ld.size = 0.12
         lo = bpy.data.objects.new('glint', ld)
         bpy.context.scene.collection.objects.link(lo)
         x = -3 + 6 * f / (GLINT_FRAMES - 1)
-        lo.location = (x, -2.5, 3.2)
+        lo.location = (x, -1.6, 2.2)
         from mathutils import Vector
         lo.rotation_euler = (Vector((0, 0, 0.3)) - lo.location).to_track_quat('-Z', 'Y').to_euler()
         p = out('golden', 'glint', f'{f:02d}.png')

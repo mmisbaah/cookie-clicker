@@ -43,6 +43,47 @@ def _gradient_sky(top, bottom, strength=1.0):
     return card
 
 
+def _nebula(a, b):
+    """A wall of glowing cloud: two layers of noise, coloured by the theme accents."""
+    m = bpy.data.materials.new('nebula')
+    m.use_nodes = True
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        nt.nodes.remove(n)
+    outn = nt.nodes.new('ShaderNodeOutputMaterial')
+    em = nt.nodes.new('ShaderNodeEmission')
+    tc = nt.nodes.new('ShaderNodeTexCoord')
+    n1 = nt.nodes.new('ShaderNodeTexNoise')
+    n1.inputs['Scale'].default_value = 0.07
+    n1.inputs['Detail'].default_value = 8
+    n1.inputs['Roughness'].default_value = 0.62
+    n2 = nt.nodes.new('ShaderNodeTexNoise')
+    n2.inputs['Scale'].default_value = 0.035
+    n2.inputs['Detail'].default_value = 3
+    for n in (n1, n2):
+        nt.links.new(tc.outputs['Object'], n.inputs['Vector'])
+    density = nt.nodes.new('ShaderNodeValToRGB')
+    density.color_ramp.elements[0].position = 0.45
+    density.color_ramp.elements[0].color = (0, 0, 0, 1)
+    density.color_ramp.elements[1].position = 0.78
+    density.color_ramp.elements[1].color = (1, 1, 1, 1)
+    nt.links.new(n1.outputs['Fac'], density.inputs['Fac'])
+    hue = nt.nodes.new('ShaderNodeValToRGB')
+    hue.color_ramp.elements[0].color = hexrgb(a)
+    hue.color_ramp.elements[1].color = hexrgb(b)
+    nt.links.new(n2.outputs['Fac'], hue.inputs['Fac'])
+    mix = nt.nodes.new('ShaderNodeMixRGB')
+    mix.blend_type = 'MULTIPLY'
+    mix.inputs['Fac'].default_value = 1.0
+    nt.links.new(hue.outputs['Color'], mix.inputs['Color1'])
+    nt.links.new(density.outputs['Color'], mix.inputs['Color2'])
+    nt.links.new(mix.outputs['Color'], em.inputs['Color'])
+    em.inputs['Strength'].default_value = 1.4
+    nt.links.new(em.outputs['Emission'], outn.inputs['Surface'])
+    card = box((120, 0.2, 120), None, loc=(0, 30, 10), bev=0)
+    card.data.materials.append(m)
+
+
 def _camera(shape, loc=(0, -9, 2.4), target=(0, 0, 1.4), fstop=2.2, focus=7.5, lens=40):
     s = bpy.context.scene
     cd = bpy.data.cameras.new('cam')
@@ -193,17 +234,26 @@ def backdrop(theme, shape):
         _point((0, 3, 1), '#ff5a1a', 900, 2)
         _world('#1a0806', 0.15)
     elif th == 'daylight':
-        _gradient_sky('#dfe8f2', '#f5f5ef', 1.2)
-        box((40, 0.4, 12), mat('ceramic', '#f2efe6'), loc=(0, 6, 6), bev=0)
-        box((5, 0.1, 3.2), mat('emit', '#ffffff', strength=4), loc=(3, 5.75, 3.6), bev=0)
-        _ground('#e8e6dd', 'ceramic')
+        _gradient_sky('#c9d8e8', '#e8e6dd', 0.6)
+        # a kitchen wall: soft tiles, a window, open shelves with jars
+        box((40, 0.4, 12), mat('ceramic', '#e6e1d4'), loc=(0, 6, 6), bev=0)
+        for k in range(14):
+            box((40, 0.02, 0.012), mat('ceramic', '#cfc8b8'), loc=(0, 5.78, 0.9 + k * 0.35), bev=0)
+        box((4.2, 0.1, 2.6), mat('emit', '#eaf2ff', strength=1.3), loc=(3.2, 5.75, 3.6), bev=0)
+        box((4.5, 0.2, 0.15), mat('wood', '#b07c42'), loc=(3.2, 5.7, 2.25), bev=0.02)
+        for row in range(2):
+            box((3.6, 0.5, 0.08), mat('wood', '#b07c42'), loc=(-3.6, 5.55, 2.4 + row * 1.1), bev=0.02)
+            for k in range(4):
+                x = -5 + k * 0.9
+                lathe([(0, 0), (0.25, 0), (0.28, 0.08), (0.28, 0.6), (0.18, 0.68), (0, 0.7)], mat('ceramic', ['#5a9edc', '#e8a44a', '#f2efe6', '#7fb07f'][(k + row) % 4]), segs=32, loc=(x, 5.5, 2.45 + row * 1.1))
+        _ground('#d9d4c6', 'wood')
         box((14, 2.4, 1.0), mat('ceramic', '#fbfbf8'), loc=(0, -0.2, 0.5), bev=0.04)
         for (x, c) in [(-4.5, '#5a9edc'), (4.8, '#e8a44a')]:
             lathe([(0, 0), (0.35, 0), (0.42, 0.6), (0, 0.6)], mat('ceramic', c), segs=32, loc=(x, 0.2, 1.0))
             for k in range(5):
                 sphere(0.25, mat('leaf', '#4caf50'), loc=(x + 0.2 * math.cos(k * 1.3), 0.2 + 0.2 * math.sin(k * 1.3), 1.8 + 0.15 * k), segs=16)
-        _sun('#fffaf0', 4.5, (55, 0, 30))
-        _world('#e8eef5', 0.8)
+        _sun('#fff3e0', 2.2, (55, 0, 30))
+        _world('#dfe6ee', 0.35)
     elif th == 'candy':
         _gradient_sky('#4a1263', '#2b0a3d', 1.0)
         _ground('#6a2a83', 'glaze')
@@ -220,17 +270,18 @@ def backdrop(theme, shape):
         _point((0, 2, 3), '#ff9ad5', 500, 1.5)
         _world('#2b0a3d', 0.3)
     elif th == 'void':
-        _gradient_sky('#0b0b12', '#000000', 1.0)
         _world('#000000', 0.0)
-        for i in range(6):
-            sphere(rng.uniform(2, 4), mat('emit', [sw[2], sw[3]][i % 2], strength=0.25), loc=(rng.uniform(-10, 10), rng.uniform(12, 20), rng.uniform(0, 8)), segs=32)
-        for i in range(150):
-            sphere(0.02, mat('emit', '#ffffff', strength=10), loc=(rng.uniform(-14, 14), 18, rng.uniform(-3, 14)), segs=6)
+        # nebula: soft procedural clouds in the theme's two accents, on the back card
+        _nebula(sw[2], sw[3])
+        for i in range(220):
+            sphere(0.03, mat('emit', '#ffffff', strength=8), loc=(rng.uniform(-20, 20), 24, rng.uniform(-4, 16)), segs=6)
         for i in range(7):
             mini_cookie((rng.uniform(-5, 5), rng.uniform(0, 8), rng.uniform(0.5, 4)), rng.uniform(0.25, 0.5), rot=(rng.uniform(0, 360), rng.uniform(0, 360), 0), key=f'v{i}')
         _point((0, -2, 3), sw[2], 400, 2)
-    # a soft pool of floor light where the cookie sits, so the middle stays calm
-    _camera(shape, loc=(0, -9, 2.2), target=(0, 2, 2.0), fstop=1.6, focus=12)
+        # a soft warm light from the viewer's side, so the floating cookies read as cookies
+        _point((1.5, -6, 4), '#ffe6c8', 2600, 3)
+    # Focus on the middle distance; the void's nebula sits far behind it and blurs.
+    _camera(shape, loc=(0, -9, 2.2), target=(0, 2, 2.0), fstop=1.6, focus=8 if th == 'void' else 12)
 
 
 def promo(items):

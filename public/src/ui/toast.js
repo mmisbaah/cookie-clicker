@@ -194,7 +194,8 @@ function crumbBurst(x, y) {
   node.style.transform = `translate(-50%, -50%) rotate(${turn}deg) scaleX(${flip})`;
   const anim = node.animate(
     [{ backgroundPosition: '0% 0' }, { backgroundPosition: '100% 0' }],
-    { duration: 460, easing: `steps(${frames - 1}, jump-none)`, fill: 'forwards' },
+    // jump-none lands on exactly `frames` positions, one per frame of the sheet
+    { duration: 460, easing: `steps(${frames}, jump-none)`, fill: 'forwards' },
   );
   anim.onfinish = () => node.remove();
   anim.oncancel = () => node.remove();

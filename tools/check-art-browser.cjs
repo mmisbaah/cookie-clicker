@@ -157,6 +157,10 @@ async function run(label, contextOpts) {
   check(`${label}: reduced motion: no crumb burst`, burstReduced === 0, `${burstReduced}`);
   await S(() => window.cookie.game.setReduceMotion(false));
 
+  // Console errors are checked before step 11, which blocks images on purpose
+  // (the browser logs each blocked request as an error).
+  check(`${label}: no console errors`, errors.length === 0, errors.slice(0, 3).join(' | '));
+
   // 11. fallback: a skin whose render fails keeps the drawn cookie
   await page.route('**/art/hero/**', (r) => r.abort());
   await S(() => {
@@ -171,8 +175,6 @@ async function run(label, contextOpts) {
   }));
   check(`${label}: a failed hero render falls back to the SVG cookie`, !fb.rendered && fb.svg, JSON.stringify(fb));
   await page.unroute('**/art/hero/**');
-
-  check(`${label}: no console errors`, errors.length === 0, errors.slice(0, 3).join(' | '));
   const totalKB = [...artBytes.values()].reduce((a, b) => a + b, 0) / 1024;
   console.log(`  ${label}: art downloaded over the whole session ${totalKB.toFixed(0)} KB in ${artBytes.size} files`);
   await browser.close();

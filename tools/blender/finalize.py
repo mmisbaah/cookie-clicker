@@ -44,26 +44,60 @@ def shrink(im, size):
     return pm.convert('RGBA')
 
 
-def halo(im):
-    """Share of semi-transparent edge pixels clearly brighter than the opaque pixels beside them."""
+def whitening(im):
+    """Share of edge pixels washed toward white compared with the solid object beside them."""
     px = im.load()
     w, h = im.size
-    edge = bright = 0
+    edge = washed = 0
     for y in range(1, h - 1):
         for x in range(1, w - 1):
             r, g, b, a = px[x, y]
             if not (12 < a < 150):
                 continue
-            edge += 1
-            lum = (0.2126 * r + 0.7152 * g + 0.0722 * b)
-            ns = [px[x + dx, y + dy] for dx in (-1, 0, 1) for dy in (-1, 0, 1) if (dx or dy)]
-            solid = [n for n in ns if n[3] > 200]
+            solid = [px[x + dx, y + dy] for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+                     if (dx or dy) and px[x + dx, y + dy][3] > 200]
             if not solid:
                 continue
-            nl = sum(0.2126 * n[0] + 0.7152 * n[1] + 0.0722 * n[2] for n in solid) / len(solid)
-            if lum > nl + 90:
-                bright += 1
-    return round(bright / edge, 4) if edge else 0.0
+            edge += 1
+            m = [sum(n[i] for n in solid) / len(solid) for i in range(3)]
+            room = sum(255 - c for c in m)
+            moved = sum(max(0, e - c) for e, c in zip((r, g, b), m))
+            if room > 30 and moved / room > 0.45 and (max(r, g, b) - min(r, g, b)) < (max(m) - min(m)) * 0.6:
+                washed += 1
+    return washed / edge if edge else 0.0
+
+
+def reference_shrink(master, size):
+    """A correct downscale, written independently of shrink(): premultiply by hand, resize, divide."""
+    r, g, b, a = master.split()
+    from PIL import ImageChops
+    pm = [ImageChops.multiply(c, a) for c in (r, g, b)]
+    small = [c.resize(size, Image.LANCZOS) for c in pm + [a]]
+    sa = small[3]
+    lut_a = sa.load()
+    out = Image.new('RGBA', size)
+    po = out.load()
+    chans = [c.load() for c in small[:3]]
+    for y in range(size[1]):
+        for x in range(size[0]):
+            al = lut_a[x, y]
+            if al == 0:
+                po[x, y] = (0, 0, 0, 0)
+            else:
+                po[x, y] = tuple(min(255, int(ch[x, y] * 255 / al)) for ch in chans) + (al,)
+    return out
+
+
+def halo(shipped, master):
+    """What the pipeline added: edge whitening of the shipped file over a correct shrink of its master.
+
+    Measured as a difference because the rig's rim light legitimately brightens
+    the silhouette of polished metal: that is in the master and cancels out. A
+    real halo -- a resize or encode that drags in the transparent background --
+    adds 10 to 25 points here; a correct pipeline adds none.
+    """
+    ref = reference_shrink(master, shipped.size)
+    return round(whitening(shipped) - whitening(ref), 4)
 
 
 def squint(im):
@@ -72,11 +106,14 @@ def squint(im):
     return [list(p) for p in (s.get_flattened_data() if hasattr(s, 'get_flattened_data') else s.getdata())]
 
 
-def save(im, rel, fmt='webp', quality=Q_ICON, group='misc', measure=False):
+def save(im, rel, fmt='webp', quality=Q_ICON, group='misc', measure=None):
     path = os.path.join(ART, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     if fmt == 'webp':
-        im.save(path, 'WEBP', quality=quality, method=6, alpha_quality=90)
+        # exact: keep the true colour of nearly transparent edge pixels. Lossy
+        # WebP otherwise rewrites them, which drew a pale rim round dark glossy
+        # objects (caught by the halo check on the grapes).
+        im.save(path, 'WEBP', quality=quality, method=6, alpha_quality=90, exact=(im.mode == 'RGBA'))
     elif fmt == 'png':
         if im.mode == 'RGBA':
             q = im.quantize(colors=256, method=Image.FASTOCTREE, dither=Image.Dither.FLOYDSTEINBERG)
@@ -87,9 +124,9 @@ def save(im, rel, fmt='webp', quality=Q_ICON, group='misc', measure=False):
         im.convert('RGB').save(path, 'JPEG', quality=86, optimize=True, progressive=True)
     data = open(path, 'rb').read()
     entry = {'bytes': len(data), 'sha1': hashlib.sha1(data).hexdigest(), 'group': group, 'size': list(im.size)}
-    if measure:
+    if measure is not None and measure is not False:
         back = Image.open(path).convert('RGBA')
-        entry['halo'] = halo(back)
+        entry['halo'] = halo(back, measure)
     report['files'][rel] = entry
     report['groups'].setdefault(group, 0)
     report['groups'][group] += len(data)
@@ -129,7 +166,7 @@ def icons():
     for it in ITEMS['icons']:
         im = raw('icons', f"{it['slug']}.png")
         for s in ITEMS['sizes']['icons']:
-            save(shrink(im, (s, s)), f"icons/{it['slug']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='icons', measure=(s == 128))
+            save(shrink(im, (s, s)), f"icons/{it['slug']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='icons', measure=(im if s == 128 else None))
         save(shrink(im, (128, 128)), f"icons/{it['slug']}-128.png", 'png', group='fallback-png')
         report['squint'][it['key']] = squint(shrink(im, (64, 64)))
         shown.append(im)
@@ -141,7 +178,7 @@ def hero():
     for sk in ITEMS['skins']:
         for suffix in ('', '-pressed'):
             im = raw('hero', f"{sk['id']}{suffix}.png")
-            save(im, f"hero/{sk['id']}{suffix}.webp", quality=Q_BIG, group='hero', measure=(suffix == ''))
+            save(im, f"hero/{sk['id']}{suffix}.webp", quality=Q_BIG, group='hero', measure=(im if suffix == '' else None))
             if not suffix:
                 save(im, f"hero/{sk['id']}.png", 'png', group='fallback-png')
             shown.append(im)
@@ -172,7 +209,7 @@ def golden():
     shown = []
     base = raw('golden', 'golden.png')
     for s in (128, 256):
-        save(shrink(base, (s, s)), f'golden/golden-{s}.webp', group='golden', measure=(s == 128))
+        save(shrink(base, (s, s)), f'golden/golden-{s}.webp', group='golden', measure=(base if s == 128 else None))
     save(shrink(base, (128, 128)), 'golden/golden-128.png', 'png', group='fallback-png')
     shown.append(base)
     for eff in ITEMS['golden']:
@@ -199,7 +236,7 @@ def medals():
     for m in ITEMS['medals']:
         im = raw('medals', f"{m['id']}.png")
         for s in ITEMS['sizes']['icons']:
-            save(shrink(im, (s, s)), f"medals/{m['id']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='medals', measure=(s == 128))
+            save(shrink(im, (s, s)), f"medals/{m['id']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='medals', measure=(im if s == 128 else None))
         shown.append(im)
     contact('medals', shown, cols=10)
 
@@ -210,7 +247,7 @@ def garden():
         for st in range(ITEMS['gardenStages']):
             im = raw('garden', f"{seed['id']}-{st}.png")
             for s in (128, 256):
-                save(shrink(im, (s, s)), f"garden/{seed['id']}-{st}-{s}.webp", group='garden', measure=(s == 128))
+                save(shrink(im, (s, s)), f"garden/{seed['id']}-{st}-{s}.webp", group='garden', measure=(im if s == 128 else None))
             shown.append(im)
     plot = raw('garden', 'plot.png')
     for s in (128, 256):
@@ -223,7 +260,7 @@ def market():
     for st in ITEMS['stocks']:
         im = raw('market', f"{st['symbol']}.png")
         for s in ITEMS['sizes']['icons']:
-            save(shrink(im, (s, s)), f"market/{st['symbol']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='market', measure=(s == 128))
+            save(shrink(im, (s, s)), f"market/{st['symbol']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='market', measure=(im if s == 128 else None))
         shown.append(im)
     contact('market', shown, cols=5)
 
@@ -250,8 +287,13 @@ def promo():
     card = raw('promo', 'share.png')
     d = ImageDraw.Draw(card)
     title, sub = 'Cookie Empire', 'Bake. Build. Ascend.'
-    d.text((660, 220), title, font=_font(78), fill=(255, 238, 205, 255), stroke_width=3, stroke_fill=(60, 30, 12, 255))
-    d.text((664, 320), sub, font=_font(38), fill=(255, 214, 150, 255), stroke_width=2, stroke_fill=(60, 30, 12, 255))
+    # fit the title into the right half with a margin, measured rather than guessed
+    left, right = 640, card.size[0] - 56
+    size = 84
+    while size > 30 and d.textlength(title, font=_font(size)) > right - left:
+        size -= 2
+    d.text((left, 210), title, font=_font(size), fill=(255, 238, 205, 255), stroke_width=3, stroke_fill=(60, 30, 12, 255))
+    d.text((left + 4, 210 + size + 22), sub, font=_font(max(24, size // 2)), fill=(255, 214, 150, 255), stroke_width=2, stroke_fill=(60, 30, 12, 255))
     save(card.convert('RGB'), 'promo/share.jpg', 'jpg', group='promo')
     hero = raw('hero', 'classic.png')
     for size in (512, 192, 180, 64, 32):
