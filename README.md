@@ -305,7 +305,11 @@ node tools/pages-kv-deploy.mjs preview   # try it at preview.cookieclicker-atoll
 node tools/pages-kv-deploy.mjs main      # production
 ```
 
-That puts every file in the `cookieclicker-site` KV namespace under a build
-prefix and deploys a small Pages worker that serves them, so it needs only an
-ordinary API token. `BASE=<url> npm run check:browser` checks a deployed copy.
+That stores the files in the `cookieclicker-site` KV namespace and deploys a
+small Pages worker that serves them, so it needs only an ordinary API token.
+Files that haven't changed are reused from earlier builds, and a small change
+(under 512 KB of new content) travels inside the worker itself, so it costs no
+KV writes. The free plan allows 1,000 writes a day, and a full upload takes about
+650. In a proxied environment, run it with `NODE_USE_ENV_PROXY=1` so Node's
+fetch goes through the proxy. `BASE=<url> npm run check:browser` checks a deployed copy.
 

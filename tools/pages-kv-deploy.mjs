@@ -15,7 +15,8 @@
  *      serves each request from KV with the right content type and caching.
  *
  * Old builds stay in KV (each under its own prefix), so a rollback to an
- * earlier deployment still finds its files. If you can run wrangler
+ * earlier deployment still finds its files. Unchanged files are reused from
+ * earlier builds, so a deploy only writes what changed. If you can run wrangler
  * normally, `node tools/deploy.mjs && npx wrangler pages deploy dist` works too.
  *
  * Run: node tools/deploy.mjs && node tools/pages-kv-deploy.mjs [preview|main]
@@ -59,7 +60,7 @@ async function walk(dir, out = []) {
   return out;
 }
 
-// ---- 1. files into KV, under this build's prefix
+// ---- 1. files into KV (or the worker), under this build's prefix
 const files = [];
 const whole = createHash('sha1');
 for (const f of (await walk(DIST)).sort()) {
@@ -75,23 +76,65 @@ const spaces = await api('GET', `/accounts/${ACCOUNT}/storage/kv/namespaces?per_
 let ns = spaces.find((s) => s.title === NAMESPACE);
 if (!ns) ns = await api('POST', `/accounts/${ACCOUNT}/storage/kv/namespaces`, JSON.stringify({ title: NAMESPACE }), { 'Content-Type': 'application/json' });
 
-// bulk writes: base64 values with the content type in metadata, in batches
-let batch = [];
-let size = 0;
-const flush = async () => {
-  if (!batch.length) return;
-  await api('PUT', `/accounts/${ACCOUNT}/storage/kv/namespaces/${ns.id}/bulk`, JSON.stringify(batch), { 'Content-Type': 'application/json' });
-  batch = [];
-  size = 0;
-};
-for (const f of files) {
-  const value = f.data.toString('base64');
-  if (size + value.length > 40 * 1024 * 1024 || batch.length >= 1000) await flush();
-  batch.push({ key: `${BUILD}${f.path}`, value, base64: true, metadata: { type: f.type, etag: createHash('sha1').update(f.data).digest('hex').slice(0, 16) } });
-  size += value.length;
+// Reuse what is already stored: every value carries its content's sha1 (etag)
+// in metadata, so a file that has not changed since an earlier build is served
+// from that build's key. Only new content costs a write -- the free plan allows
+// 1,000 KV writes a day, and a full upload is ~650. Small new files skip KV and
+// ride inside the worker itself, so a CSS/HTML-only change needs no writes.
+const stored = new Map();
+{
+  let cursor = '';
+  do {
+    const r = await fetch(`${API}/accounts/${ACCOUNT}/storage/kv/namespaces/${ns.id}/keys?limit=1000${cursor ? `&cursor=${cursor}` : ''}`,
+      { headers: process.env.CLOUDFLARE_API_TOKEN ? { Authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}` } : {} });
+    const j = await r.json();
+    if (!j.success) throw new Error(`listing KV keys -> ${r.status} ${JSON.stringify(j.errors)}`);
+    for (const k of j.result) if (k.metadata?.etag) stored.set(`${k.metadata.etag}${k.name.slice(k.name.indexOf('/'))}`, k.name);
+    cursor = j.result_info?.cursor || '';
+  } while (cursor);
 }
-await flush();
-console.log(`uploaded to KV namespace ${NAMESPACE}`);
+const INLINE_LIMIT = 512 * 1024;
+const routes = {};
+const inline = {};
+const toWrite = [];
+let inlineBytes = 0;
+for (const f of files) {
+  f.etag = createHash('sha1').update(f.data).digest('hex').slice(0, 16);
+  const have = stored.get(`${f.etag}${f.path}`);
+  if (have) { routes[f.path] = [have, f.type, f.etag]; continue; }
+  toWrite.push(f);
+}
+const newBytes = toWrite.reduce((n, f) => n + f.data.length, 0);
+const inlineAll = newBytes <= INLINE_LIMIT;
+for (const f of toWrite) {
+  if (inlineAll) {
+    inline[f.path] = f.data.toString('base64');
+    inlineBytes += f.data.length;
+    routes[f.path] = [null, f.type, f.etag];
+  } else {
+    routes[f.path] = [`${BUILD}${f.path}`, f.type, f.etag];
+  }
+}
+console.log(`${files.length - toWrite.length} files already in KV, ${toWrite.length} new (${(newBytes / 1024).toFixed(0)} KB${inlineAll ? ', inlined in the worker' : ''})`);
+
+if (!inlineAll) {
+  let batch = [];
+  let size = 0;
+  const flush = async () => {
+    if (!batch.length) return;
+    await api('PUT', `/accounts/${ACCOUNT}/storage/kv/namespaces/${ns.id}/bulk`, JSON.stringify(batch), { 'Content-Type': 'application/json' });
+    batch = [];
+    size = 0;
+  };
+  for (const f of toWrite) {
+    const value = f.data.toString('base64');
+    if (size + value.length > 40 * 1024 * 1024 || batch.length >= 1000) await flush();
+    batch.push({ key: `${BUILD}${f.path}`, value, base64: true, metadata: { type: f.type, etag: f.etag } });
+    size += value.length;
+  }
+  await flush();
+  console.log(`wrote ${toWrite.length} values to KV namespace ${NAMESPACE}`);
+}
 
 // ---- 2. bind the namespace to the Pages project
 await api('PATCH', `/accounts/${ACCOUNT}/pages/projects/${PROJECT}`, JSON.stringify({
@@ -102,30 +145,37 @@ await api('PATCH', `/accounts/${ACCOUNT}/pages/projects/${PROJECT}`, JSON.string
 }), { 'Content-Type': 'application/json' });
 
 // ---- 3. a deployment that is only a worker serving this build from KV
-const worker = `// Generated by tools/pages-kv-deploy.mjs: serves build ${BUILD} from KV.
-const BUILD = ${JSON.stringify(BUILD)};
+const worker = `// Generated by tools/pages-kv-deploy.mjs: serves build ${BUILD}.
+// ROUTES maps each path to [KV key or null, content type, etag]; a null key
+// means the file is carried in INLINE (base64) instead of KV.
+const ROUTES = ${JSON.stringify(routes)};
+const INLINE = ${JSON.stringify(inline)};
+const bytes = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method not allowed', { status: 405 });
     let path = decodeURIComponent(url.pathname);
     if (path.endsWith('/')) path += 'index.html';
-    let hit = await env.SITE.getWithMetadata(BUILD + path, 'arrayBuffer');
-    if (!hit.value && !/\\.[a-z0-9]+$/i.test(path)) hit = await env.SITE.getWithMetadata(BUILD + path + '/index.html', 'arrayBuffer');
-    if (!hit.value) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
-    const meta = hit.metadata || {};
-    const etag = '"' + (meta.etag || BUILD) + '"';
+    if (!ROUTES[path] && !/\\.[a-z0-9]+$/i.test(path) && ROUTES[path + '/index.html']) path += '/index.html';
+    const route = ROUTES[path];
+    if (!route) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+    const [key, type, tag] = route;
+    const etag = '"' + tag + '"';
     // HTML and scripts revalidate (the game has no build step, so module URLs
     // never change); versioned art (?v=) and other files can sit in cache.
     const fresh = /\\.(html|js|css|webmanifest)$/.test(path) || (path.startsWith('/art/') && !url.searchParams.has('v'));
     const headers = {
-      'content-type': meta.type || 'application/octet-stream',
+      'content-type': type,
       'cache-control': fresh ? 'public, max-age=0, must-revalidate' : 'public, max-age=31536000, immutable',
       etag,
       'x-content-type-options': 'nosniff',
     };
     if (request.headers.get('if-none-match') === etag) return new Response(null, { status: 304, headers });
-    return new Response(request.method === 'HEAD' ? null : hit.value, { headers });
+    if (request.method === 'HEAD') return new Response(null, { headers });
+    const body = key === null ? bytes(INLINE[path]) : await env.SITE.get(key, 'arrayBuffer');
+    if (body === null) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+    return new Response(body, { headers });
   },
 };
 `;
