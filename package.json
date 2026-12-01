@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node server/serve.js",
     "dev": "node --watch server/serve.js",
-    "test": "node --test test/",
+    "test": "node --test \"test/*.test.js\"",
     "check": "node tools/check-imports.mjs",
     "verify-art": "node tools/verify-art.mjs",
     "verify": "npm run check && npm run verify-art && npm test",
