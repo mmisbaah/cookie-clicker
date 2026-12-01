@@ -170,10 +170,13 @@ def _hand(p, item, items):
     import bpy
     if p.get('pair'):
         from core import subject_objects, link
+        # Open hands (Divine Fingers, a prestige upgrade) are gilded, so the pair
+        # cannot be mistaken for the cheering white gloves.
+        glove = mat('metal', '#f1c24a', rough=0.22) if p['pose'] == 'open' else None
         # each glove built at the origin and then swung out, like a cheer
         for sign in (-1, 1):
             before = set(subject_objects())
-            hand(0.0, pose=p['pose'], mirror=-sign)
+            hand(0.0, pose=p['pose'], mirror=-sign, material=glove)
             pivot = bpy.data.objects.new('pivot', None)
             link(pivot)
             for o in set(subject_objects()) - before:
@@ -341,8 +344,9 @@ def _gingerbread(p, item, items):
 @builder('blackhole')
 def _blackhole(p, item, items):
     sphere(0.42, mat('plastic', '#020203', rough=0.05), loc=(0, 0, 0.6), segs=64)
-    torus(0.72, 0.13, mat('emit', '#ff6a00', strength=1.8), loc=(0, 0, 0.6), rot=(74, 0, 18), scale=(1, 1, 0.1))
-    torus(0.92, 0.07, mat('emit', '#9a2cff', strength=1.4), loc=(0, 0, 0.6), rot=(74, 0, 18), scale=(1, 1, 0.1))
+    # the accretion disc lies nearly flat, so it reads edge-on round the hole
+    torus(0.72, 0.13, mat('emit', '#ff6a00', strength=1.8), loc=(0, 0, 0.6), rot=(12, 0, 18), scale=(1, 1, 0.1))
+    torus(0.92, 0.07, mat('emit', '#9a2cff', strength=1.4), loc=(0, 0, 0.6), rot=(12, 0, 18), scale=(1, 1, 0.1))
     torus(0.46, 0.025, mat('emit', '#ffd27a', strength=3), loc=(0, 0, 0.6), rot=(0, 0, 0))
 
 
@@ -403,8 +407,12 @@ def _alarmclock(p, item, items):
 
 @builder('kitten')
 def _kitten(p, item, items):
-    fur = mat('ceramic', '#f2a65a')
-    cream = mat('ceramic', '#fff1dc')
+    face = p.get('face', 'calm')
+    # Helpers, Workers, Managers: a different cat for each, so the three still
+    # tell apart when blurred (the squint test), not just by their faces.
+    coat = {'calm': '#f2a65a', 'smile': '#9aa3b2', 'hearts': '#f6f2ea'}[face]
+    fur = mat('ceramic', coat)
+    cream = mat('ceramic', '#fff1dc' if face != 'hearts' else '#ffffff')
     head = sphere(0.6, fur, loc=(0, 0, 0.6), scale=(1.12, 0.95, 0.92), segs=64)
     sphere(0.3, cream, loc=(0, -0.42, 0.45), scale=(1.15, 0.7, 0.75), segs=40)
     for sx in (-1, 1):
@@ -427,6 +435,16 @@ def _kitten(p, item, items):
             tube([Vector((sx * 0.25, -0.55, 0.47 + k * 0.03)), Vector((sx * 0.75, -0.45, 0.5 + k * 0.08))], 0.008, mat('plastic', '#ffffff'))
     if face != 'calm':
         tube([Vector((-0.13, -0.6, 0.41)), Vector((-0.06, -0.63, 0.36)), Vector((0, -0.62, 0.4)), Vector((0.06, -0.63, 0.36)), Vector((0.13, -0.6, 0.41))], 0.018, ink)
+    if face == 'smile':
+        # a worker's hard hat
+        sphere(0.5, mat('plastic', '#ffc21a', rough=0.3), loc=(0, 0.05, 1.02), scale=(1.02, 1.0, 0.62), segs=48)
+        cyl(0.62, 0.05, mat('plastic', '#ffc21a', rough=0.3), loc=(0, -0.02, 0.98), segs=48, bev=0.02)
+    if face == 'hearts':
+        # a manager: glasses and a dark tie under the chin
+        for sx in (-1, 1):
+            torus(0.13, 0.022, mat('metal', '#2a2d33'), loc=(sx * 0.25, -0.58, 0.72), rot=(90, 0, 0))
+        prism([(-0.09, 0), (0.09, 0), (0.05, -0.42), (0, -0.5), (-0.05, -0.42)], 0.06, mat('cloth', '#23324f'), loc=(0, -0.42, 0.22), rot=(80, 0, 0), bev=0.01)
+        box((0.5, 0.06, 0.08), mat('cloth', '#23324f'), loc=(0, -0.4, 0.24), bev=0.02)
 
 
 @builder('milkglass')
@@ -971,9 +989,10 @@ def _produce(p, item, items):
             a = (i - 2) * 0.35
             tube([Vector((0.62, 0, 0.22)), Vector((0.9, 0.2 * a, 0.45)), Vector((1.15, 0.45 * a, 0.75))], 0.025, mat('leaf', '#4caf50'))
     elif seed == 'corn':
-        lathe([(0, 0), (0.24, 0.1), (0.3, 0.6), (0.24, 1.1), (0, 1.2)], mat('kernels', '#ffd23a'), segs=48, rot=(0, 0, 0))
+        lathe([(0, 0), (0.24, 0.1), (0.3, 0.6), (0.24, 1.1), (0, 1.2)], mat('kernels', '#ffd23a', scale=9), segs=48, rot=(0, 0, 0))
+        # the husk peels back from the bottom of the cob, outside it
         for sx in (-1, 1):
-            _leaf((0, 0, 0.1), (sx * 0.4, -0.2, 1), 1.0, 0.22, mat('leaf', '#7cb342'), 0.05)
+            _leaf((sx * 0.26, -0.08, 0.05), (sx * 0.55, -0.35, 1), 1.05, 0.3, mat('leaf', '#7cb342'), 0.12)
     elif seed == 'pumpkin':
         lathe([(0, 0), (0.5, 0.02), (0.8, 0.45), (0.55, 0.9), (0, 0.85)], mat('glaze', '#ff8a1f'), segs=64, wobble=lambda a, z: 1 + 0.08 * math.cos(8 * a))
         tube([Vector((0, 0, 0.85)), Vector((0.05, 0, 1.05)), Vector((0.15, 0.02, 1.12))], 0.06, mat('wood', '#6b4a2e'))

@@ -105,7 +105,9 @@ def build_building(bid, tier, mode='tile'):
             if o.parent is None:
                 o.parent = root
         root.scale = (cookie_r, cookie_r, cookie_r)
-        root.location = (0, 0, 0.36)
+        # tilted toward the camera so its face, chips and all, is what you see
+        root.rotation_euler = (math.radians(58), 0, 0)
+        root.location = (0, 0, 0.36 + cookie_r * 0.75)
         n = [1, 3, 6][t - 1]
         for i in range(n):
             a = (i / n) * 2 * math.pi + 0.6

@@ -128,13 +128,30 @@ function verifyRenders() {
   const halos = Object.entries(report.files).filter(([, e]) => e.halo !== undefined);
   for (const [rel, e] of halos) if (e.halo > 0.02) bad.push(`halo on ${rel}: ${(e.halo * 100).toFixed(1)}% of edge pixels too bright`);
 
-  // 3. budget: WebP/JPG the game can download (PNG fallbacks are only fetched
-  //    by a browser without WebP, and app icons only by the OS)
-  const size = (rel) => statSync(art(rel)).size;
-  const shipped = Object.entries(report.files).filter(([rel, e]) => existsSync(art(rel)) && e.group !== 'fallback-png' && !rel.endsWith('.png'));
-  const total = shipped.reduce((n, [rel]) => n + size(rel), 0);
+  // 3. budget. The browser fetches one size of each picture, and only the
+  //    equipped skin's cookie and the current theme's backdrop. The 2 MB limit
+  //    is on the heaviest real session: a 3x phone that opens every page, so
+  //    every icon, medal, crop, product and tile at the size it would pick
+  //    (128 px; 256 px for the garden), every golden variant, one skin's
+  //    cookie, crumbs and turntable (the heaviest skin) and one backdrop (the
+  //    heaviest). PNG fallbacks only reach a browser without WebP.
+  const size = (rel) => (existsSync(art(rel)) ? statSync(art(rel)).size : 0);
+  const sum = (list) => list.reduce((n, rel) => n + size(rel), 0);
+  const perSkin = items.skins.map((sk) => sum([`hero/${sk.id}.webp`, `hero/${sk.id}-pressed.webp`, `crumbs/${sk.id}.webp`, `turntable/${sk.id}.webp`]));
+  const perTheme = items.themes.map((th) => Math.max(size(`backdrops/${th.id}-wide.webp`), size(`backdrops/${th.id}-tall.webp`)));
+  const session = sum([
+    ...items.icons.map((i) => `icons/${i.slug}-128.webp`),
+    ...items.medals.map((m) => `medals/${m.id}-128.webp`),
+    ...items.stocks.map((s) => `market/${s.symbol}-128.webp`),
+    ...items.seeds.flatMap((sd) => Array.from({ length: items.gardenStages }, (_, g) => `garden/${sd.id}-${g}-256.webp`)),
+    'garden/plot-256.webp',
+    ...items.buildings.flatMap((b) => [1, 2, 3].map((t) => `tiles/${b.id}-${t}.webp`)),
+    'golden/golden-128.webp', 'golden/glint.webp', ...items.golden.map((e) => `golden/${e.id}-128.webp`),
+  ]) + Math.max(0, ...perSkin) + Math.max(0, ...perTheme);
+  const onDisk = Object.keys(report.files).reduce((n, rel) => n + size(rel), 0);
+  const total = session;
   const LIMIT = 2 * 1024 * 1024;
-  if (total > LIMIT) bad.push(`art bundle ${(total / 1024).toFixed(0)} KB is over the 2 MB budget`);
+  if (total > LIMIT) bad.push(`a full session downloads ${(total / 1024).toFixed(0)} KB of art, over the 2 MB budget`);
   for (const sk of items.skins) {
     const rel = `hero/${sk.id}.webp`;
     if (existsSync(art(rel)) && size(rel) > 60 * 1024) bad.push(`hero ${sk.id}: ${(size(rel) / 1024).toFixed(0)} KB, over 60 KB`);
@@ -145,13 +162,14 @@ function verifyRenders() {
   if (avg && avg < 2 * 1024) warn.push(`128 px icons average only ${(avg / 1024).toFixed(1)} KB -- check they are not blank`);
 
   // 4. squint test: blurred to 12 x 12, two icons should still differ
-  const SQUINT = 0.95;
+  const SQUINT = 0.93;
   for (const [score, a, b] of report.squintTop ?? []) {
     if (score >= SQUINT) bad.push(`squint test: ${a} and ${b} look alike blurred (${(score * 100).toFixed(1)}% similar)`);
   }
 
   console.log(`renders: ${expect.length - missing}/${expect.length} present, ` +
-    `${halos.length} edges measured, bundle ${(total / 1024).toFixed(0)} KB (limit 2048), ` +
+    `${halos.length} edges measured, full-session download ${(total / 1024).toFixed(0)} KB (limit 2048), ` +
+    `all files on disk ${(onDisk / 1024).toFixed(0)} KB, ` +
     `128 px icons avg ${(avg / 1024).toFixed(1)} KB, closest squint pair ` +
     `${report.squintTop?.[0] ? `${report.squintTop[0][1]}/${report.squintTop[0][2]} ${(report.squintTop[0][0] * 100).toFixed(1)}%` : 'n/a'}`);
   for (const w of warn) console.log(`  note: ${w}`);

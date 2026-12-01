@@ -148,9 +148,16 @@ def build_cookie(skin, colors, key='', golden=None, quality=1.0):
                         pts.append(Vector((x, y, surface_z(math.hypot(x, y)) - 0.004)))
                 if len(pts) > 2:
                     tube(pts, 0.022, ridge, name='fork')
-        for (x, y) in _scatter(rng, 5, rmax=0.7, spacing=0.3):
+        for (x, y) in _scatter(rng, 6, rmax=0.72, spacing=0.3):
             z = surface_z(math.hypot(x, y))
-            sphere(0.07, mat('dough', '#e3b977', dark='#a87a3a'), loc=(x, y, z + 0.015), scale=(1.2, 0.85, 0.55), rot=(0, 0, rng.uniform(0, 180)), segs=24, name='peanut')
+            sphere(0.1, mat('dough', '#e3b977', dark='#a87a3a'), loc=(x, y, z + 0.02), scale=(1.3, 0.85, 0.55), rot=(0, 0, rng.uniform(0, 180)), segs=24, name='peanut')
+        # a thick peanut-butter swirl: the darker mass that sets it apart from the plain cookie
+        swirl = []
+        for i in range(40):
+            a = i * 0.34
+            r = 0.05 + 0.016 * i
+            swirl.append(Vector((r * math.cos(a), r * math.sin(a), surface_z(r) + 0.02)))
+        tube(swirl, 0.065, mat('glaze', '#7a4514'), name='swirl')
     elif skin == 'donut':
         body = torus(0.62, 0.36, mat('dough', c1, dark=c2), seg=96, rseg=32, scale=(1, 1, 0.72), name='donut')
         from core import displace
@@ -176,7 +183,9 @@ def build_cookie(skin, colors, key='', golden=None, quality=1.0):
             cyl(0.017, 0.085, mat('glaze', cols[i % len(cols)]), loc=(x, y, top(r) + 0.01), rot=(90, 0, rng.uniform(0, 360)), segs=10, bev=0.008, name='sprinkle')
     elif skin == 'rainbow':
         _disc(mat('dough', '#f6e6c8', dark='#d8b98a'), rng, segs)
-        _glaze_disc('#fff6fb', rng, z0=H - 0.05)
+        # a glaze poured in pastel bands, so it reads as a rainbow even blurred
+        g = _glaze_disc('#fff6fb', rng, z0=H - 0.05)
+        g.data.materials[0] = rainbow_glaze()
         _sprinkles(rng, 40, ['#ff6b6b', '#ffd166', '#06d6a0', '#4cc9f0', '#b388ff', '#ff99cc'],
                    on=lambda r: H - 0.0)
     elif skin == 'star':
@@ -189,8 +198,8 @@ def build_cookie(skin, colors, key='', golden=None, quality=1.0):
             z = surface_z(math.hypot(x, y))
             prism(star_points(4, 0.06, 0.012), 0.01, mat('emit', '#fff6c2', strength=8), loc=(x, y, z + 0.09), rot=(70, 0, 20), bev=0.003)
     elif skin == 'flaming':
-        _disc(emissive_pattern(c2, '#ff8a2a', strength=9, scale=2.6, kind='cracks', dark='#1f0603', width=0.025), rng, segs)
-        for (x, y) in _scatter(rng, 6, rmax=0.65, spacing=0.3):
+        _disc(emissive_pattern(c2, '#ff8a2a', strength=14, scale=2.6, kind='cracks', dark='#1f0603', width=0.055), rng, segs)
+        for (x, y) in _scatter(rng, 10, rmax=0.75, spacing=0.22):
             z = surface_z(math.hypot(x, y))
             ico(0.05, mat('emit', '#ffb347', strength=10), loc=(x, y, z + 0.03), scale=(1, 1, 0.5), sub=1)
     elif skin == 'frosted':
@@ -201,7 +210,8 @@ def build_cookie(skin, colors, key='', golden=None, quality=1.0):
             prism(star_points(6, 0.08, 0.03), 0.012, ice, loc=(x, y, H + 0.012), rot=(0, 0, rng.uniform(0, 60)), bev=0.004)
     elif skin == 'diamond':
         # cut like a gem: few facets, flat shaded, glossy pale-blue sugar crystal
-        facet = lathe(_profile(rounded=0.0), mat('crystal', c1), segs=16, smooth=False, name='crystal')
+        # deeper and more saturated than the frosted skin's ice, so the two differ
+        facet = lathe(_profile(rounded=0.0), mat('crystal', '#3fc6f0'), segs=16, smooth=False, name='crystal')
         for (x, y) in _scatter(rng, 6, rmax=0.7, spacing=0.3):
             z = surface_z(math.hypot(x, y))
             ico(0.07, mat('crystal', '#e8fbff'), loc=(x, y, z + 0.02), sub=1, smooth=False, scale=(1, 1, 0.8), rot=(0, 0, rng.uniform(0, 90)))
@@ -247,3 +257,33 @@ def build_crumbs(colors, frame, frames, key='crumbs'):
         spin = rng.uniform(-720, 720) * t
         piece = ico(s, choc if i % 5 == 0 else dough, loc=(x, y, z), sub=1, smooth=False,
                     scale=(1, rng.uniform(0.6, 0.9), rng.uniform(0.5, 0.8)), rot=(spin, spin * 0.6, rng.uniform(0, 360)))
+
+
+def rainbow_glaze():
+    """Glossy glaze in soft rainbow bands across the cookie."""
+    import bpy
+    m = bpy.data.materials.new('rainbow-glaze')
+    m.use_nodes = True
+    nt = m.node_tree
+    p = nt.nodes['Principled BSDF']
+    tc = nt.nodes.new('ShaderNodeTexCoord')
+    sep = nt.nodes.new('ShaderNodeSeparateXYZ')
+    ramp = nt.nodes.new('ShaderNodeValToRGB')
+    cols = ['#ff9ec4', '#ffd38a', '#fff2a0', '#a8f0c6', '#9ad8ff', '#c8b4ff']
+    els = ramp.color_ramp.elements
+    els[0].position, els[0].color = 0.0, hexrgb(cols[0])
+    els[1].position, els[1].color = 1.0, hexrgb(cols[-1])
+    for i, c in enumerate(cols[1:-1], 1):
+        e = els.new(i / (len(cols) - 1))
+        e.color = hexrgb(c)
+    ramp.color_ramp.interpolation = 'CONSTANT'
+    mapn = nt.nodes.new('ShaderNodeMapRange')
+    mapn.inputs['From Min'].default_value = -0.9
+    mapn.inputs['From Max'].default_value = 0.9
+    nt.links.new(tc.outputs['Object'], sep.inputs['Vector'])
+    nt.links.new(sep.outputs['Y'], mapn.inputs['Value'])
+    nt.links.new(mapn.outputs['Result'], ramp.inputs['Fac'])
+    nt.links.new(ramp.outputs['Color'], p.inputs['Base Color'])
+    p.inputs['Roughness'].default_value = 0.18
+    p.inputs['Coat Weight'].default_value = 0.8
+    return m

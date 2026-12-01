@@ -29,6 +29,7 @@ ART = os.path.join(ROOT, 'public', 'art')
 ITEMS = json.load(open(os.path.join(HERE, 'items.json')))
 
 Q_ICON = 82
+Q_256 = 72   # only fetched by very dense screens drawing an icon large
 Q_BIG = 80
 Q_BACK = 68
 
@@ -68,7 +69,7 @@ def halo(im):
 def squint(im):
     """What the icon looks like squinting: 12 x 12, premultiplied colour masses."""
     s = im.convert('RGBa').resize((12, 12), Image.BOX)
-    return [list(p) for p in s.getdata()]
+    return [list(p) for p in (s.get_flattened_data() if hasattr(s, 'get_flattened_data') else s.getdata())]
 
 
 def save(im, rel, fmt='webp', quality=Q_ICON, group='misc', measure=False):
@@ -128,7 +129,7 @@ def icons():
     for it in ITEMS['icons']:
         im = raw('icons', f"{it['slug']}.png")
         for s in ITEMS['sizes']['icons']:
-            save(shrink(im, (s, s)), f"icons/{it['slug']}-{s}.webp", group='icons', measure=(s == 128))
+            save(shrink(im, (s, s)), f"icons/{it['slug']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='icons', measure=(s == 128))
         save(shrink(im, (128, 128)), f"icons/{it['slug']}-128.png", 'png', group='fallback-png')
         report['squint'][it['key']] = squint(shrink(im, (64, 64)))
         shown.append(im)
@@ -198,7 +199,7 @@ def medals():
     for m in ITEMS['medals']:
         im = raw('medals', f"{m['id']}.png")
         for s in ITEMS['sizes']['icons']:
-            save(shrink(im, (s, s)), f"medals/{m['id']}-{s}.webp", group='medals', measure=(s == 128))
+            save(shrink(im, (s, s)), f"medals/{m['id']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='medals', measure=(s == 128))
         shown.append(im)
     contact('medals', shown, cols=10)
 
@@ -222,7 +223,7 @@ def market():
     for st in ITEMS['stocks']:
         im = raw('market', f"{st['symbol']}.png")
         for s in ITEMS['sizes']['icons']:
-            save(shrink(im, (s, s)), f"market/{st['symbol']}-{s}.webp", group='market', measure=(s == 128))
+            save(shrink(im, (s, s)), f"market/{st['symbol']}-{s}.webp", quality=Q_ICON if s < 256 else Q_256, group='market', measure=(s == 128))
         shown.append(im)
     contact('market', shown, cols=5)
 
@@ -269,7 +270,12 @@ def squint_pairs():
     out = []
     for a, b in combinations(keys, 2):
         pa, pb = report['squint'][a], report['squint'][b]
-        diff = sum(abs(x - y) for p, q in zip(pa, pb) for x, y in zip(p, q)) / (len(pa) * 4 * 255)
+        # compare only where either icon has something: the empty corners every
+        # icon shares say nothing about whether the two can be told apart
+        cells = [(p, q) for p, q in zip(pa, pb) if p[3] > 25 or q[3] > 25]
+        if not cells:
+            continue
+        diff = sum(abs(x - y) for p, q in cells for x, y in zip(p, q)) / (len(cells) * 4 * 255)
         out.append([round(1 - diff, 4), a, b])
     out.sort(reverse=True)
     report['squintTop'] = out[:12]
