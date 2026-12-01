@@ -10,6 +10,7 @@
 
 import { UI } from '../config.js';
 import { el } from './dom.js';
+import { crumbSheet, manifest } from './rendered.js';
 
 const host = document.getElementById('toasts');
 const MAX_CARDS = 3;
@@ -125,6 +126,7 @@ const motionReduced = () =>
  */
 export function crumbs(x, y) {
   if (motionReduced()) return;
+  if (crumbBurst(x, y)) return;
 
   const count = 6 + Math.floor(Math.random() * 5);
   for (let i = 0; i < count; i++) {
@@ -166,4 +168,35 @@ function scheduleRemoval(node, ms) {
     const fade = node.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, fill: 'forwards' });
     fade.onfinish = () => node.remove();
   }, ms);
+}
+
+/**
+ * The rendered crumb burst: ten frames of real crumbs from the skin's own
+ * dough, flying out and falling, played once at the click point. Turned and
+ * flipped at random so a run of clicks does not repeat. Returns false when the
+ * skin has no rendered burst, so the drawn crumbs above take over.
+ */
+function crumbBurst(x, y) {
+  const sheet = crumbSheet(document.documentElement.dataset.skin);
+  if (!sheet) return false;
+  const frames = manifest.crumbFrames;
+  const node = el('span.crumb-burst', {
+    style: {
+      left: `${x}px`,
+      top: `${y}px`,
+      'background-image': `url("${sheet}")`,
+      'background-size': `${frames * 100}% 100%`,
+    },
+  });
+  clickLayer.append(node);
+  const turn = Math.round(Math.random() * 360);
+  const flip = Math.random() < 0.5 ? -1 : 1;
+  node.style.transform = `translate(-50%, -50%) rotate(${turn}deg) scaleX(${flip})`;
+  const anim = node.animate(
+    [{ backgroundPosition: '0% 0' }, { backgroundPosition: '100% 0' }],
+    { duration: 460, easing: `steps(${frames - 1}, jump-none)`, fill: 'forwards' },
+  );
+  anim.onfinish = () => node.remove();
+  anim.oncancel = () => node.remove();
+  return true;
 }

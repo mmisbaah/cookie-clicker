@@ -1835,3 +1835,207 @@ svg.art {
   .garden { grid-template-columns: repeat(2, 1fr); }
   .ability-name { display: none; }
 }
+
+/* ======================================================= RENDERED ART === */
+/* Blender renders (tools/blender/) shown over the hand-drawn SVGs. See
+   src/ui/rendered.js for the fallback order: image -> SVG -> emoji. */
+
+/* An icon box: 1em square like the glyph it replaces, and a size container so
+   the image only takes over where the box is 32 px or more. Below that the SVG
+   is the sharper picture and stays. */
+.art-box {
+  position: relative;
+  display: inline-block;
+  vertical-align: -0.15em;
+  width: 1em;
+  height: 1em;
+  flex: none;
+  container-type: size;
+}
+.art-box > svg.art,
+.art-box > .art-emoji { display: block; width: 100%; height: 100%; vertical-align: top; text-align: center; }
+.art-box > .art-img {
+  display: none;
+  position: absolute;
+  /* renders leave room round the object for its shadow; this matches the
+     drawing's apparent size to the SVG's */
+  inset: -14%;
+  pointer-events: none;
+}
+.art-box > .art-img img { display: block; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 180ms ease-out; }
+@container (min-width: 32px) {
+  .art-box > .art-img { display: block; }
+  .art-box.art-ready > .art-img img { opacity: 1; }
+  /* the drawing steps aside only once the image is actually there */
+  .art-box.art-ready > svg.art,
+  .art-box.art-ready > .art-emoji { visibility: hidden; }
+}
+/* the drop shadow is already in the render */
+.tile-icon:has(.art-ready), .plot-icon:has(.art-ready), .stock-icon:has(.art-ready) { filter: none; }
+
+/* Slots where the art is the point are drawn at render size (>= 32 px). */
+.tile-icon { font-size: 2.3rem; }
+.ability-icon { font-size: 2.1rem; }
+.plot-icon { font-size: 2.6rem; }
+.stock-icon { font-size: 2.3rem; }
+.award-icon { font-size: 2.2rem; }
+.milestone-icon { font-size: 2.1rem; }
+.toast-icon { font-size: 2.1rem; }
+.skin-face { width: 2.9rem; height: 2.9rem; font-size: 2.9rem; }
+.skin-face > .art-box { width: 100%; height: 100%; }
+
+/* ---- the hero cookie ---- */
+.cookie-face > picture.hero-art,
+.cookie-face > .hero-pressed {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  pointer-events: none;
+}
+.cookie-face > picture.hero-art img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.cookie-face > .hero-pressed { object-fit: contain; visibility: hidden; }
+.cookie-face.hero-ready > svg.art { visibility: hidden; }
+/* Once the render is in, the button stops painting a cookie of its own: no
+   border, no gradient, no grain. Its glow stays, softer. */
+.cookie.cookie--rendered {
+  border-color: transparent;
+  background: none;
+  overflow: visible;
+  box-shadow: 0 0 5rem color-mix(in oklab, var(--cookie-glow) 28%, transparent);
+}
+.cookie.cookie--rendered::before { display: none; }
+.cookie.cookie--rendered .cookie-face { filter: none; }
+.cookie.cookie--rendered:hover { box-shadow: 0 0 6rem color-mix(in oklab, var(--cookie-glow) 40%, transparent); }
+/* the squash is in the pressed frame, so the button only dips a touch */
+.cookie.cookie--rendered:active { transform: scale(0.985); box-shadow: 0 0 3rem color-mix(in oklab, var(--cookie-glow) 22%, transparent); }
+.cookie.cookie--rendered.is-pressed .hero-pressed { visibility: visible; }
+.cookie.cookie--rendered.is-pressed picture.hero-art { visibility: hidden; }
+
+/* ---- crumbs: a rendered burst at the click point ---- */
+.crumb-burst {
+  position: fixed;
+  width: 9rem;
+  height: 9rem;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* ---- golden cookies ---- */
+.golden.golden--rendered {
+  width: 4.4rem;
+  height: 4.4rem;
+  font-size: 0;
+  display: grid;
+  place-items: center;
+}
+.golden-art { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.golden-glint {
+  position: absolute;
+  inset: 0;
+  background-size: 800% 100%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  animation: glint 2.4s steps(7, jump-none) infinite;
+}
+@keyframes glint {
+  0% { background-position: 0% 0; opacity: 1; }
+  45% { background-position: 100% 0; opacity: 1; }
+  46%, 100% { background-position: 100% 0; opacity: 0; }
+}
+.golden-reveal {
+  position: fixed;
+  left: 50%;
+  top: 38%;
+  width: 7rem;
+  height: 7rem;
+  translate: -50% -50%;
+  pointer-events: none;
+  z-index: 7;
+  animation: golden-reveal 1.1s var(--ease-out) forwards;
+}
+@keyframes golden-reveal {
+  0% { scale: 0.4; opacity: 0; rotate: -20deg; }
+  25% { scale: 1.15; opacity: 1; }
+  70% { scale: 1; opacity: 1; rotate: 6deg; }
+  100% { scale: 1.6; opacity: 0; rotate: 12deg; }
+}
+
+/* ---- the bakery strip: what you own, standing behind the cookie ---- */
+#play-area { overflow: hidden; }
+.bakery-strip {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: clamp(4.5rem, 16dvh, 8rem);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0;
+  padding-inline: 0.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  pointer-events: auto;
+  z-index: 0;
+  /* the street fades out at the edges rather than stopping */
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.bakery-strip::-webkit-scrollbar { display: none; }
+.bakery-tile {
+  flex: none;
+  height: 100%;
+  aspect-ratio: 2 / 1;
+  margin-inline: -1.1rem;
+  transform-origin: 50% 100%;
+}
+.bakery-tile img { width: 100%; height: 100%; object-fit: contain; display: block; pointer-events: none; }
+.bakery-tile.is-new { animation: tile-pop 520ms var(--ease-spring); }
+@keyframes tile-pop {
+  0% { scale: 0.6; opacity: 0; translate: 0 1rem; }
+  70% { scale: 1.06; opacity: 1; translate: 0 0; }
+  100% { scale: 1; }
+}
+#play-area > .cookie, #play-area > .ability-bar, #play-area > .hint { position: relative; z-index: 1; }
+
+/* ---- garden: crops stand on a rendered bed of soil ---- */
+.garden-grid.has-soil .plot,
+#garden-grid.has-soil .plot {
+  background:
+    var(--plot-soil) center 62% / 92% no-repeat,
+    color-mix(in oklab, var(--panel) 45%, transparent);
+}
+#garden-grid.has-soil .plot--empty { background-size: 92%, auto; }
+
+/* ---- Look page: the equipped skin turning on its pedestal ---- */
+.skin-stage {
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
+  margin-bottom: 0.6rem;
+}
+.skin-spin {
+  width: 9rem;
+  height: 9rem;
+  background-size: 1600% 100%;
+  background-repeat: no-repeat;
+  animation: turntable 3.2s steps(16) infinite;
+}
+@keyframes turntable { from { background-position: 0% 0; } to { background-position: 106.6667% 0; } }
+.skin-stage-name { font-size: 0.75rem; font-weight: 700; color: var(--text-dim); }
+
+/* ---- theme backdrops: the theme's rendered scene behind everything ---- */
+html.has-backdrop body {
+  background:
+    linear-gradient(180deg, color-mix(in oklab, var(--bg) 55%, transparent), color-mix(in oklab, var(--bg) 78%, transparent)),
+    var(--backdrop-wide) center / cover no-repeat,
+    linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
+}
+@media (orientation: portrait) {
+  html.has-backdrop body {
+    background:
+      linear-gradient(180deg, color-mix(in oklab, var(--bg) 55%, transparent), color-mix(in oklab, var(--bg) 78%, transparent)),
+      var(--backdrop-tall) center / cover no-repeat,
+      linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
+  }
+}

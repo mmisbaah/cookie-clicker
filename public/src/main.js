@@ -25,7 +25,7 @@ import { Game } from './sim/game.js';
 import { play, playClickThrottled, setSoundEnabled } from './sim/audio.js';
 
 import { $, delegate, el } from './ui/dom.js';
-import { hydrateIcons } from './ui/icon.js';
+import { hydrateIcons, iconNode } from './ui/icon.js';
 import { closePage, isOpen, registerPage, togglePage } from './ui/pages.js';
 import { dismissDialog, isDialogOpen } from './ui/dialog.js';
 import { achievementToast, crumbs, floatGain, offlineToast, toast } from './ui/toast.js';
@@ -35,6 +35,8 @@ import { mountHud, renderHudFast, renderHudSlow } from './ui/hud.js';
 import { mountAbilityBar, renderAbilityBar } from './ui/abilities.js';
 import { mountAscend, mountShop, refreshShop, syncBuyAmountChips } from './ui/shop.js';
 import { mountGarden, renderGarden } from './ui/garden.js';
+import { mountBakery } from './ui/bakery.js';
+import { glintSheet, goldenUrl } from './ui/rendered.js';
 import { mountMarket, renderMarket } from './ui/market.js';
 import { mountAwards, renderAwards } from './ui/awards.js';
 import {
@@ -93,6 +95,7 @@ function boot() {
   mountHud();
   mountAbilityBar(game);
   mountShop(game);
+  mountBakery(game);
   mountGarden(game);
   mountMarket(game);
   mountAwards(game);
@@ -153,8 +156,18 @@ function wireInput() {
   // for every tap on the ability bar and the nav, so buying an ability would
   // silently bake a cookie as well.
   const cookie = $('#cookie');
+  // The rendered cookie has a squashed frame; it shows while the press lasts,
+  // and for at least a beat so a quick tap still visibly gives.
+  let pressedAt = 0;
+  const release = () => {
+    const wait = Math.max(0, 70 - (performance.now() - pressedAt));
+    setTimeout(() => cookie.classList.remove('is-pressed'), wait);
+  };
+  for (const type of ['pointerup', 'pointercancel', 'pointerleave']) cookie.addEventListener(type, release);
   cookie.addEventListener('pointerdown', (event) => {
     if (event.button !== 0 && event.pointerType === 'mouse') return;
+    pressedAt = performance.now();
+    cookie.classList.add('is-pressed');
     const now = game.now();
     const box = cookieFace.getBoundingClientRect();
     const { gain, golden } = game.click({
@@ -297,6 +310,7 @@ function wireEvents() {
   game.events.on('goldens-changed', renderGoldens);
   game.events.on('golden-clicked', (result) => {
     floatGain(result.label, window.innerWidth / 2, window.innerHeight / 3, 'purple');
+    goldenReveal(result.effect?.id);
   });
 
   // Appearance is applied from here, not from the panel that changes it.
@@ -364,16 +378,43 @@ function renderGoldens() {
     if (!wanted.has(node.dataset.golden)) node.remove();
   }
 
+  const art = goldenUrl('golden', 128);
   for (const golden of live) {
     if (host.querySelector(`[data-golden="${golden.id}"]`)) continue;
-    host.append(el('button.golden', {
+    const attrs = {
       type: 'button',
       dataset: { golden: golden.id, label: '🌟' },
       'aria-label': 'Golden cookie',
       style: { left: `${golden.x}%`, top: `${golden.y}%` },
-      icon: '🌟',
-    }));
+    };
+    if (!art) {
+      host.append(el('button.golden', { ...attrs, icon: '🌟' }));
+      continue;
+    }
+    // The rendered golden cookie with a glint sweeping across it. If the image
+    // fails the button falls back to the drawn star.
+    const img = el('img.golden-art', { src: art, alt: '', draggable: 'false', decoding: 'async' });
+    const node = el('button.golden.golden--rendered', attrs, [
+      img,
+      el('span.golden-glint', { style: { 'background-image': `url("${glintSheet()}")` }, 'aria-hidden': 'true' }),
+    ]);
+    img.addEventListener('error', () => {
+      node.classList.remove('golden--rendered');
+      node.replaceChildren(iconNode('🌟'));
+    }, { once: true });
+    host.append(node);
   }
+}
+
+/** A golden cookie, tinted for the effect it gave, swells and fades mid-screen. */
+function goldenReveal(effect) {
+  const src = effect ? goldenUrl(effect) : null;
+  if (!src || document.documentElement.classList.contains('reduce-motion')
+    || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const node = el('img.golden-reveal', { src, alt: '', 'aria-hidden': 'true' });
+  $('#click-layer').append(node);
+  node.addEventListener('animationend', () => node.remove(), { once: true });
+  setTimeout(() => node.remove(), 1600);
 }
 
 // ---------------------------------------------------------------------------

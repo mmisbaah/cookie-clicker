@@ -16,6 +16,8 @@ import { fmt } from '../../../shared/format.js';
 import { nextTickIn, portfolioValue, priceChange } from '../../../shared/market.js';
 import { el, fill, labelNode } from './dom.js';
 import { hideTooltip, showTooltip, tipRow } from './tooltip.js';
+import { svgNode } from './icon.js';
+import { marketRender } from './rendered.js';
 
 let game = null;
 let list = null;
@@ -55,7 +57,8 @@ function buildRows(controller) {
       dataset: { symbol: row.symbol },
     }, [
       el('div.stock-head', {}, [
-        el('span.stock-icon', { icon: def.icon, 'aria-hidden': 'true' }),
+        // The product itself, rendered (a milk bottle, a chocolate bar), over the stock's icon.
+        el('span.stock-icon', { 'aria-hidden': 'true' }, [marketRender(def.symbol, svgNode(def.icon))]),
         el('div.stock-id', {}, [
           el('span.stock-symbol', { text: def.symbol }),
           el('span.stock-name', { text: def.name }),

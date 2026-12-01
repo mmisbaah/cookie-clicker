@@ -25,6 +25,7 @@
  */
 
 import { ART } from './art.js';
+import { iconRender } from './rendered.js';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 
@@ -112,17 +113,31 @@ function template(emoji) {
 }
 
 /**
- * A node for the given icon: the drawn art if we have it, otherwise a text
- * node holding the emoji itself.
+ * The hand-drawn SVG for an icon, or a text node holding the emoji when there
+ * is none. Used directly where the caller composes its own rendered art (the
+ * hero cookie, garden plots, medals) and wants only the fallback.
+ *
+ * @param {string} emoji
+ * @returns {Node}
+ */
+export function svgNode(emoji) {
+  const key = emoji == null ? '' : String(emoji);
+  const tpl = template(key);
+  // Cloned out of the parser's document; the DOM adopts it on insert.
+  return tpl ? tpl.cloneNode(true) : document.createTextNode(key);
+}
+
+/**
+ * The icon as the player should see it: the Blender render where one exists
+ * and the icon is drawn at 32 px or more, the SVG below that or when the image
+ * fails, and the emoji when there is no SVG either. See `rendered.js`.
  *
  * @param {string} emoji
  * @returns {Node}
  */
 export function iconNode(emoji) {
   const key = emoji == null ? '' : String(emoji);
-  const tpl = template(key);
-  // Cloned out of the parser's document; the DOM adopts it on insert.
-  return tpl ? tpl.cloneNode(true) : document.createTextNode(key);
+  return iconRender(key, svgNode(key));
 }
 
 /**

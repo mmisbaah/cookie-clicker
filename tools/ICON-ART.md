@@ -210,3 +210,37 @@ builds its tiles when the tab is opened rather than at boot. The only entries
 worth leaving behind are geometric arrows (`◀ ▶`), which are type rather than
 emoticons and read better as glyphs than as drawings.
 
+
+## Rendered art (Blender)
+
+Since the art upgrade, most icons also have a Blender render. The SVGs above
+are not retired: they are what you see at badge size, in tooltips, and
+whenever an image fails to load. The order is always
+
+    rendered image  ->  this SVG  ->  the emoji
+
+and it is enforced in `public/src/ui/rendered.js`. Which one shows is decided
+by the drawn size of the icon, not by code at the call site: every icon box is
+a CSS size container, and the render takes over only at 32 px and up.
+
+The renders follow the same rules as the SVGs, because the rig was built from
+this document: one key light from the upper left, a soft fill, a thin rim,
+material shading rather than flat fill, and a soft contact shadow under every
+object. The camera is orthographic, three-quarter, so nothing is distorted.
+
+To add or change rendered art:
+
+1. Add the icon to `tools/blender/catalog.mjs` -- as a model (`group`, `model`,
+   `params`) or, for an interface glyph, to `UI_GLYPHS`. `npm run verify-art`
+   fails for any icon in the game that is in neither list.
+2. Write or adjust its builder in `tools/blender/lib/` (`models.py` for icons,
+   `cookies.py`, `buildings.py`, `scenes.py`). Everything is generated in code:
+   no imported models, image textures or HDRIs.
+3. `npm run art:export`, then render just that item:
+   `/opt/bpyenv/bin/python tools/blender/build.py icons --only <key or slug>`.
+4. `npm run art:finalize`, look at `tools/blender/out/sheets/icons.png`, and
+   run `npm run verify-art`.
+
+`verify-art` checks every planned render exists at every size, that edges have
+no light halo, that the bundle stays within budget, and the squint test: no
+two icons may blur, at 12 x 12, into the same mass of colour.

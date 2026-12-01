@@ -232,6 +232,49 @@ system.
 
 ---
 
+## Art pipeline (Blender)
+
+The cookie, the buildings, the upgrades, medals, garden crops, market goods,
+theme backdrops and the share card are rendered in Blender from Python scripts
+in `tools/blender/`. Nothing is modelled by hand and nothing is imported: no
+models, no image textures, no HDRIs, so there is nothing to license. The game
+itself still has no build step; the renders are static files in `public/art/`
+and a generated `public/art/manifest.js` that says what exists.
+
+```
+npm run art:export     # balance.js + catalog.mjs -> tools/blender/items.json
+npm run art:render     # Blender renders everything (about 90 minutes on 4 cores)
+npm run art:finalize   # scale, compress, write public/art/ and the manifest
+npm run verify-art     # completeness, halos, size budget, squint test
+npm run check:browser  # the art in the running game, desktop and phone
+```
+
+Blender reads only `items.json`, which is generated from the game data, so a
+skin colour changed in `balance.js` gets a new render on the next run rather
+than a stale one. The renderer is Blender's Python module in `/opt/bpyenv`
+(`python3.11 -m venv /opt/bpyenv && /opt/bpyenv/bin/pip install bpy pillow numpy`).
+
+What the renders add to the game:
+
+- **The cookie you click** is a render of the equipped skin, with a squashed
+  frame while you press and a rendered crumb burst at the click point.
+- **The bakery strip** behind the cookie shows the buildings you own, each as a
+  small diorama that changes at 1, 25 and 100 owned.
+- **Golden cookies** are the rendered golden cookie with a glint; clicking one
+  shows it tinted for the effect it gave.
+- **Garden plots** show the crop at four growth stages on a bed of soil.
+- **Awards** show each unlocked achievement as a struck medal, its relief
+  embossed from the achievement's own SVG icon; bronze, silver or gold by its
+  place in its group.
+- **The Look page** turns the equipped skin on a pedestal.
+- **Each theme** has a backdrop scene, wide for desktops and tall for phones.
+
+Everything falls back: render, then the hand-drawn SVG, then the emoji. Icons
+drawn under 32 px keep the SVG, which is sharper at that size. Reduced motion
+stops the crumb burst, the glint and the turntable.
+
+---
+
 ## Deployment
 
 The game is live at **<https://cookieclicker.atollingo.com>**, on Cloudflare Pages

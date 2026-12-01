@@ -18,6 +18,8 @@ import { ACHIEVEMENT_CPS_PER, MILESTONES } from '../../../shared/balance.js';
 import { achievementSummary } from '../../../shared/achievements.js';
 import { achievementMult } from '../../../shared/economy.js';
 import { el, fill } from './dom.js';
+import { svgNode } from './icon.js';
+import { medalRender } from './rendered.js';
 
 let summary = null;
 let list = null;
@@ -95,7 +97,11 @@ export function renderAwards(controller) {
 
 function awardRow(achievement, unlocked) {
   return el('div.award', { class: unlocked ? 'is-unlocked' : null }, [
-    el('span.award-icon', { icon: unlocked ? achievement.icon : '🔒', 'aria-hidden': 'true' }),
+    // An unlocked achievement shows its struck medal (bronze, silver or gold by
+    // its place in the group); a locked one keeps the padlock glyph.
+    unlocked
+      ? el('span.award-icon', { 'aria-hidden': 'true' }, [medalRender(achievement.id, svgNode(achievement.icon))])
+      : el('span.award-icon', { icon: '🔒', 'aria-hidden': 'true' }),
     el('span.award-name', { text: achievement.name }),
     el('span.award-reward', { text: `+${ACHIEVEMENT_CPS_PER * 100}%` }),
   ]);

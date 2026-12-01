@@ -1,0 +1,1777 @@
+{
+ "version": 1,
+ "sizes": {
+  "master": 512,
+  "icons": [
+   64,
+   128,
+   256
+  ],
+  "backdrops": {
+   "wide": [
+    1600,
+    900
+   ],
+   "tall": [
+    900,
+    1600
+   ]
+  }
+ },
+ "skins": [
+  {
+   "id": "classic",
+   "name": "Classic",
+   "icon": "🍪",
+   "colors": {
+    "c1": "#f4a460",
+    "c2": "#b87333",
+    "border": "#e8d4b8",
+    "glow": "#f4a460"
+   }
+  },
+  {
+   "id": "chocolate",
+   "name": "Double Chocolate",
+   "icon": "🍫",
+   "colors": {
+    "c1": "#a06a3a",
+    "c2": "#5a3417",
+    "border": "#8b5a2b",
+    "glow": "#a06a3a"
+   }
+  },
+  {
+   "id": "peanutButter",
+   "name": "Peanut Butter",
+   "icon": "🥜",
+   "colors": {
+    "c1": "#d4a866",
+    "c2": "#8a6a30",
+    "border": "#e8c890",
+    "glow": "#d4a866"
+   }
+  },
+  {
+   "id": "donut",
+   "name": "Donut",
+   "icon": "🍩",
+   "colors": {
+    "c1": "#f5c5a0",
+    "c2": "#c4886a",
+    "border": "#ffccee",
+    "glow": "#ff99cc"
+   }
+  },
+  {
+   "id": "rainbow",
+   "name": "Rainbow",
+   "icon": "🌈",
+   "colors": {
+    "c1": "#ff99cc",
+    "c2": "#99ccff",
+    "border": "#ffdd66",
+    "glow": "#ff99cc"
+   }
+  },
+  {
+   "id": "star",
+   "name": "Starry",
+   "icon": "⭐",
+   "colors": {
+    "c1": "#ffe066",
+    "c2": "#c9a020",
+    "border": "#ffcc00",
+    "glow": "#ffe066"
+   }
+  },
+  {
+   "id": "flaming",
+   "name": "Flaming",
+   "icon": "🔥",
+   "colors": {
+    "c1": "#ff7a33",
+    "c2": "#8a2010",
+    "border": "#ffcc33",
+    "glow": "#ff5a20"
+   }
+  },
+  {
+   "id": "frosted",
+   "name": "Frosted",
+   "icon": "❄️",
+   "colors": {
+    "c1": "#a0d8ff",
+    "c2": "#4a8ac0",
+    "border": "#e0f4ff",
+    "glow": "#a0d8ff"
+   }
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond",
+   "icon": "💎",
+   "colors": {
+    "c1": "#a0e8ff",
+    "c2": "#5a9ec0",
+    "border": "#e0faff",
+    "glow": "#a0e8ff"
+   }
+  },
+  {
+   "id": "cosmic",
+   "name": "Cosmic",
+   "icon": "🌌",
+   "colors": {
+    "c1": "#6a3aff",
+    "c2": "#1a1060",
+    "border": "#a080ff",
+    "glow": "#8a5aff"
+   }
+  }
+ ],
+ "themes": [
+  {
+   "id": "lagoon",
+   "name": "🏝️ Lagoon Bakery",
+   "swatches": [
+    "#04121a",
+    "#082b38",
+    "#00b4d8",
+    "#ffcf5c"
+   ]
+  },
+  {
+   "id": "classic",
+   "name": "🍪 Classic",
+   "swatches": [
+    "#1a1a2e",
+    "#16213e",
+    "#f4a460",
+    "#ffd700"
+   ]
+  },
+  {
+   "id": "midnight",
+   "name": "🌙 Midnight",
+   "swatches": [
+    "#05070f",
+    "#0c1220",
+    "#00e5ff",
+    "#ff3df0"
+   ]
+  },
+  {
+   "id": "sakura",
+   "name": "🌸 Sakura",
+   "swatches": [
+    "#fdf3f6",
+    "#ffe6ef",
+    "#e88aa0",
+    "#c44a6c"
+   ]
+  },
+  {
+   "id": "forest",
+   "name": "🌿 Forest",
+   "swatches": [
+    "#0f1c14",
+    "#16281d",
+    "#7fd67f",
+    "#c9a961"
+   ]
+  },
+  {
+   "id": "ember",
+   "name": "🔥 Ember",
+   "swatches": [
+    "#0a0504",
+    "#1a0c08",
+    "#ff7a1f",
+    "#ff2a2a"
+   ]
+  },
+  {
+   "id": "daylight",
+   "name": "☀️ Daylight",
+   "swatches": [
+    "#f5f5ef",
+    "#e8e6dd",
+    "#5a9edc",
+    "#e8a44a"
+   ]
+  },
+  {
+   "id": "candy",
+   "name": "🍬 Candy",
+   "swatches": [
+    "#2b0a3d",
+    "#4a1263",
+    "#ff6ec7",
+    "#7bf1a8"
+   ]
+  },
+  {
+   "id": "void",
+   "name": "🕳️ Void",
+   "swatches": [
+    "#000000",
+    "#0b0b12",
+    "#6a3aff",
+    "#ff3df0"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "cursor",
+   "name": "Cursor",
+   "icon": "👆"
+  },
+  {
+   "id": "grandma",
+   "name": "Grandma",
+   "icon": "👵"
+  },
+  {
+   "id": "farm",
+   "name": "Cookie Farm",
+   "icon": "🌾"
+  },
+  {
+   "id": "mine",
+   "name": "Cookie Mine",
+   "icon": "⛏️"
+  },
+  {
+   "id": "factory",
+   "name": "Cookie Factory",
+   "icon": "🏭"
+  },
+  {
+   "id": "bank",
+   "name": "Cookie Bank",
+   "icon": "🏦"
+  },
+  {
+   "id": "temple",
+   "name": "Cookie Temple",
+   "icon": "🏛️"
+  },
+  {
+   "id": "portal",
+   "name": "Cookie Portal",
+   "icon": "🌀"
+  }
+ ],
+ "bakeryTiers": [
+  1,
+  25,
+  100
+ ],
+ "golden": [
+  {
+   "id": "frenzy",
+   "label": "Frenzy! ×7 production for 60s"
+  },
+  {
+   "id": "blessing",
+   "label": "Blessing! +13% production for 45s"
+  },
+  {
+   "id": "clickStorm",
+   "label": "Click Storm! ×77 click power for 13s"
+  },
+  {
+   "id": "lucky",
+   "label": "Luck! +900 seconds of production"
+  },
+  {
+   "id": "jackpot",
+   "label": "Jackpot! +5% production for 4 minutes"
+  }
+ ],
+ "seeds": [
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "icon": "🥕"
+  },
+  {
+   "id": "corn",
+   "name": "Corn",
+   "icon": "🌽"
+  },
+  {
+   "id": "pumpkin",
+   "name": "Pumpkin",
+   "icon": "🎃"
+  },
+  {
+   "id": "grape",
+   "name": "Grape",
+   "icon": "🍇"
+  },
+  {
+   "id": "starFruit",
+   "name": "Star Fruit",
+   "icon": "🌟"
+  }
+ ],
+ "gardenStages": 4,
+ "stocks": [
+  {
+   "symbol": "COOK",
+   "name": "Cookie Corp",
+   "icon": "🍪"
+  },
+  {
+   "symbol": "MILK",
+   "name": "Milk Industries",
+   "icon": "🥛"
+  },
+  {
+   "symbol": "CHOC",
+   "name": "Choco Traders",
+   "icon": "🍫"
+  },
+  {
+   "symbol": "GOLD",
+   "name": "Golden Investments",
+   "icon": "🌟"
+  },
+  {
+   "symbol": "DOUGH",
+   "name": "Dough Futures",
+   "icon": "🧈"
+  }
+ ],
+ "medals": [
+  {
+   "id": "firstClick",
+   "name": "First Click",
+   "group": "Clicking",
+   "icon": "👆",
+   "iconSlug": "u1f446",
+   "tier": "bronze"
+  },
+  {
+   "id": "click100",
+   "name": "Clicker",
+   "group": "Clicking",
+   "icon": "✌️",
+   "iconSlug": "u270c-fe0f",
+   "tier": "silver"
+  },
+  {
+   "id": "click1k",
+   "name": "Click Master",
+   "group": "Clicking",
+   "icon": "🖐️",
+   "iconSlug": "u1f590-fe0f",
+   "tier": "silver"
+  },
+  {
+   "id": "click10k",
+   "name": "Click Legend",
+   "group": "Clicking",
+   "icon": "🏆",
+   "iconSlug": "u1f3c6",
+   "tier": "gold"
+  },
+  {
+   "id": "click1m",
+   "name": "Carpal Legend",
+   "group": "Clicking",
+   "icon": "🦾",
+   "iconSlug": "u1f9be",
+   "tier": "gold"
+  },
+  {
+   "id": "jar",
+   "name": "Cookie Jar",
+   "group": "Baking",
+   "icon": "🍪",
+   "iconSlug": "u1f36a",
+   "tier": "bronze"
+  },
+  {
+   "id": "pantry",
+   "name": "Pantry",
+   "group": "Baking",
+   "icon": "🥫",
+   "iconSlug": "u1f96b",
+   "tier": "bronze"
+  },
+  {
+   "id": "millionaire",
+   "name": "Millionaire",
+   "group": "Baking",
+   "icon": "💰",
+   "iconSlug": "u1f4b0",
+   "tier": "silver"
+  },
+  {
+   "id": "billionaire",
+   "name": "Billionaire",
+   "group": "Baking",
+   "icon": "💎",
+   "iconSlug": "u1f48e",
+   "tier": "silver"
+  },
+  {
+   "id": "quadrillionaire",
+   "name": "Quadrillionaire",
+   "group": "Baking",
+   "icon": "🗿",
+   "iconSlug": "u1f5ff",
+   "tier": "silver"
+  },
+  {
+   "id": "cps100",
+   "name": "Small Business",
+   "group": "Baking",
+   "icon": "🏭",
+   "iconSlug": "u1f3ed",
+   "tier": "silver"
+  },
+  {
+   "id": "cps10k",
+   "name": "Cookie Empire",
+   "group": "Baking",
+   "icon": "👑",
+   "iconSlug": "u1f451",
+   "tier": "gold"
+  },
+  {
+   "id": "cps1m",
+   "name": "Galactic Bakery",
+   "group": "Baking",
+   "icon": "🌌",
+   "iconSlug": "u1f30c",
+   "tier": "gold"
+  },
+  {
+   "id": "ascend1",
+   "name": "Ascended",
+   "group": "Ascension",
+   "icon": "✨",
+   "iconSlug": "u2728",
+   "tier": "bronze"
+  },
+  {
+   "id": "ascend5",
+   "name": "Transcendent",
+   "group": "Ascension",
+   "icon": "🌟",
+   "iconSlug": "u1f31f",
+   "tier": "silver"
+  },
+  {
+   "id": "ascend20",
+   "name": "Cookie Deity",
+   "group": "Ascension",
+   "icon": "🕉️",
+   "iconSlug": "u1f549-fe0f",
+   "tier": "silver"
+  },
+  {
+   "id": "chips10",
+   "name": "Chip Collector",
+   "group": "Ascension",
+   "icon": "💠",
+   "iconSlug": "u1f4a0",
+   "tier": "gold"
+  },
+  {
+   "id": "chips100",
+   "name": "Chip Baron",
+   "group": "Ascension",
+   "icon": "🏦",
+   "iconSlug": "u1f3e6",
+   "tier": "gold"
+  },
+  {
+   "id": "cookieCollector",
+   "name": "Cookie Collector",
+   "group": "Upgrades",
+   "icon": "🧁",
+   "iconSlug": "u1f9c1",
+   "tier": "bronze"
+  },
+  {
+   "id": "researcher",
+   "name": "Researcher",
+   "group": "Upgrades",
+   "icon": "🔬",
+   "iconSlug": "u1f52c",
+   "tier": "silver"
+  },
+  {
+   "id": "madScientist",
+   "name": "Mad Scientist",
+   "group": "Upgrades",
+   "icon": "🧪",
+   "iconSlug": "u1f9ea",
+   "tier": "silver"
+  },
+  {
+   "id": "bulkBuyer",
+   "name": "Bulk Buyer",
+   "group": "Upgrades",
+   "icon": "📦",
+   "iconSlug": "u1f4e6",
+   "tier": "gold"
+  },
+  {
+   "id": "industrialist",
+   "name": "Industrialist",
+   "group": "Upgrades",
+   "icon": "🏗️",
+   "iconSlug": "u1f3d7-fe0f",
+   "tier": "gold"
+  },
+  {
+   "id": "powerUnleashed",
+   "name": "Power Unleashed",
+   "group": "Abilities",
+   "icon": "💫",
+   "iconSlug": "u1f4ab",
+   "tier": "bronze"
+  },
+  {
+   "id": "masterOfMagic",
+   "name": "Master of Magic",
+   "group": "Abilities",
+   "icon": "🔮",
+   "iconSlug": "u1f52e",
+   "tier": "gold"
+  },
+  {
+   "id": "firstHarvest",
+   "name": "First Harvest",
+   "group": "Garden",
+   "icon": "🌱",
+   "iconSlug": "u1f331",
+   "tier": "bronze"
+  },
+  {
+   "id": "greenThumb",
+   "name": "Green Thumb",
+   "group": "Garden",
+   "icon": "🌾",
+   "iconSlug": "u1f33e",
+   "tier": "silver"
+  },
+  {
+   "id": "fullPlot",
+   "name": "Nothing Left to Plant",
+   "group": "Garden",
+   "icon": "🌻",
+   "iconSlug": "u1f33b",
+   "tier": "silver"
+  },
+  {
+   "id": "marketGardener",
+   "name": "Market Gardener",
+   "group": "Garden",
+   "icon": "🧺",
+   "iconSlug": "u1f9fa",
+   "tier": "gold"
+  },
+  {
+   "id": "firstTrade",
+   "name": "First Trade",
+   "group": "Market",
+   "icon": "💱",
+   "iconSlug": "u1f4b1",
+   "tier": "bronze"
+  },
+  {
+   "id": "dayTrader",
+   "name": "Day Trader",
+   "group": "Market",
+   "icon": "📈",
+   "iconSlug": "u1f4c8",
+   "tier": "silver"
+  },
+  {
+   "id": "goldenHolder",
+   "name": "Golden Holder",
+   "group": "Market",
+   "icon": "🪙",
+   "iconSlug": "u1fa99",
+   "tier": "silver"
+  },
+  {
+   "id": "diversified",
+   "name": "Diversified Portfolio",
+   "group": "Market",
+   "icon": "📊",
+   "iconSlug": "u1f4ca",
+   "tier": "gold"
+  },
+  {
+   "id": "golden5",
+   "name": "Lucky Fingers",
+   "group": "Golden",
+   "icon": "🍀",
+   "iconSlug": "u1f340",
+   "tier": "bronze"
+  },
+  {
+   "id": "golden50",
+   "name": "Golden Touch",
+   "group": "Golden",
+   "icon": "🌟",
+   "iconSlug": "u1f31f",
+   "tier": "gold"
+  },
+  {
+   "id": "themeExplorer",
+   "name": "Theme Explorer",
+   "group": "Style",
+   "icon": "🎨",
+   "iconSlug": "u1f3a8",
+   "tier": "bronze"
+  },
+  {
+   "id": "firstSkin",
+   "name": "Fresh Coat",
+   "group": "Style",
+   "icon": "🥼",
+   "iconSlug": "u1f97c",
+   "tier": "silver"
+  },
+  {
+   "id": "skinCollector",
+   "name": "Skin Collector",
+   "group": "Style",
+   "icon": "✨",
+   "iconSlug": "u2728",
+   "tier": "silver"
+  },
+  {
+   "id": "skinMaster",
+   "name": "Skin Master",
+   "group": "Style",
+   "icon": "👑",
+   "iconSlug": "u1f451",
+   "tier": "gold"
+  }
+ ],
+ "icons": [
+  {
+   "key": "🍪",
+   "slug": "u1f36a",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "classic"
+   },
+   "uses": [
+    "ACHIEVEMENTS:Cookie Jar",
+    "COOKIE_SKINS:Classic",
+    "COOKIE_UPGRADES:Oatmeal Cookie",
+    "STOCKS:Cookie Corp"
+   ]
+  },
+  {
+   "key": "🍫",
+   "slug": "u1f36b",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "chocolate"
+   },
+   "uses": [
+    "COOKIE_SKINS:Double Chocolate",
+    "COOKIE_UPGRADES:Chocolate Chip Cookie",
+    "STOCKS:Choco Traders"
+   ]
+  },
+  {
+   "key": "🥜",
+   "slug": "u1f95c",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "peanutButter"
+   },
+   "uses": [
+    "COOKIE_SKINS:Peanut Butter",
+    "COOKIE_UPGRADES:Peanut Butter Cookie"
+   ]
+  },
+  {
+   "key": "🍩",
+   "slug": "u1f369",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "donut"
+   },
+   "uses": [
+    "COOKIE_SKINS:Donut",
+    "COOKIE_UPGRADES:Donut Cookie"
+   ]
+  },
+  {
+   "key": "🌈",
+   "slug": "u1f308",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "rainbow"
+   },
+   "uses": [
+    "COOKIE_SKINS:Rainbow"
+   ]
+  },
+  {
+   "key": "⭐",
+   "slug": "u2b50",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "star"
+   },
+   "uses": [
+    "COOKIE_SKINS:Starry"
+   ]
+  },
+  {
+   "key": "🔥",
+   "slug": "u1f525",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "flaming"
+   },
+   "uses": [
+    "COOKIE_SKINS:Flaming"
+   ]
+  },
+  {
+   "key": "❄️",
+   "slug": "u2744-fe0f",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "frosted"
+   },
+   "uses": [
+    "COOKIE_SKINS:Frosted"
+   ]
+  },
+  {
+   "key": "💎",
+   "slug": "u1f48e",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "diamond"
+   },
+   "uses": [
+    "ACHIEVEMENTS:Billionaire",
+    "COOKIE_SKINS:Diamond"
+   ]
+  },
+  {
+   "key": "🌌",
+   "slug": "u1f30c",
+   "group": "cookie",
+   "model": "cookie",
+   "params": {
+    "skin": "cosmic"
+   },
+   "uses": [
+    "ACHIEVEMENTS:Galactic Bakery",
+    "COOKIE_SKINS:Cosmic",
+    "RESEARCH:Quantum Ovens"
+   ]
+  },
+  {
+   "key": "👆",
+   "slug": "u1f446",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "cursor"
+   },
+   "uses": [
+    "ACHIEVEMENTS:First Click",
+    "BUILDINGS:Cursor"
+   ]
+  },
+  {
+   "key": "👵",
+   "slug": "u1f475",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "grandma"
+   },
+   "uses": [
+    "BUILDINGS:Grandma",
+    "RESEARCH:Grandma Synergy"
+   ]
+  },
+  {
+   "key": "🌾",
+   "slug": "u1f33e",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "farm"
+   },
+   "uses": [
+    "ABILITIES:Harvest Rush",
+    "ACHIEVEMENTS:Green Thumb",
+    "BUILDINGS:Cookie Farm",
+    "RESEARCH:Farm Synergy"
+   ]
+  },
+  {
+   "key": "⛏️",
+   "slug": "u26cf-fe0f",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "mine"
+   },
+   "uses": [
+    "BUILDINGS:Cookie Mine",
+    "RESEARCH:Mine Synergy"
+   ]
+  },
+  {
+   "key": "🏭",
+   "slug": "u1f3ed",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "factory"
+   },
+   "uses": [
+    "ACHIEVEMENTS:Small Business",
+    "BUILDINGS:Cookie Factory",
+    "RESEARCH:Factory Synergy"
+   ]
+  },
+  {
+   "key": "🏦",
+   "slug": "u1f3e6",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "bank"
+   },
+   "uses": [
+    "ACHIEVEMENTS:Chip Baron",
+    "BUILDINGS:Cookie Bank",
+    "RESEARCH:Bank Synergy"
+   ]
+  },
+  {
+   "key": "🏛️",
+   "slug": "u1f3db-fe0f",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "temple"
+   },
+   "uses": [
+    "BUILDINGS:Cookie Temple"
+   ]
+  },
+  {
+   "key": "🌀",
+   "slug": "u1f300",
+   "group": "building",
+   "model": "building",
+   "params": {
+    "id": "portal"
+   },
+   "uses": [
+    "ABILITIES:Frenzy",
+    "BUILDINGS:Cookie Portal",
+    "RESEARCH:Overclocked Core"
+   ]
+  },
+  {
+   "key": "💪",
+   "slug": "u1f4aa",
+   "group": "upgrade",
+   "model": "dumbbell",
+   "params": {},
+   "uses": [
+    "CLICK_UPGRADES:Stronger Finger"
+   ]
+  },
+  {
+   "key": "🖱️",
+   "slug": "u1f5b1-fe0f",
+   "group": "upgrade",
+   "model": "mouse",
+   "params": {},
+   "uses": [
+    "CLICK_UPGRADES:Double Click"
+   ]
+  },
+  {
+   "key": "👍",
+   "slug": "u1f44d",
+   "group": "upgrade",
+   "model": "hand",
+   "params": {
+    "pose": "thumb"
+   },
+   "uses": [
+    "CLICK_UPGRADES:Thumb of Fortune"
+   ]
+  },
+  {
+   "key": "🙌",
+   "slug": "u1f64c",
+   "group": "upgrade",
+   "model": "hand",
+   "params": {
+    "pose": "raised",
+    "pair": true
+   },
+   "uses": [
+    "CLICK_UPGRADES:Ambidextrous"
+   ]
+  },
+  {
+   "key": "⚡",
+   "slug": "u26a1",
+   "group": "upgrade",
+   "model": "bolt",
+   "params": {},
+   "uses": [
+    "ABILITIES:Click Storm",
+    "CLICK_UPGRADES:Overclocked Thumb"
+   ]
+  },
+  {
+   "key": "🍯",
+   "slug": "u1f36f",
+   "group": "upgrade",
+   "model": "honeypot",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Honey Cookie"
+   ]
+  },
+  {
+   "key": "🌰",
+   "slug": "u1f330",
+   "group": "upgrade",
+   "model": "nut",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Macadamia Cookie"
+   ]
+  },
+  {
+   "key": "🎂",
+   "slug": "u1f382",
+   "group": "upgrade",
+   "model": "cake",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Birthday Cake Cookie"
+   ]
+  },
+  {
+   "key": "🍭",
+   "slug": "u1f36d",
+   "group": "upgrade",
+   "model": "lollipop",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Candy Cookie"
+   ]
+  },
+  {
+   "key": "🥮",
+   "slug": "u1f96e",
+   "group": "upgrade",
+   "model": "mooncake",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Moon Cookie"
+   ]
+  },
+  {
+   "key": "🫚",
+   "slug": "u1fada",
+   "group": "upgrade",
+   "model": "gingerbread",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Gingerbread Cookie"
+   ]
+  },
+  {
+   "key": "🕳️",
+   "slug": "u1f573-fe0f",
+   "group": "upgrade",
+   "model": "blackhole",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Black Hole Cookie",
+    "RESEARCH:Cookie Singularity"
+   ]
+  },
+  {
+   "key": "🍬",
+   "slug": "u1f36c",
+   "group": "upgrade",
+   "model": "candy",
+   "params": {},
+   "uses": [
+    "COOKIE_UPGRADES:Sugar Cookie",
+    "PRESTIGE_UPGRADES:Sugar Rush"
+   ]
+  },
+  {
+   "key": "🧬",
+   "slug": "u1f9ec",
+   "group": "upgrade",
+   "model": "dna",
+   "params": {},
+   "uses": [
+    "RESEARCH:Genetic Engineering"
+   ]
+  },
+  {
+   "key": "⏰",
+   "slug": "u23f0",
+   "group": "upgrade",
+   "model": "alarmclock",
+   "params": {},
+   "uses": [
+    "RESEARCH:Time Compression"
+   ]
+  },
+  {
+   "key": "🐱",
+   "slug": "u1f431",
+   "group": "upgrade",
+   "model": "kitten",
+   "params": {
+    "face": "calm"
+   },
+   "uses": [
+    "RESEARCH:Kitten Helpers"
+   ]
+  },
+  {
+   "key": "😺",
+   "slug": "u1f63a",
+   "group": "upgrade",
+   "model": "kitten",
+   "params": {
+    "face": "smile"
+   },
+   "uses": [
+    "RESEARCH:Kitten Workers"
+   ]
+  },
+  {
+   "key": "😻",
+   "slug": "u1f63b",
+   "group": "upgrade",
+   "model": "kitten",
+   "params": {
+    "face": "hearts"
+   },
+   "uses": [
+    "RESEARCH:Kitten Managers"
+   ]
+  },
+  {
+   "key": "🥛",
+   "slug": "u1f95b",
+   "group": "upgrade",
+   "model": "milkglass",
+   "params": {},
+   "uses": [
+    "RESEARCH:Condensed Milk",
+    "STOCKS:Milk Industries"
+   ]
+  },
+  {
+   "key": "🔬",
+   "slug": "u1f52c",
+   "group": "upgrade",
+   "model": "microscope",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Researcher",
+    "RESEARCH:Nanobakers"
+   ]
+  },
+  {
+   "key": "✨",
+   "slug": "u2728",
+   "group": "upgrade",
+   "model": "sparkles",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Ascended",
+    "ACHIEVEMENTS:Skin Collector",
+    "PRESTIGE_UPGRADES:Heavenly Boost"
+   ]
+  },
+  {
+   "key": "👐",
+   "slug": "u1f450",
+   "group": "upgrade",
+   "model": "hand",
+   "params": {
+    "pose": "open",
+    "pair": true
+   },
+   "uses": [
+    "PRESTIGE_UPGRADES:Divine Fingers"
+   ]
+  },
+  {
+   "key": "🏷️",
+   "slug": "u1f3f7-fe0f",
+   "group": "upgrade",
+   "model": "pricetag",
+   "params": {},
+   "uses": [
+    "PRESTIGE_UPGRADES:Bulk Discount"
+   ]
+  },
+  {
+   "key": "💤",
+   "slug": "u1f4a4",
+   "group": "upgrade",
+   "model": "dreampillow",
+   "params": {},
+   "uses": [
+    "PRESTIGE_UPGRADES:Dream Bakery"
+   ]
+  },
+  {
+   "key": "🍀",
+   "slug": "u1f340",
+   "group": "upgrade",
+   "model": "clover",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Lucky Fingers",
+    "PRESTIGE_UPGRADES:Golden Luck"
+   ]
+  },
+  {
+   "key": "⌛",
+   "slug": "u231b",
+   "group": "upgrade",
+   "model": "hourglass",
+   "params": {},
+   "uses": [
+    "PRESTIGE_UPGRADES:Time Capsule"
+   ]
+  },
+  {
+   "key": "🌻",
+   "slug": "u1f33b",
+   "group": "upgrade",
+   "model": "sunflower",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Nothing Left to Plant",
+    "PRESTIGE_UPGRADES:Garden Expansion"
+   ]
+  },
+  {
+   "key": "🎯",
+   "slug": "u1f3af",
+   "group": "ability",
+   "model": "target",
+   "params": {},
+   "uses": [
+    "ABILITIES:Combo Rush"
+   ]
+  },
+  {
+   "key": "🌧️",
+   "slug": "u1f327-fe0f",
+   "group": "ability",
+   "model": "raincloud",
+   "params": {},
+   "uses": [
+    "ABILITIES:Cookie Rain"
+   ]
+  },
+  {
+   "key": "🌟",
+   "slug": "u1f31f",
+   "group": "ability",
+   "model": "glowstar",
+   "params": {},
+   "uses": [
+    "ABILITIES:Golden Touch",
+    "ACHIEVEMENTS:Transcendent",
+    "ACHIEVEMENTS:Golden Touch",
+    "CLICK_UPGRADES:Golden Cookie Radar",
+    "SEEDS:Star Fruit",
+    "STOCKS:Golden Investments"
+   ]
+  },
+  {
+   "key": "⏱️",
+   "slug": "u23f1-fe0f",
+   "group": "ability",
+   "model": "stopwatch",
+   "params": {},
+   "uses": [
+    "ABILITIES:Chrono Warp"
+   ]
+  },
+  {
+   "key": "✌️",
+   "slug": "u270c-fe0f",
+   "group": "award",
+   "model": "hand",
+   "params": {
+    "pose": "peace"
+   },
+   "uses": [
+    "ACHIEVEMENTS:Clicker"
+   ]
+  },
+  {
+   "key": "🖐️",
+   "slug": "u1f590-fe0f",
+   "group": "award",
+   "model": "hand",
+   "params": {
+    "pose": "open"
+   },
+   "uses": [
+    "ACHIEVEMENTS:Click Master"
+   ]
+  },
+  {
+   "key": "🏆",
+   "slug": "u1f3c6",
+   "group": "award",
+   "model": "trophy",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Click Legend"
+   ]
+  },
+  {
+   "key": "🦾",
+   "slug": "u1f9be",
+   "group": "award",
+   "model": "robotarm",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Carpal Legend"
+   ]
+  },
+  {
+   "key": "🥫",
+   "slug": "u1f96b",
+   "group": "award",
+   "model": "can",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Pantry"
+   ]
+  },
+  {
+   "key": "💰",
+   "slug": "u1f4b0",
+   "group": "award",
+   "model": "moneybag",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Millionaire"
+   ]
+  },
+  {
+   "key": "🗿",
+   "slug": "u1f5ff",
+   "group": "award",
+   "model": "moai",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Quadrillionaire"
+   ]
+  },
+  {
+   "key": "👑",
+   "slug": "u1f451",
+   "group": "award",
+   "model": "crown",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Cookie Empire",
+    "ACHIEVEMENTS:Skin Master"
+   ]
+  },
+  {
+   "key": "🕉️",
+   "slug": "u1f549-fe0f",
+   "group": "award",
+   "model": "emblem",
+   "params": {
+    "svg": true
+   },
+   "uses": [
+    "ACHIEVEMENTS:Cookie Deity"
+   ]
+  },
+  {
+   "key": "💠",
+   "slug": "u1f4a0",
+   "group": "award",
+   "model": "gem",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Chip Collector"
+   ]
+  },
+  {
+   "key": "🧁",
+   "slug": "u1f9c1",
+   "group": "award",
+   "model": "cupcake",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Cookie Collector"
+   ]
+  },
+  {
+   "key": "💫",
+   "slug": "u1f4ab",
+   "group": "award",
+   "model": "dizzystar",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Power Unleashed"
+   ]
+  },
+  {
+   "key": "🔮",
+   "slug": "u1f52e",
+   "group": "award",
+   "model": "crystalball",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Master of Magic"
+   ]
+  },
+  {
+   "key": "🧺",
+   "slug": "u1f9fa",
+   "group": "award",
+   "model": "basket",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Market Gardener"
+   ]
+  },
+  {
+   "key": "💱",
+   "slug": "u1f4b1",
+   "group": "award",
+   "model": "exchange",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:First Trade"
+   ]
+  },
+  {
+   "key": "📈",
+   "slug": "u1f4c8",
+   "group": "award",
+   "model": "chartup",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Day Trader"
+   ]
+  },
+  {
+   "key": "🪙",
+   "slug": "u1fa99",
+   "group": "award",
+   "model": "coin",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Golden Holder"
+   ]
+  },
+  {
+   "key": "📊",
+   "slug": "u1f4ca",
+   "group": "award",
+   "model": "barchart",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Diversified Portfolio"
+   ]
+  },
+  {
+   "key": "🎨",
+   "slug": "u1f3a8",
+   "group": "award",
+   "model": "palette",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Theme Explorer"
+   ]
+  },
+  {
+   "key": "🥼",
+   "slug": "u1f97c",
+   "group": "award",
+   "model": "paintroller",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Fresh Coat"
+   ]
+  },
+  {
+   "key": "🥉",
+   "slug": "u1f949",
+   "group": "award",
+   "model": "ribbonmedal",
+   "params": {
+    "metal": "bronze"
+   },
+   "uses": [
+    "MILESTONES:Bronze"
+   ]
+  },
+  {
+   "key": "🥈",
+   "slug": "u1f948",
+   "group": "award",
+   "model": "ribbonmedal",
+   "params": {
+    "metal": "silver"
+   },
+   "uses": [
+    "MILESTONES:Silver"
+   ]
+  },
+  {
+   "key": "🥇",
+   "slug": "u1f947",
+   "group": "award",
+   "model": "ribbonmedal",
+   "params": {
+    "metal": "gold"
+   },
+   "uses": [
+    "MILESTONES:Gold"
+   ]
+  },
+  {
+   "key": "🏗️",
+   "slug": "u1f3d7-fe0f",
+   "group": "award",
+   "model": "crane",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Industrialist"
+   ]
+  },
+  {
+   "key": "📦",
+   "slug": "u1f4e6",
+   "group": "award",
+   "model": "box",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Bulk Buyer"
+   ]
+  },
+  {
+   "key": "🧪",
+   "slug": "u1f9ea",
+   "group": "award",
+   "model": "testtube",
+   "params": {},
+   "uses": [
+    "ACHIEVEMENTS:Mad Scientist"
+   ]
+  },
+  {
+   "key": "🌱",
+   "slug": "u1f331",
+   "group": "garden",
+   "model": "plant",
+   "params": {
+    "seed": "sprout",
+    "stage": 1
+   },
+   "uses": [
+    "ACHIEVEMENTS:First Harvest"
+   ]
+  },
+  {
+   "key": "🥕",
+   "slug": "u1f955",
+   "group": "garden",
+   "model": "produce",
+   "params": {
+    "seed": "carrot"
+   },
+   "uses": [
+    "SEEDS:Carrot"
+   ]
+  },
+  {
+   "key": "🌽",
+   "slug": "u1f33d",
+   "group": "garden",
+   "model": "produce",
+   "params": {
+    "seed": "corn"
+   },
+   "uses": [
+    "SEEDS:Corn"
+   ]
+  },
+  {
+   "key": "🎃",
+   "slug": "u1f383",
+   "group": "garden",
+   "model": "produce",
+   "params": {
+    "seed": "pumpkin"
+   },
+   "uses": [
+    "SEEDS:Pumpkin"
+   ]
+  },
+  {
+   "key": "🍇",
+   "slug": "u1f347",
+   "group": "garden",
+   "model": "produce",
+   "params": {
+    "seed": "grape"
+   },
+   "uses": [
+    "SEEDS:Grape"
+   ]
+  },
+  {
+   "key": "🧈",
+   "slug": "u1f9c8",
+   "group": "market",
+   "model": "product",
+   "params": {
+    "symbol": "DOUGH"
+   },
+   "uses": [
+    "STOCKS:Dough Futures"
+   ]
+  }
+ ],
+ "uiGlyphs": [
+  {
+   "key": "🔒",
+   "slug": "u1f512"
+  },
+  {
+   "key": "🛠️",
+   "slug": "u1f6e0-fe0f"
+  },
+  {
+   "key": "♻️",
+   "slug": "u267b-fe0f"
+  },
+  {
+   "key": "👋",
+   "slug": "u1f44b"
+  },
+  {
+   "key": "🏅",
+   "slug": "u1f3c5"
+  },
+  {
+   "key": "💸",
+   "slug": "u1f4b8"
+  },
+  {
+   "key": "⚠️",
+   "slug": "u26a0-fe0f"
+  },
+  {
+   "key": "📋",
+   "slug": "u1f4cb"
+  },
+  {
+   "key": "✅",
+   "slug": "u2705"
+  },
+  {
+   "key": "🗑️",
+   "slug": "u1f5d1-fe0f"
+  },
+  {
+   "key": "❓",
+   "slug": "u2753"
+  },
+  {
+   "key": "🛒",
+   "slug": "u1f6d2"
+  },
+  {
+   "key": "⚙️",
+   "slug": "u2699-fe0f"
+  },
+  {
+   "key": "🔍",
+   "slug": "u1f50d"
+  },
+  {
+   "key": "🔤",
+   "slug": "u1f524"
+  },
+  {
+   "key": "💾",
+   "slug": "u1f4be"
+  },
+  {
+   "key": "🏝️",
+   "slug": "u1f3dd-fe0f"
+  },
+  {
+   "key": "🌙",
+   "slug": "u1f319"
+  },
+  {
+   "key": "🌸",
+   "slug": "u1f338"
+  },
+  {
+   "key": "🌿",
+   "slug": "u1f33f"
+  },
+  {
+   "key": "☀️",
+   "slug": "u2600-fe0f"
+  }
+ ],
+ "svgKeys": [
+  "⌛",
+  "⏰",
+  "⏱️",
+  "☀️",
+  "♻️",
+  "⚙️",
+  "⚠️",
+  "⚡",
+  "⛏️",
+  "✅",
+  "✌️",
+  "✨",
+  "❄️",
+  "❓",
+  "⭐",
+  "🌀",
+  "🌈",
+  "🌌",
+  "🌙",
+  "🌟",
+  "🌧️",
+  "🌰",
+  "🌱",
+  "🌸",
+  "🌻",
+  "🌽",
+  "🌾",
+  "🌿",
+  "🍀",
+  "🍇",
+  "🍩",
+  "🍪",
+  "🍫",
+  "🍬",
+  "🍭",
+  "🍯",
+  "🎂",
+  "🎃",
+  "🎨",
+  "🎯",
+  "🏅",
+  "🏆",
+  "🏗️",
+  "🏛️",
+  "🏝️",
+  "🏦",
+  "🏭",
+  "🏷️",
+  "🐱",
+  "👆",
+  "👋",
+  "👍",
+  "👐",
+  "👑",
+  "👵",
+  "💎",
+  "💠",
+  "💤",
+  "💪",
+  "💫",
+  "💰",
+  "💱",
+  "💸",
+  "💾",
+  "📈",
+  "📊",
+  "📋",
+  "📦",
+  "🔍",
+  "🔒",
+  "🔤",
+  "🔥",
+  "🔬",
+  "🔮",
+  "🕉️",
+  "🕳️",
+  "🖐️",
+  "🖱️",
+  "🗑️",
+  "🗿",
+  "😺",
+  "😻",
+  "🙌",
+  "🛒",
+  "🛠️",
+  "🥇",
+  "🥈",
+  "🥉",
+  "🥕",
+  "🥛",
+  "🥜",
+  "🥫",
+  "🥮",
+  "🥼",
+  "🦾",
+  "🧁",
+  "🧈",
+  "🧪",
+  "🧬",
+  "🧺",
+  "🪙",
+  "🫚"
+ ]
+}

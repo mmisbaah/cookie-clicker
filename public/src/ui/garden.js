@@ -16,7 +16,8 @@ import { SEEDS } from '../../../shared/balance.js';
 import { fmt, fmtDuration, fmtRate } from '../../../shared/format.js';
 import { gardenSummary, plotInfo, seedCost, seedYield } from '../../../shared/garden.js';
 import { el, fill } from './dom.js';
-import { setIcon } from './icon.js';
+import { setIcon, svgNode } from './icon.js';
+import { gardenPlotUrl, gardenRender, gardenStage, manifest } from './rendered.js';
 import { hideTooltip, showTooltip, tipRow } from './tooltip.js';
 
 let game = null;
@@ -42,11 +43,26 @@ function setPlotIcon(slot, emoji) {
   setIcon(slot.icon, emoji);
 }
 
+/** A crop at its growth stage: the rendered plant over the seed's drawn icon. */
+function setPlotCrop(slot, seed, progress, ready) {
+  if (!manifest.garden.includes(seed.id)) return setPlotIcon(slot, seed.icon);
+  const stage = gardenStage(progress, ready);
+  const key = `${seed.id}:${stage}`;
+  if (slot.iconKey === key) return;
+  slot.iconKey = key;
+  slot.icon.replaceChildren(gardenRender(seed.id, stage, svgNode(seed.icon)));
+}
+
 export function mountGarden(controller) {
   game = controller;
   grid = document.getElementById('garden-grid');
   summary = document.getElementById('garden-summary');
   if (!grid) return;
+  // Each plot stands on a rendered bed of soil when the art is there.
+  if (manifest.garden.length) {
+    grid.style.setProperty('--plot-soil', `url("${gardenPlotUrl()}")`);
+    grid.classList.add('has-soil');
+  }
 
   game.events.on('garden-changed', () => renderGarden(controller, controller.now(), true));
   game.events.on('bought', (event) => {
@@ -153,7 +169,7 @@ function paintPlot(slot, info, controller, plot) {
 
   if (info.state === 'ready') {
     root.className = 'plot plot--ready';
-    setPlotIcon(slot, info.seed.icon);
+    setPlotCrop(slot, info.seed, 1, true);
     slot.name.textContent = info.seed.name;
     slot.timer.textContent = `+${fmt(payout)}`;
     slot.progress.style.transform = 'scaleX(1)';
@@ -162,7 +178,7 @@ function paintPlot(slot, info, controller, plot) {
   }
 
   root.className = 'plot plot--growing';
-  setPlotIcon(slot, info.seed.icon);
+  setPlotCrop(slot, info.seed, info.progress, false);
   slot.name.textContent = info.seed.name;
   slot.timer.textContent = fmtDuration(info.remainingMs);
   slot.progress.style.transform = `scaleX(${info.progress.toFixed(3)})`;

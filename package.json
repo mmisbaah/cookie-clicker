@@ -10,9 +10,18 @@
     "test": "node --test test/",
     "check": "node tools/check-imports.mjs",
     "verify-art": "node tools/verify-art.mjs",
-    "verify": "npm run check && npm run verify-art && npm test"
+    "verify": "npm run check && npm run verify-art && npm test",
+    "art:export": "node tools/blender/export.mjs && node tools/blender/rasterize.cjs",
+    "art:render": "/opt/bpyenv/bin/python tools/blender/build.py all",
+    "art:finalize": "/opt/bpyenv/bin/python tools/blender/finalize.py",
+    "check:browser": "node tools/check-art-browser.cjs"
   },
-  "keywords": ["idle", "incremental", "game", "vanilla-js"],
+  "keywords": [
+    "idle",
+    "incremental",
+    "game",
+    "vanilla-js"
+  ],
   "license": "MIT",
   "private": true
 }
