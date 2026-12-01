@@ -70,6 +70,20 @@ for (const f of (await walk(DIST)).sort()) {
   files.push({ path, data, type: TYPES[extname(f).toLowerCase()] ?? 'application/octet-stream' });
 }
 const BUILD = whole.digest('hex').slice(0, 12);
+// Version every script and the stylesheet with this build's id. The domain's
+// Cloudflare zone stretches short browser-cache times on .js/.css to 4 hours,
+// so plain URLs left browsers running the previous game for hours after a
+// deploy. index.html is not stretched, so it picks up the new ids at once, and
+// every module it pulls in -- and every module those import -- gets a new URL.
+const stamp = (src) => src.replace(/((?:\bfrom|\bimport)\s*)(['"])(\.{1,2}\/[^'"?]+\.js)\2/g, `$1$2$3?v=${BUILD}$2`);
+for (const f of files) {
+  if (f.path.endsWith('.js')) f.data = Buffer.from(stamp(f.data.toString('utf8')));
+  if (f.path === '/index.html') {
+    f.data = Buffer.from(f.data.toString('utf8')
+      .replace(/(href="\.\/style\.css)(\?v=[^"]*)?"/, `$1?v=${BUILD}"`)
+      .replace(/(src="\.\/src\/main\.js)(\?v=[^"]*)?"/, `$1?v=${BUILD}"`));
+  }
+}
 console.log(`build ${BUILD}: ${files.length} files, ${(files.reduce((n, f) => n + f.data.length, 0) / 1024).toFixed(0)} KB`);
 
 const spaces = await api('GET', `/accounts/${ACCOUNT}/storage/kv/namespaces?per_page=100`);
@@ -162,12 +176,14 @@ export default {
     if (!route) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
     const [key, type, tag] = route;
     const etag = '"' + tag + '"';
-    // HTML and scripts revalidate (the game has no build step, so module URLs
-    // never change); versioned art (?v=) and other files can sit in cache.
-    const fresh = /\\.(html|js|css|webmanifest)$/.test(path) || (path.startsWith('/art/') && !url.searchParams.has('v'));
+    // Anything requested with ?v= (scripts, the stylesheet, art) is that exact
+    // content forever. Everything else is checked on every load: no-cache
+    // rather than max-age=0, which the zone would stretch to 4 hours.
+    const versioned = url.searchParams.has('v');
+    const fresh = !versioned && (/\\.(html|js|css|webmanifest)$/.test(path) || path.startsWith('/art/'));
     const headers = {
       'content-type': type,
-      'cache-control': fresh ? 'public, max-age=0, must-revalidate' : 'public, max-age=31536000, immutable',
+      'cache-control': fresh ? 'no-cache' : 'public, max-age=31536000, immutable',
       etag,
       'x-content-type-options': 'nosniff',
     };

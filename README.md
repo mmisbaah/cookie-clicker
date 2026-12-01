@@ -311,5 +311,11 @@ Files that haven't changed are reused from earlier builds, and a small change
 (under 512 KB of new content) travels inside the worker itself, so it costs no
 KV writes. The free plan allows 1,000 writes a day, and a full upload takes about
 650. In a proxied environment, run it with `NODE_USE_ENV_PROXY=1` so Node's
-fetch goes through the proxy. `BASE=<url> npm run check:browser` checks a deployed copy.
+fetch goes through the proxy.
+
+The script also adds the build id (`?v=<build>`) to every script import and the
+stylesheet link as it uploads them. The domain's Cloudflare zone stretches short
+browser-cache times on .js and .css files to 4 hours, so unversioned URLs kept
+returning players on the old game for hours after a deploy. index.html is served
+`no-cache` and isn't stretched, so it picks up the new URLs on the next load. `BASE=<url> npm run check:browser` checks a deployed copy.
 
