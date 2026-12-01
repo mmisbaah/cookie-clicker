@@ -16,7 +16,8 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const PORT = 5187;
-const URL = `http://127.0.0.1:${PORT}/`;
+// BASE=https://... checks a deployed copy instead of starting the dev server.
+const URL = process.env.BASE || `http://127.0.0.1:${PORT}/`;
 const SHOTS = process.env.SHOTS || '';
 const results = [];
 const check = (name, ok, detail = '') => {
@@ -181,13 +182,14 @@ async function run(label, contextOpts) {
 }
 
 (async () => {
-  const server = spawn(process.execPath, ['server/serve.js'], { cwd: ROOT, env: { ...process.env, PORT: String(PORT) }, stdio: 'ignore' });
-  await new Promise((r) => setTimeout(r, 800));
+  const server = process.env.BASE ? null
+    : spawn(process.execPath, ['server/serve.js'], { cwd: ROOT, env: { ...process.env, PORT: String(PORT) }, stdio: 'ignore' });
+  if (server) await new Promise((r) => setTimeout(r, 800));
   try {
     await run('desktop', { viewport: { width: 1280, height: 860 }, deviceScaleFactor: 1 });
     await run('phone', { ...devices['iPhone 13'] });
   } finally {
-    server.kill();
+    server?.kill();
   }
   const failed = results.filter((r) => !r.ok);
   console.log(failed.length ? `${failed.length} FAILED` : `ALL ${results.length} PASSED`);

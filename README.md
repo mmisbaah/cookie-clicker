@@ -291,3 +291,21 @@ node tools/deploy.mjs   # assembles dist/ = public/ + shared/
 `dist/` is byte-identical to the repo: packaging, not a build step. `dist/` is
 gitignored; the site in git plus `node tools/deploy.mjs` is reproducible.
 
+To publish, either upload `dist/` with Wrangler:
+
+```
+npx wrangler pages deploy dist --project-name cookieclicker-atollingo --branch main
+```
+
+or, where Wrangler's asset upload is blocked (it needs a short-lived upload
+token, which some proxied environments replace), serve the files from KV:
+
+```
+node tools/pages-kv-deploy.mjs preview   # try it at preview.cookieclicker-atollingo.pages.dev
+node tools/pages-kv-deploy.mjs main      # production
+```
+
+That puts every file in the `cookieclicker-site` KV namespace under a build
+prefix and deploys a small Pages worker that serves them, so it needs only an
+ordinary API token. `BASE=<url> npm run check:browser` checks a deployed copy.
+
