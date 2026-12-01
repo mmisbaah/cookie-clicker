@@ -260,30 +260,48 @@ function openSeedPicker(index, controller) {
       click: (e) => e.stopPropagation(),
     },
   }, [
-    el('div.seed-picker-title', { text: 'Choose a seed' }),
+    el('div.seed-picker-head', {}, [
+      el('div.seed-picker-title', { text: `Choose a seed · plot ${index + 1}` }),
+      el('button.seed-picker-close', {
+        type: 'button',
+        text: '✕',
+        'aria-label': 'Close',
+        on: { click: (e) => { e.stopPropagation(); hideTooltip(); closePicker(); } },
+      }),
+    ]),
     ...options,
   ]);
+  picker.setAttribute('role', 'dialog');
+  picker.setAttribute('aria-label', `Choose a seed for plot ${index + 1}`);
 
-  slot.root.append(picker);
-  openPicker = { picker, index };
-
-  // Dismiss on the next outside click, rather than binding a permanent listener
-  // that would have to be removed and re-removed on every open.
-  setTimeout(() => {
-    const dismiss = (event) => {
-      if (!picker.contains(event.target)) {
-        closePicker();
-        document.removeEventListener('pointerdown', dismiss, true);
-      }
-    };
+  document.body.append(picker);
+  // Dismiss on a click outside it or Escape. The listeners belong to this
+  // picker and go with it, however it closes, so a stale one can never shut
+  // the next picker.
+  const dismiss = (event) => { if (!picker.contains(event.target)) closePicker(); };
+  const onKey = (event) => { if (event.key === 'Escape') { event.stopPropagation(); closePicker(); } };
+  const timer = setTimeout(() => {
     document.addEventListener('pointerdown', dismiss, true);
+    document.addEventListener('keydown', onKey, true);
   }, 0);
+  openPicker = {
+    picker,
+    index,
+    cleanup: () => {
+      clearTimeout(timer);
+      document.removeEventListener('pointerdown', dismiss, true);
+      document.removeEventListener('keydown', onKey, true);
+    },
+  };
+  picker.querySelector('.seed:not(:disabled)')?.focus({ preventScroll: true });
 }
 
 function closePicker() {
   if (!openPicker) return;
+  openPicker.cleanup();
   openPicker.picker.remove();
   openPicker = null;
+  hideTooltip();
 }
 
 const indexOfPlot = (node) => Number(node.dataset.plot);

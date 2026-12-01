@@ -1199,8 +1199,9 @@ svg.art {
   filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.3));
 }
 .plot:hover .plot-icon { transform: scale(1.12); }
-.plot-name { font-size: 0.6rem; font-weight: 700; color: var(--text-dim); }
-.plot-timer { font-size: 0.6rem; color: var(--text-mute); font-variant-numeric: tabular-nums; }
+.plot-name { font-size: 0.7rem; font-weight: 700; color: var(--text); }
+.plot-timer { font-size: 0.68rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.plot-timer:empty { display: none; }
 
 .plot-progress {
   position: absolute;
@@ -1241,25 +1242,38 @@ svg.art {
   to   { box-shadow: 0 0 1rem color-mix(in oklab, var(--success) 50%, transparent); transform: translateY(-2px); }
 }
 
+/* The seed list opens as its own panel in the middle of the screen, over a dim
+   veil. Hung off a plot, it was only as wide as the plot and slid under the
+   plots below it, so most seeds could not be reached. */
 .seed-picker {
-  position: absolute;
-  z-index: 5;
-  inset: 100% 0 auto;
+  position: fixed;
+  z-index: 85;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: min(22rem, calc(100vw - 2rem));
+  max-height: min(34rem, calc(100dvh - 3rem));
+  overflow-y: auto;
+  overscroll-behavior: contain;
   display: grid;
-  gap: 0.15rem;
-  padding: 0.35rem;
-  border-radius: var(--radius-sm);
+  align-content: start;
+  gap: 0.2rem;
+  padding: 0.6rem;
+  border-radius: var(--radius);
   border: 2px solid var(--accent);
   background: var(--panel-hi);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-lg), 0 0 0 100vmax rgb(0 0 0 / 0.55);
   animation: picker-in 200ms var(--ease-spring);
 }
+.seed-picker-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.2rem; }
+.seed-picker-close { font-size: 1rem; line-height: 1; padding: 0.3rem 0.5rem; border-radius: var(--radius-sm); color: var(--text-dim); }
+.seed-picker-close:hover { color: var(--text); background: color-mix(in oklab, var(--accent) 18%, transparent); }
 @keyframes picker-in {
-  from { transform: translateY(-0.5rem) scale(0.95); opacity: 0; }
+  from { transform: translateY(0.75rem) scale(0.96); opacity: 0; }
   to   { transform: translateY(0) scale(1); opacity: 1; }
 }
 .seed-picker-title {
-  font-size: 0.6rem;
+  font-size: 0.72rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -1278,11 +1292,11 @@ svg.art {
 }
 .seed:hover { background: color-mix(in oklab, var(--accent) 18%, transparent); transform: translateX(2px); }
 .seed.is-locked { opacity: 0.45; }
-.seed-icon { font-size: 1.1rem; }
+.seed-icon { font-size: 1.6rem; }
 .seed-body { display: grid; min-width: 0; }
-.seed-name { font-size: 0.7rem; font-weight: 700; }
-.seed-meta { font-size: 0.6rem; color: var(--text-mute); }
-.seed-cost { font-size: 0.7rem; font-weight: 800; color: var(--accent-2); }
+.seed-name { display: block; font-size: 0.85rem; font-weight: 700; }
+.seed-meta { display: block; font-size: 0.7rem; color: var(--text-mute); }
+.seed-cost { font-size: 0.85rem; font-weight: 800; color: var(--accent-2); }
 
 /* ---- market ---- */
 
@@ -2016,14 +2030,30 @@ svg.art {
 #bakery-strip:not([hidden]) ~ #play-hint { display: none; }
 #play-area:has(> #bakery-strip:not([hidden])) { padding-bottom: calc(clamp(4.5rem, 16dvh, 8rem) - 0.6rem); }
 
-/* ---- garden: crops stand on a rendered bed of soil ---- */
-.garden-grid.has-soil .plot,
+/* ---- garden: crops stand on a rendered bed of soil ----
+   The bed fills the top of the tile and the crop stands on it; the name and
+   timer sit underneath on a dark pill so they stay readable over the art. */
 #garden-grid.has-soil .plot {
+  grid-template-rows: 1fr auto auto;
+  align-content: stretch;
+  padding-bottom: 0.9rem;
   background:
-    var(--plot-soil) center 62% / 92% no-repeat,
+    var(--plot-soil) center 38% / auto 72% no-repeat,
     color-mix(in oklab, var(--panel) 45%, transparent);
 }
-#garden-grid.has-soil .plot--empty { background-size: 92%, auto; }
+#garden-grid.has-soil .plot { container-type: inline-size; }
+/* The crop grows with its tile, so a wide screen doesn't show a sprout on a
+   table-sized bed. */
+#garden-grid.has-soil .plot-icon { align-self: center; translate: 0 -12%; font-size: clamp(2.6rem, 34cqi, 6.5rem); }
+#garden-grid.has-soil .plot--empty .plot-icon { opacity: 0.85; }
+#garden-grid.has-soil .plot-name,
+#garden-grid.has-soil .plot-timer {
+  position: relative;
+  z-index: 1;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: rgb(0 0 0 / 0.55);
+}
 
 /* ---- Look page: the equipped skin turning on its pedestal ---- */
 .skin-stage {
